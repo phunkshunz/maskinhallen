@@ -80,6 +80,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 
 <div class="layout">
 <nav class="toc" aria-label="Contents">
+  <a href="#fast">Start here: 3 buttons</a>
   <a href="#quick">Quick start</a>
   <a href="#install">Install</a>
   <a href="#tour">The screen</a>
@@ -90,11 +91,13 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
   <a href="#styles">The 16 styles</a>
   <a href="#lanes">Lanes tab</a>
   <a href="#mess">Mess tab</a>
+  <a href="#groove">Groove tab</a>
+  <a href="#kick">Kick workshop</a>
   <a href="#rack">The rack: your own VSTs</a>
   <a href="#endless">ENDLESS mode</a>
   <a href="#learn">LEARN MIDI</a>
   <a href="#like">LIKE, UNDO, EXPORT</a>
-  <a href="#midi">MIDI out &amp; in</a>
+  <a href="#midi">MIDI &amp; outputs</a>
   <a href="#rules">The rules KOLV plays by</a>
   <a href="#recipes">Recipes</a>
   <a href="#demo">Demo vs full version</a>
@@ -103,12 +106,28 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 
 <main>
 <section class="hero">
-  <span class="lbl">Manual · MASKINHALLEN · v1.1</span>
+  <span class="lbl">Manual · MASKINHALLEN · v1.8</span>
   <h1>KOLV<span>The techno conductor that builds the track while it plays.</span></h1>
   <p class="lead">KOLV doesn't play a loop. It writes a whole techno track in real time: kick, hats, clicks, percussion, bass and stabs, shaped into an arc with an intro, groove, tension, drop and release. The beat stumbles, mutates and grows for hours without repeating, and it always lands on the one.</p>
   <p>All 235 sounds and 44 kits from BETONG are built in, so KOLV sounds right the moment you press play. Every label in KOLV can be shown in Swedish or English with the <span class="k">SV | EN</span> button. This manual uses the English names, with the Swedish one in grey where it helps.</p>
-  <figure class="shot"><a href="shots/kolv-manual.webp" target="_blank" rel="noopener"><img src="shots/kolv-manual.webp" alt="The KOLV interface: header with ideas, arc bar, six tracks with step grids, and the conductor controls" loading="lazy"></a><figcaption>KOLV in full. Header at the top, the arc under it, six tracks in the middle, and the three tabs at the bottom.</figcaption></figure>
+  <figure class="shot"><a href="shots/kolv.webp" target="_blank" rel="noopener"><img src="shots/kolv.webp" alt="The KOLV interface: header with ideas, arc bar, six tracks with step grids, and the four tabs" loading="lazy"></a><figcaption>KOLV in full. Header at the top, the arc under it, six tracks in the middle, and the four tabs at the bottom.</figcaption></figure>
 </section>
+
+<h2 id="fast"><small>START HERE</small>3 buttons. That's it.</h2>
+<ol class="steps">
+  <li>Press <b>play</b> in your DAW.</li>
+  <li>Press <span class="k">NEW IDEA</span>. Again. Again. Until you like it.</li>
+  <li>Press <span class="k">LIKE</span>. KOLV keeps that vibe.</li>
+</ol>
+<h3>Mess it up: 4 moves</h3>
+<div class="tbl"><table>
+<tr><th>Do this</th><th>You get</th></tr>
+<tr><td>Press <span class="k">SPARK</span></td><td>A surprise.</td></tr>
+<tr><td>Turn up <span class="k">CHAOS</span></td><td>More changes.</td></tr>
+<tr><td><span class="k">LANES</span> → <span class="k">RANDOMIZE LANES</span></td><td>Glitchy, broken rhythm.</td></tr>
+<tr><td><span class="k">MESS</span> → <span class="k">CRUSH</span> + <span class="k">PRESSURE</span></td><td>Dirt and weight.</td></tr>
+</table></div>
+<div class="note"><b>Not sure?</b> Press <span class="k">TRY</span> to hear a variant first. <b>Went too far?</b> Press <span class="k">◀</span> to go back. Everything below is only for when you want to know more.</div>
 
 <h2 id="quick"><small>01</small>Quick start: music in 60 seconds</h2>
 <ol class="steps">
@@ -131,10 +150,10 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 
 <h2 id="tour"><small>03</small>The screen</h2>
 <div class="grid2">
-  <div class="card"><h4>Header</h4><p>The KOLV logo (click it for the story of the Docklands boatyard), the current style and kit, the idea buttons, the phase you're in (INTRO, GROOVE ...), bar number, key, the energy meter and CPU.</p></div>
+  <div class="card"><h4>Header</h4><p>The KOLV logo (click it for the story of the Docklands boatyard), the current style and kit, the idea buttons (NEW IDEA, SIMILAR, SPARK, ◀ ▶, TRY), the phase you're in (INTRO, GROOVE ...), bar number, key, the energy meter and CPU.</p></div>
   <div class="card"><h4>The arc</h4><p>The bar under the header shows the whole track: every section, how long it is and where you are. DENSITY at the right shows how many hits the current phrase is allowed.</p></div>
-  <div class="card"><h4>Six tracks</h4><p>KICK, HAT, CLICK, PERC, BAS, STAB. Each has <span class="k">LOCK</span>, a step grid (bright = playing now, dim = resting), <span class="k">ECHO</span> send, <span class="k">LVL</span>, the sound button, a dice, <span class="k">FX</span>, <span class="k">SHOW</span> and <span class="k">M1–M4</span>.</p></div>
-  <div class="card"><h4>Three tabs</h4><p><span class="k">CONDUCTOR</span> runs the track. <span class="k">LANES</span> holds eight euclidean modulators. <span class="k">MESS</span> <span class="sv">(STÖK)</span> has crush, skew and the dub echo.</p></div>
+  <div class="card"><h4>Six tracks</h4><p>KICK, HAT, CLICK, PERC, BAS, STAB. Each has <span class="k">LOCK</span>, a length menu (<span class="k">AUTO ▾</span>), a step grid (bright = playing now, dim = resting), <span class="k">DENSITY</span>, <span class="k">TONE</span>, <span class="k">ECHO</span>, <span class="k">LVL</span>, the sound button, a dice, <span class="k">≈</span> (similar sound), <span class="k">FX</span>, <span class="k">SHOW</span> and <span class="k">M1–M4</span>.</p></div>
+  <div class="card"><h4>Four tabs</h4><p><span class="k">CONDUCTOR</span> runs the track. <span class="k">LANES</span> holds eight euclidean modulators. <span class="k">MESS</span> <span class="sv">(STÖK)</span> has crush, skew, the dub echo and the dark stage. <span class="k">GROOVE</span> handles micro-timing and space.</p></div>
 </div>
 <p>A small number next to a track name, like <span class="k">7/16</span>, means that track is running a different length from the others. That's polyrhythm, and it's on purpose.</p>
 
@@ -148,7 +167,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <tr><td><b>INTRO</b></td><td>15 → 50 %</td><td>Starts with kick and stab, the rest come in one by one. Only in the first arc.</td></tr>
 <tr><td><b>GROOVE</b></td><td>about 60 %</td><td>Everything plays, the energy breathes gently. The main body of the track.</td></tr>
 <tr><td><b>SPÄNNING</b> <span class="sv">tension</span></td><td>60 → 98 %</td><td>Builds hard. Percussion always joins, filters open.</td></tr>
-<tr><td><b>DROPP</b> <span class="sv">drop</span></td><td>34 %</td><td>4 or 8 bars without kick and bass. Then GROOVE slams back.</td></tr>
+<tr><td><b>DROPP</b> <span class="sv">drop</span></td><td>34 %</td><td>4 or 8 bars without kick and bass, often with a snare roll before it. Then GROOVE slams back.</td></tr>
 <tr><td><b>SLÄPP</b> <span class="sv">release</span></td><td>60 → 20 %</td><td>The track winds down.</td></tr>
 </table></div>
 <p>Each track joins when the energy passes its threshold:</p>
@@ -169,6 +188,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <tr><td><span class="k">SEED</span> + dice</td><td>The track's DNA. Same seed and style always gives the same track, at the same bar. The dice gives a new seed.</td></tr>
 <tr><td><span class="k">CHAOS</span> <span class="sv">KAOS</span></td><td>How many and how big the mutations are per phrase, and how fast the timbre wanders. 20–40 % is hypnotic, 70 %+ is restless.</td></tr>
 <tr><td><span class="k">ENERGY</span> + <span class="k">AUTO</span></td><td>See <a href="#arc">the arc</a>. AUTO on: the arc decides. Off: you decide.</td></tr>
+<tr><td><span class="k">SWAY</span> <span class="sv">SVAJ</span></td><td>Perc, click and hats get their own notes from a dark scale, each phrase can change key, and everything drifts slowly like tape. 0 = straight.</td></tr>
 <tr><td><span class="k">GROOVE</span> <span class="sv">SVÄNG</span></td><td>Swing on the odd 16ths. Never on the kick.</td></tr>
 <tr><td><span class="k">PUMP</span></td><td>Built-in sidechain: the kick pushes everything else down.</td></tr>
 <tr><td><span class="k">VOLUME</span></td><td>Master level with soft saturation.</td></tr>
@@ -176,10 +196,17 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <tr><td><span class="k">KIT</span> + dice</td><td>Which BETONG kit plays. AUTO picks one that fits the style and changes it when the style drifts.</td></tr>
 <tr><td><span class="k">PHRASE</span></td><td>Bars between mutations: 4, 8, 16 or 32. One change per phrase is what makes it hypnotic.</td></tr>
 <tr><td><span class="k">LENGTH</span></td><td>Bars per arc: 64, 128, 192, 256 or 512.</td></tr>
+<tr><td><span class="k">BUILD</span> <span class="sv">BYGGSÄTT</span></td><td>How the arc is built: Classic, Staircase, Hypnos, Pendulum, False ending, Dub tunnel, Straight in hard, Slow burn, Firewall or Chaos storm.</td></tr>
+<tr><td><span class="k">VARIATION</span></td><td>How different each new arc is. Sections get longer or shorter, swap places or are skipped. 0 = the same build every time.</td></tr>
 <tr><td><span class="k">ROT</span></td><td>Root key. Or play a key into KOLV from your MIDI keyboard and everything moves there.</td></tr>
-<tr><td><span class="k">CHANNELS</span></td><td>For MIDI OUT. See <a href="#midi">MIDI</a>.</td></tr>
+<tr><td><span class="k">ACCENT</span> <span class="sv">BETONING</span></td><td>Which 16ths get pushed forward on hat, click and perc: OFF, 1/4, OFFBEAT, EVERY 3RD, EVERY 5TH, 3+3+2 or LAST 16TH. EVERY 3RD and 5TH drift against the bar: polyrhythm.</td></tr>
+<tr><td><span class="k">MY LIBRARY</span> + <span class="k">...</span></td><td>Empty tracks take sounds from your own sample folder. KOLV listens to every sound and sorts it to the right track. NEW IDEA gives new sounds. The <span class="k">...</span> menu chooses the folder and rescans.</td></tr>
+<tr><td><span class="k">CHANNELS</span>, <span class="k">MIDI OUT</span>, <span class="k">MULTI OUT</span></td><td>See <a href="#midi">MIDI &amp; outputs</a>.</td></tr>
 <tr><td><span class="k">ENDLESS</span>, <span class="k">STYLE DRIFT</span>, <span class="k">KEY DRIFT</span></td><td>See <a href="#endless">ENDLESS mode</a>.</td></tr>
 <tr><td><span class="k">LOCK</span> per track</td><td>Freezes that track: no mutations, no timbre drift. Lock the kick and bass you love, let the rest evolve.</td></tr>
+<tr><td>Length <span class="k">AUTO ▾</span> per track</td><td>The track's length in steps. Different lengths drift apart and meet again: polyrhythm. AUTO = the style decides.</td></tr>
+<tr><td><span class="k">DENSITY</span> per track</td><td>Centre = as the conductor wants. Left thins out (accented hits stay), right fills the gaps with ghost hits.</td></tr>
+<tr><td><span class="k">TONE</span> per track</td><td>Tunes the track, two octaves down to one up. Double-click = zero.</td></tr>
 <tr><td><span class="k">LVL</span> / <span class="k">ECHO</span> per track</td><td>Level (drag to zero to mute) and how much goes to the dub echo.</td></tr>
 </table></div>
 
@@ -188,6 +215,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
   <div class="card"><h4>NEW IDEA <span class="sv">NY IDÉ</span></h4><p>A whole new track: new seed, style AUTO, kit AUTO, a new key, new lanes and sometimes a touch of skew or crush.</p></div>
   <div class="card"><h4>SIMILAR <span class="sv">LIKNANDE</span></h4><p>Keeps the style and kit that are playing, gives a new pattern. Perfect when the sound is right but the groove isn't.</p></div>
   <div class="card"><h4>SPARK <span class="sv">GNISTA</span></h4><p>One unexpected change while the track keeps going: a new sound on a track, a new lane, echo, a new kit, chaos, skew/crush or swing. The status line tells you what happened.</p></div>
+  <div class="card"><h4>TRY <span class="sv">PROVA</span></h4><p>Makes a variant (B) of what's playing (A). Switch A/B, slide <b>MORPH</b> to glide between them, <span class="k">✓</span> keeps B, <span class="k">✕</span> goes back to A. The old one stays behind the ◀ arrow.</p></div>
   <div class="card"><h4>◀ ▶</h4><p>Step back and forward through your last 64 ideas. Your knob tweaks are saved with each idea when you leave it.</p></div>
 </div>
 
@@ -201,7 +229,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
   <li><b>Every sound in the library</b>, sorted into Kicks, Hats and cymbals, Clap and snare, Perc, Bass, Stabs and chords, Textures, Leads, Voices, FX and Forge.</li>
   <li><b>Favourites</b>, <b>MASKINHALLEN</b> and <b>Load VST3/AU...</b>: see <a href="#rack">the rack</a>.</li>
 </ul>
-<p>The <b>dice</b> next to the sound button gives a new sound of the same kind. The conductor's macros shape every sound: M1 is openness (how long it rings, follows the energy), M2 timbre, M3 drum pitch, M4 drive.</p>
+<p>The <b>dice</b> next to the sound button gives a new sound of the same kind. <span class="k">≈</span> gives a sound that is <b>almost</b> like the current one, from KOLV's sounds and your own library; press again for the next. On KICK and PERC the sound menu also has the <a href="#kick">KICK WORKSHOP</a>. The conductor's macros shape every sound: M1 is openness (how long it rings, follows the energy), M2 timbre, M3 drum pitch, M4 drive.</p>
 
 <h2 id="styles"><small>08</small>The 16 styles</h2>
 <p>A style is a rhythm grammar: a base pattern per track, which steps are allowed to fill in, polymeter lengths, swing, how late things may stumble, which tracks change most and which bass notes are allowed. The pattern drifts away from the base and is pulled back the further it goes. Things disappear and return. It's hypnosis, not drift.</p>
@@ -242,8 +270,37 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <div class="grid2">
   <div class="card"><h4>CRUSH <span class="sv">KROSS</span></h4><p>Lo-fi bits and sample rate on everything except the kick.</p></div>
   <div class="card"><h4>SKEW <span class="sv">SKEV</span></h4><p>Tape wobble, wow and flutter, on everything except the kick.</p></div>
+  <div class="card"><h4>RUMBLE <span class="sv">MULLER</span></h4><p>The kick through a dark concrete room, only the bass left and ducked by the kick: the rumble under hard techno.</p></div>
+  <div class="card"><h4>PRESSURE <span class="sv">TRYCK</span></h4><p>The kick is clipped hard, everything else is parallel-compressed and saturated, and the master is pushed. More = fatter and denser.</p></div>
+  <div class="card"><h4>DARKNESS <span class="sv">MÖRKER</span></h4><p>Everything but the kick loses its sparkling top end. Dark hats, dark perc, nothing cheerful.</p></div>
   <div class="card"><h4>DUB ECHO</h4><p>Tempo-synced ping-pong with TIME (1/16 to 5/16), FEEDBACK, TONE and LEVEL. Feed it with each track's ECHO knob, or throw single hits in with an Eko-kast lane.</p></div>
 </div>
+
+<h2 id="groove"><small>10b</small>Groove tab <span class="sv">GLAPP + TOMRUM</span></h2>
+<p>Micro-timing and space, built from GLAPP and TOMRUM. Everything at zero = straight, exactly as before.</p>
+<div class="tbl"><table>
+<tr><th>Control</th><th>What it does</th></tr>
+<tr><td><span class="k">DRAG</span> per track</td><td>Moves the track before (minus) or after (plus) the grid, −15 to +40 ms.</td></tr>
+<tr><td><span class="k">INERTIA</span> <span class="sv">TRÖGHET</span></td><td>Hit after hit on the same track lands later and later, like a heavy hand.</td></tr>
+<tr><td><span class="k">ORBIT</span> <span class="sv">BANA</span></td><td>The timing circles slowly over eight bars, differently for each track.</td></tr>
+<tr><td><span class="k">SPACE</span> <span class="sv">LUFT</span></td><td>Removes hits but keeps the kick, accents and beats. The groove is built from what's missing.</td></tr>
+<tr><td><span class="k">OFF-TIME</span> <span class="sv">OTAKT</span></td><td>Perfect off-time: each position in the bar gets its own small error, the same every bar. Like a carefully recorded human.</td></tr>
+<tr><td><span class="k">GROOVE ▾</span> <span class="sv">GUNG</span></td><td>Six ready-made grooves that set everything at once: STRAIGHT, COLOGNE SCHOOL, MICRO FUNK, PERFECT OFF-TIME, ACCORDION DRAG, STUDIO DUB.</td></tr>
+<tr><td><span class="k">NAV</span></td><td>Listens to BETONG. KOLV swings with BETONG's swing and drag, and PUMP and RUMBLE duck where BETONG's kick hits. <b>ON + MUTE KICK</b>: BETONG has the kick. Turn on NAV in BETONG too. Green dot = KOLV hears BETONG.</td></tr>
+</table></div>
+
+<h2 id="kick"><small>10c</small>Kick workshop <span class="sv">KICKVERKSTAD</span></h2>
+<p>Build your own kick. Open it from the sound menu on KICK or PERC: <b>KICK WORKSHOP...</b>. Six knobs and the kick's waveform. The change is heard when you let go of the knob. Double-click a knob to reset it.</p>
+<div class="tbl"><table>
+<tr><th>Knob</th><th>Shapes</th></tr>
+<tr><td><span class="k">TOP</span></td><td>Where the pitch starts.</td></tr>
+<tr><td><span class="k">BOTTOM</span></td><td>Where the pitch ends: the body.</td></tr>
+<tr><td><span class="k">SWEEP</span></td><td>How fast the pitch falls.</td></tr>
+<tr><td><span class="k">LENGTH</span></td><td>How long the kick rings.</td></tr>
+<tr><td><span class="k">CLICK</span></td><td>The attack at the start.</td></tr>
+<tr><td><span class="k">DIRT</span></td><td>Distortion.</td></tr>
+</table></div>
+<p><span class="k">RANDOM</span> rolls a new kick.</p>
 
 <h2 id="rack"><small>11</small>The rack: play your own VSTs</h2>
 <p>Every track can play any VST3 or AU instead of a sample. Click the sound button › <b>Load VST3/AU...</b> and pick, say, BETONG for drums, ARMERING for bass and TURBIN for the stab. KOLV plays the plugin, and the pump and levels still apply. Pick a sound in the same menu to go back.</p>
@@ -280,12 +337,13 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
   <li><span class="k">EXPORT MIDI...</span> saves 64–2048 bars as a MIDI file, one track per instrument, with tempo. Drag it into your DAW and finish the track by hand.</li>
 </ul>
 
-<h2 id="midi"><small>15</small>MIDI out &amp; in</h2>
+<h2 id="midi"><small>15</small>MIDI &amp; outputs</h2>
 <p><span class="k">MIDI OUT</span> sends KOLV's notes onward so you can drive any instrument in your DAW. <span class="k">CHANNELS</span>:</p>
 <ul>
   <li><b>GM (drums 10)</b>: drums on channel 10, bass on 1, stab on 2.</li>
   <li><b>ONE PER TRACK</b>: KICK 1, HAT 2, CLICK 3, PERC 4, BAS 5, STAB 6.</li>
 </ul>
+<p><span class="k">MULTI OUT</span> gives every track its own audio output in your DAW (KICK, HAT ...), so you can mix and record each part on its own channel. Off: everything comes out of the main output.</p>
 <p>Routing the MIDI to other tracks is done in your DAW. <b>MIDI in:</b> play a key into KOLV and the whole track moves to that root (latched until you change ROT).</p>
 
 <h2 id="rules"><small>16</small>The rules KOLV plays by</h2>
@@ -316,7 +374,7 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <tr><td>Live controls</td><td>CHAOS, ENERGY + AUTO, GROOVE, VOLUME, STYLE, LOCK, LVL, ECHO, CRUSH</td><td>Everything</td></tr>
 <tr><td>Dice &amp; SPARK</td><td>—</td><td>✓</td></tr>
 <tr><td>Kits, sound choice, KOLV synths</td><td>—</td><td>✓ 44 kits, 235 sounds</td></tr>
-<tr><td>Lanes &amp; most of MESS</td><td>—</td><td>✓</td></tr>
+<tr><td>Lanes, GROOVE tab &amp; most of MESS</td><td>—</td><td>✓</td></tr>
 <tr><td>Rack, FX slots, M1–M4</td><td>—</td><td>✓</td></tr>
 <tr><td>LEARN MIDI, LIKE, EXPORT MIDI, MIDI OUT</td><td>—</td><td>✓</td></tr>
 <tr><td>Saves with your project</td><td>—</td><td>✓</td></tr>
