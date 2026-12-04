@@ -12,7 +12,6 @@ Hemsida för Phunkshunz AUDIO och techno-serien MASKINHALLEN. Ligger på GitHub 
 ## Ändra saker
 
 - **Köplänkar:** längst ner i `index.html`, `const SHOP = { … }`. Klistra in Payhip-länken för varje maskin. Tom länk = knappen går till hela butiken.
-- **Rabattkod:** sök på `jim.paa` i `index.html`.
 - **Gratis-nedladdningar:** BETONG och GLAPP länkar direkt till senaste GitHub-releasen i sina repon.
 
 - **Ny video:** lägg `namn.mp4` och `namn.jpg` i `videos/`, lägg sedan till en rad i `const VIDEOS = [ … ]` i `videos.html`. Länken blir `videos.html#namn`. Håll filerna små (under ~10 MB), GitHub gillar inte stora filer.
