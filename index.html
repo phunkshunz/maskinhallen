@@ -186,12 +186,28 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:600px){.xbar{font-size:13px;gap:8px;padding:8px 10px 8px 14px;bottom:10px}.xbar .xl{display:none}}
 body.xmas{padding-bottom:70px}
 .xon{display:none}body.xmas .xon{display:inline}body.xmas .xoff{display:none}
+
+/* xmas fun */
+.logo{position:relative}
+.santa{display:none;position:absolute;left:-10px;top:-22px;width:46px;height:40px;transform:rotate(-18deg);pointer-events:none;z-index:2}
+body.xmas .santa{display:block}
+body.xmas nav{overflow:visible}
+body.xmas .deal{background:repeating-linear-gradient(135deg,#c8102e 0 22px,#a50d26 22px 44px);color:#fff;font-size:18px;padding:14px 16px;border-bottom:3px solid #fff}
+body.xmas .deal b{background:#fff;color:#c8102e}
+body.xmas .xbar{background:#c8102e;color:#fff;border:3px solid #fff;animation:jingle 2.4s ease-in-out infinite}
+body.xmas .xbar b{background:#fff;color:#c8102e}
+@keyframes jingle{0%,80%,100%{transform:translateX(-50%) rotate(0)}84%{transform:translateX(-50%) rotate(-4deg)}88%{transform:translateX(-50%) rotate(4deg)}92%{transform:translateX(-50%) rotate(-2deg)}96%{transform:translateX(-50%) rotate(2deg)}}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden;display:none}
+body.xmas .snow{display:block}
+.snow i{position:absolute;top:-20px;color:#fff;opacity:.8;font-style:normal;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.snow{display:none!important}body.xmas .xbar{animation:none}}
 </style>
 </head>
 <body>
-<a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span class="xon">🎄 DECEMBER SPECIAL · All 13 machines <s>€89</s> €48.95 with code <b>SILENT909</b> · ends 31 Dec · BETONG + GLAPP free ↗</span><span class="xoff">All 13 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</span></a>
+<a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span class="xon">🎅🎄 DECEMBER SPECIAL 🎄🎅 · All 13 machines <s>€89</s> €48.95 with code <b>SILENT909</b> · ends 31 Dec · BETONG + GLAPP free ↗</span><span class="xoff">All 13 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</span></a>
 <nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="MASKINHALLEN by Phunkshunz AUDIO"><svg class="mk" viewBox="0 0 1000 1000" aria-hidden="true">
+  <a class="logo" href="#top" aria-label="MASKINHALLEN by Phunkshunz AUDIO"><svg class="santa" viewBox="0 0 60 52" aria-hidden="true"><path d="M6 40 C10 18 26 4 44 8 C52 10 56 20 54 30 C50 24 44 22 40 24 C36 30 34 36 34 40 Z" fill="#c8102e"/><rect x="2" y="38" width="38" height="10" rx="5" fill="#fff"/><circle cx="54" cy="32" r="6" fill="#fff"/></svg><svg class="mk" viewBox="0 0 1000 1000" aria-hidden="true">
 <path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#3a3e45" stroke-width="75.0" stroke-linecap="round"/>
 <path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#ffb23f" stroke-width="75.0" stroke-linecap="round"/>
 <line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#f2f4f6" stroke-width="24.0" stroke-linecap="round"/>
@@ -607,7 +623,8 @@ function tog(e){e.stopPropagation();const on=v.muted;if(on&&v.currentTime>1)v.cu
 b.addEventListener('click',tog);f.addEventListener('click',tog);
 if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{});}else v.pause();}),{threshold:.35}).observe(v);});
 </script>
-<a class="xbar xon" id="xbar" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span>🎄 <span class="xl">All 13 machines </span><s>€89</s> €48.95</span><b>SILENT909</b></a>
+<a class="xbar xon" id="xbar" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span>🎅 <span class="xl">All 13 machines </span><s>€89</s> €48.95</span><b>SILENT909</b></a>
 <script>(function(){if(Date.now()<Date.parse("2026-12-31T23:00:00Z"))document.body.classList.add("xmas");else{var x=document.getElementById("xbar");if(x)x.remove();}})();</script>
+<div class="snow" id="snow"></div><script>(function(){if(!document.body.classList.contains("xmas"))return;var s=document.getElementById("snow"),f=["❄","❅","❆","•"];for(var i=0;i<28;i++){var e=document.createElement("i");e.textContent=f[i%4];e.style.left=Math.random()*100+"vw";e.style.fontSize=(8+Math.random()*14)+"px";e.style.animationDuration=(7+Math.random()*9)+"s";e.style.animationDelay=(-Math.random()*15)+"s";s.appendChild(e);}})();</script>
 </body>
 </html>
