@@ -178,10 +178,18 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .sreel h4 span{color:var(--amber)}
 .sreel p{margin:0 0 20px;max-width:520px}
 @media (max-width:760px){.sreel{grid-template-columns:1fr;padding:20px;gap:24px}.sreel .reel-frame{max-width:300px;margin:0 auto;width:100%}}
+
+/* xmas deal 2026 */
+.xbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:var(--amber,#ffb23f);color:var(--bg,#0e0f11);font:700 15px/1.2 Inter,sans-serif;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.5);text-decoration:none;white-space:nowrap;max-width:calc(100vw - 24px)}
+.xbar b{font-family:'JetBrains Mono',monospace;background:var(--bg,#0e0f11);color:var(--amber,#ffb23f);padding:4px 10px;border-radius:6px}
+.xbar s{opacity:.6}
+@media (max-width:600px){.xbar{font-size:13px;gap:8px;padding:8px 10px 8px 14px;bottom:10px}.xbar .xl{display:none}}
+body.xmas{padding-bottom:70px}
+.xon{display:none}body.xmas .xon{display:inline}body.xmas .xoff{display:none}
 </style>
 </head>
 <body>
-<a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">All 13 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</a>
+<a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span class="xon">🎄 DECEMBER SPECIAL · All 13 machines <s>€89</s> €48.95 with code <b>SILENT909</b> · ends 31 Dec · BETONG + GLAPP free ↗</span><span class="xoff">All 13 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</span></a>
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="MASKINHALLEN by Phunkshunz AUDIO"><svg class="mk" viewBox="0 0 1000 1000" aria-hidden="true">
 <path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#3a3e45" stroke-width="75.0" stroke-linecap="round"/>
@@ -213,7 +221,7 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="facts">
     <div><b>15</b><span>machines</span></div>
     <div><b>2 free</b><span>BETONG + GLAPP</span></div>
-    <div><b>€89</b><span>all 13 machines</span></div>
+    <div><b><span class="xon">€48.95</span><span class="xoff">€89</span></b><span><span class="xon">all 13 · code SILENT909</span><span class="xoff">all 13 machines</span></span></div>
     <div><b>Mac · Win · Linux</b><span>VST3 · AU · LV2</span></div>
   </div>
 </div></header>
@@ -344,7 +352,7 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="machines" style="border-top:1px solid var(--edge)"><div class="wrap">
   <div class="shead"><div><span class="lbl">The series</span><h2 class="disp">The machines.</h2></div>
   <p>Every machine is €20. Free updates for life. <b style="color:var(--cold)">Every machine has a free demo</b>: grab it from the card and try before you buy.</p></div>
-  <div class="bundle rv"><div><span class="lbl">The whole hall</span><h3 class="disp">All 13 machines. <span>€89.</span></h3><p>Every paid machine, plus every future update.</p></div><a class="btn solid" data-buy="bundle" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Get the bundle</a></div>
+  <div class="bundle rv"><div><span class="lbl">The whole hall</span><h3 class="disp">All 13 machines. <span class="xon"><s style="opacity:.5">€89</s> <span>€48.95.</span></span><span class="xoff"><span>€89.</span></span></h3><p><span class="xon">December special: use code <b>SILENT909</b> at checkout, until 31 Dec. </span>Every paid machine, plus every future update.</p></div><a class="btn solid" data-buy="bundle" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Get the bundle</a></div>
   <div class="sreel rv" id="machines-reel">
   <div class="reel-frame" data-reel><video src="videos/reels/MASKINHALLEN-reel-10-machines.mp4" poster="videos/reels/MASKINHALLEN-reel-10-machines.jpg" muted loop playsinline preload="none"></video><button class="reel-sound" type="button">🔊 Tap for sound</button></div>
   <div><span class="lbl">New reel · Real footage</span><h4>The machines, <span>running.</span></h4>
@@ -599,5 +607,7 @@ function tog(e){e.stopPropagation();const on=v.muted;if(on&&v.currentTime>1)v.cu
 b.addEventListener('click',tog);f.addEventListener('click',tog);
 if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){v.preload='auto';v.play().catch(()=>{});}else v.pause();}),{threshold:.35}).observe(v);});
 </script>
+<a class="xbar xon" id="xbar" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span>🎄 <span class="xl">All 13 machines </span><s>€89</s> €48.95</span><b>SILENT909</b></a>
+<script>(function(){if(Date.now()<Date.parse("2026-12-31T23:00:00Z"))document.body.classList.add("xmas");else{var x=document.getElementById("xbar");if(x)x.remove();}})();</script>
 </body>
 </html>
