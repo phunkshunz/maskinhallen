@@ -1,0 +1,37 @@
+name: Hämta demos till downloads/
+
+# Kör för hand (Actions > Hämta demos > Run workflow). Laddar ner demozipparna från
+# releasen demo-senaste i maskinrepona och lägger dem i downloads/.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/hamta-demos.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  hamta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ladda ner
+        run: |
+          set -e
+          for p in Rela-Vst:RELA Kugge-VSTi:KUGGE Glod-Vst3:GLOD; do
+            repo=${p%%:*}; n=${p#*:}
+            for os in macOS Windows Linux; do
+              curl -fsSL -o "downloads/$n-DEMO-$os.zip" "https://github.com/phunkshunz/$repo/releases/download/demo-senaste/$n-DEMO-$os.zip"
+            done
+          done
+          ls -la downloads/*-DEMO-*.zip
+      - name: Länka sajten till downloads/
+        run: |
+          sed -i -E 's#https://github.com/phunkshunz/(Rela-Vst|Kugge-VSTi|Glod-Vst3)/releases/download/demo-senaste/#downloads/#g' index.html
+          sed -i -E 's#https://github.com/phunkshunz/(Rela-Vst|Kugge-VSTi|Glod-Vst3)/releases/download/demo-senaste/#../downloads/#g' m/rela.html m/kugge.html m/glod.html
+      - name: Spara
+        run: |
+          git config user.name "demos"; git config user.email "demos@users.noreply.github.com"
+          git add downloads index.html m
+          git commit -m "Demozippar för RELÄ, KUGGE och GLÖD i downloads/" || echo "inget nytt"
+          git push
