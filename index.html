@@ -104,6 +104,10 @@ section{padding:88px 0}
 .bundle p{margin:0;max-width:560px}
 .shot{position:relative;display:block;overflow:hidden}
 #new .card{border-color:var(--amber)}
+.hero-grid{grid-template-columns:1fr}
+.newhall{margin-top:40px}
+.newhall .grid{margin-top:14px}
+.hero{padding-top:56px}
 .shot .zoom{position:absolute;right:10px;bottom:10px;font:700 12px/1 'JetBrains Mono',monospace;background:rgba(14,15,17,.85);color:var(--amber);border:1px solid var(--edge2);border-radius:6px;padding:7px 9px;opacity:0;transition:opacity .2s}
 .shot:hover .zoom,.shot:focus-visible .zoom{opacity:1}
 .shot img{transition:transform .4s}
@@ -231,30 +235,10 @@ body.xmas .xtag{display:block}
   <span class="lbl">Phunkshunz AUDIO · Stockholm</span>
   <h1 class="disp">Maskin<span>hallen</span></h1>
   <p class="lead">18 techno machines built for skewed, dragging, hypnotic grooves that always land on the one. Two of them are free. Start there.</p>
-  <p class="news"><b>Just landed</b> · Three new machines: <b>KUGGE</b>, <b>GLÖD</b> and <b>RELÄ</b>. All in the bundle. <a href="#new" style="color:var(--amber);font-weight:800">See them →</a></p>
-  <div class="cta"><a class="btn solid" href="#new">See the new machines</a><a class="btn" href="#free">Get BETONG + GLAPP free</a></div>
+  <div class="cta"><a class="btn solid" href="#free">Get BETONG + GLAPP free</a><a class="btn" href="#machines">See all machines</a></div>
   </div>
-  <figure class="reel-hero" aria-label="MASKINHALLEN reel">
-    <span class="reel-tag">▶ NEW REEL</span>
-    <div class="reel-frame" id="reelFrame">
-      <video id="reelV" src="videos/reels/MASKINHALLEN-reel-9-betong-glapp.mp4" poster="videos/reels/MASKINHALLEN-reel-9-betong-glapp.jpg" autoplay muted loop playsinline preload="metadata"></video>
-      <button class="reel-sound" id="reelSound" type="button">🔊 Tap for sound</button>
-    </div>
-    <figcaption>BETONG + GLAPP · <b>FREE</b> · full versions</figcaption>
-  </figure>
   </div>
-  <div class="facts">
-    <div><b>18</b><span>machines</span></div>
-    <div><b>2 free</b><span>BETONG + GLAPP</span></div>
-    <div><b><span class="xon">€48.95</span><span class="xoff">€89</span></b><span><span class="xon">all 16 · code SILENT909</span><span class="xoff">all 16 machines</span></span></div>
-    <div><b>Mac · Win · Linux</b><span>VST3 · AU · LV2</span></div>
-  </div>
-</div></header>
-
-<section id="new" style="border-top:1px solid var(--edge)"><div class="wrap">
-  <div class="shead"><div><span class="lbl">Just landed</span><h2 class="disp">New in the hall.</h2></div>
-  <p>Three new machines, €20 each, free demo of every one. <b style="color:var(--amber)">All three are in the bundle.</b></p></div>
-  <div class="grid"><article class="card rv">
+  <div id="new" class="newhall"><span class="lbl" style="color:var(--amber)">Just landed · in the bundle</span><div class="grid"><article class="card rv">
   <a class="shot" href="m/kugge.html"><img src="shots/kugge-s.webp" alt="KUGGE plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">SEQUENCER</span><span class="chip new">NEW</span></div>
@@ -281,8 +265,14 @@ body.xmas .xtag{display:block}
     <p><a href="#rela" style="color:var(--amber);font-weight:700">Free demo + details ↓</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="rela" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Buy RELÄ</a></div>
   </div>
-</article></div>
-</div></section>
+</article></div></div>
+  <div class="facts">
+    <div><b>18</b><span>machines</span></div>
+    <div><b>2 free</b><span>BETONG + GLAPP</span></div>
+    <div><b><span class="xon">€48.95</span><span class="xoff">€89</span></b><span><span class="xon">all 16 · code SILENT909</span><span class="xoff">all 16 machines</span></span></div>
+    <div><b>Mac · Win · Linux</b><span>VST3 · AU · LV2</span></div>
+  </div>
+</div></header>
 
 <section id="free"><div class="wrap">
   <div class="shead"><div><span class="lbl">Free · no email needed</span><h2 class="disp">Start here.</h2></div>
