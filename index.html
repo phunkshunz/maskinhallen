@@ -220,6 +220,10 @@ body.xmas .xtag{display:block}
 .xtag b{display:block;font:800 13px/1 'JetBrains Mono',monospace;background:#c8102e;color:#fff;padding:6px 2px;border-radius:5px;margin:6px 0;letter-spacing:.02em}
 .xtag .p{font-size:16px;font-weight:900;display:block}
 @media (max-width:600px){.xtag{width:78px;padding:8px 6px 8px 8px;font-size:10px}.xtag b{font-size:11px}.xtag .p{font-size:13px}.xtag .e{font-size:20px}}
+
+/* tight free section */@media (min-width:901px){#free .free-wrap{grid-template-columns:1fr 1fr}}#free .free-card{grid-template-columns:1fr;display:flex;flex-direction:column}#free .free-card .shot{background:var(--card);padding:16px 16px 0;border-bottom:0}#free .free-card img{box-shadow:0 2px 12px rgba(38,38,42,.18);border-radius:6px}#free .fc-body{padding:20px 24px 24px;font-size:16px;line-height:1.5;display:flex;flex-direction:column;flex:1}#free .fc-body h3{font-size:clamp(40px,4.4vw,56px);margin-top:10px}#free .fc-body .tagline{margin:4px 0 8px}#free .fc-body p{margin:6px 0}#free .fc-body .feats{margin:8px 0}#free .fc-body .dl{margin-top:auto;padding-top:10px}#free .fc-body .plat{font-size:12px}
+
+/* hero collage */@media (min-width:901px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)!important;gap:44px}.hero-grid h1{font-size:clamp(52px,6vw,100px)}}.hero-art{display:block}.hero-art img{width:100%;height:auto;border-radius:14px;box-shadow:0 12px 40px rgba(38,38,42,.25);transform:rotate(1.2deg);transition:transform .3s}.hero-art:hover img{transform:rotate(0) scale(1.01)}@media (max-width:900px){.hero-grid{grid-template-columns:1fr!important}.hero-art{margin-top:28px}.hero-art img{transform:none}}
 </style>
 </head>
 <body>
@@ -243,8 +247,8 @@ body.xmas .xtag{display:block}
   <p class="lead">18 techno machines built for skewed, dragging, hypnotic grooves that always land on the one. Two of them are free. Start there.</p>
   <div class="cta"><a class="btn solid" href="#free">Get BETONG + GLAPP free</a><a class="btn" href="#machines">See all machines</a></div>
   </div>
+  <a class="hero-art" href="#drums" aria-label="See all machines"><img src="img/hero-collage.webp" alt="All MASKINHALLEN machines" width="1120" height="900"></a>
   </div>
-  
   <div class="facts">
     <div><b>18</b><span>machines</span></div>
     <div><b>2 free</b><span>BETONG + GLAPP</span></div>
