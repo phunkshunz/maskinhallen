@@ -82,6 +82,7 @@ section{padding:88px 0}
 .dl{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
 @media (max-width:820px){.free-card{grid-template-columns:1fr}.fc-body{padding:24px}}
 /* paid grid */
+.zone{position:relative;padding:2px 0 44px;margin-top:40px;background:var(--z);box-shadow:0 0 0 100vmax var(--z);clip-path:inset(0 -100vmax)}.zone .group{margin-top:34px;color:var(--white);border-bottom-color:rgba(38,38,42,.25)}.z-drums{--z:#e6cf9c}.z-synths{--z:#b5cdb7}.z-fx{--z:#e3bccb}
 .group{margin:56px 0 18px;padding-bottom:10px;border-bottom:1px solid var(--edge)}
 .group:first-of-type{margin-top:0}
 .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -441,7 +442,7 @@ body.xmas .xtag{display:block}
   <div><span class="lbl">New reel · Real footage</span><h4>The machines, <span>running.</span></h4>
   <p>KOLV, FRÄS, FUKT, KULVERT, SPÅN and VENTIL straight out of the DAW, over raw 132 BPM techno. Every machine has a free demo.</p>
   <a class="btn solid" href="#free">Try them free</a></div>
-</div><h3 class="group lbl">Drums &amp; groove</h3><div class="grid"><article class="card rv" id="kugge">
+</div><div class="zone z-drums"><h3 class="group lbl">Drums &amp; groove</h3><div class="grid"><article class="card rv" id="kugge">
   <a class="shot" href="m/kugge.html"><img src="shots/kugge-s.webp" alt="KUGGE plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">STEP SEQUENCER</span><span class="chip new">NEW</span><span class="plat">Mac + Windows + Linux</span></div>
@@ -489,7 +490,7 @@ body.xmas .xtag{display:block}
     <p class="demo-dl">FREE DEMO ↓ <a href="downloads/SPAN-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SPAN-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SPAN-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="span" href="https://payhip.com/b/IFrN9" target="_blank" rel="noopener">Buy SPÅN</a></div>
   </div>
-</article></div><h3 class="group lbl">Synths &amp; bass</h3><div class="sreel rv" id="synth-reel">
+</article></div></div><div class="zone z-synths"><h3 class="group lbl">Synths &amp; bass</h3><div class="sreel rv" id="synth-reel">
   <div class="reel-frame" data-reel><video src="videos/reels/MASKINHALLEN-reel-8-synth-division.mp4" poster="videos/reels/MASKINHALLEN-reel-8-synth-division.jpg" muted loop playsinline preload="none"></video><button class="reel-sound" type="button">🔊 Tap for sound</button></div>
   <div><span class="lbl">New reel · Synth division</span><h4>Seven synths. <span>Built to hurt.</span></h4>
   <p>ARMERING, TURBIN, SMIDET, GRUND, SPÅN, FASFEL and ALLANROP over raw 140 BPM acid techno. Every one has a free demo, €20 each, or all 16 machines for €89.</p>
@@ -583,7 +584,7 @@ body.xmas .xtag{display:block}
   <div><span class="lbl">New reel · Hard machines</span><h4>Filters, throws, <span>stutters.</span></h4>
   <p>The machines straight out of the DAW over 145 BPM industrial techno. Every cut in the picture follows a move in the music.</p>
   <a class="btn solid" href="#free">Get BETONG + GLAPP free</a></div>
-</div><h3 class="group lbl">Effects</h3><div class="grid"><article class="card rv" id="glod">
+</div></div><div class="zone z-fx"><h3 class="group lbl">Effects</h3><div class="grid"><article class="card rv" id="glod">
   <a class="shot" href="m/glod.html"><img src="shots/glod-s.webp" alt="GLÖD plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">TUBE BBD</span><span class="chip new">NEW</span><span class="plat">Mac + Windows + Linux</span></div>
@@ -644,6 +645,7 @@ body.xmas .xtag{display:block}
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="kulvert" href="https://payhip.com/b/9o0YI" target="_blank" rel="noopener">Buy KULVERT</a></div>
   </div>
 </article></div>
+</div>
 </div></section>
 
 <section id="control-room" style="border-top:1px solid var(--edge)"><div class="wrap"><div class="sreel rv">
