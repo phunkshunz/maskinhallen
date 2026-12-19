@@ -16,11 +16,11 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ece6d9">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e0f11;--panel:#17181b;--card:#1c1e22;--well:#0b0c0d;--edge:#2a2d32;--edge2:#3a3e45;--amber:#ffb23f;--cold:#9fd3e6;--white:#f2f4f6;--text:#d5d9dd;--grey:#8a9097;--dim:#5e636a}
+:root{--bg:#ece6d9;--panel:#f5f1e8;--card:#faf7f0;--well:#e4ddcf;--edge:#d9d1c1;--edge2:#b9b09f;--amber:#d2541f;--cold:#1f6f8b;--white:#26262a;--text:#3a3833;--grey:#6b665c;--dim:#8a8478}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 Inter,system-ui,sans-serif}
@@ -28,8 +28,8 @@ a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 .disp{font-weight:900;letter-spacing:-.02em;line-height:.95;color:var(--white);margin:0}
 .lbl{font:700 13px/1.4 'JetBrains Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--grey)}
-.stripe{height:10px;background:repeating-linear-gradient(-45deg,#dea034 0 14px,var(--bg) 14px 28px)}
-nav{position:sticky;top:0;z-index:10;background:rgba(14,15,17,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+.stripe{height:10px;background:repeating-linear-gradient(-45deg,#b8461a 0 14px,var(--bg) 14px 28px)}
+nav{position:sticky;top:0;z-index:10;background:rgba(236,230,217,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
 nav .wrap{display:flex;align-items:center;gap:20px;height:64px}
 .logo{font-weight:900;letter-spacing:.24em;color:var(--white);text-decoration:none;font-size:15px;display:inline-flex;align-items:center;gap:12px}
 .logo .mk{width:34px;height:34px;flex:none}
@@ -41,10 +41,10 @@ nav .links a:hover,nav .links a[aria-current]{color:var(--white)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--edge2);background:none;color:var(--text);font:700 15px/1 Inter,sans-serif;text-decoration:none;cursor:pointer;transition:border-color .15s,color .15s,background .15s}
 .btn:hover{border-color:var(--amber);color:var(--amber)}
 .btn.solid{background:var(--amber);border-color:var(--amber);color:var(--bg)}
-.btn.solid:hover{background:#ffc366;color:var(--bg)}
+.btn.solid:hover{background:#e06a35;color:var(--bg)}
 .btn.done{border-color:var(--cold);color:var(--cold)}
 .btn:focus-visible,a:focus-visible{outline:3px solid var(--cold);outline-offset:3px}
-header{padding:64px 0 40px;border-bottom:1px solid var(--edge);background:radial-gradient(700px 420px at 85% 0%,rgba(255,178,63,.10),transparent 60%)}
+header{padding:64px 0 40px;border-bottom:1px solid var(--edge);background:radial-gradient(700px 420px at 85% 0%,rgba(210,84,31,.10),transparent 60%)}
 header h1{font-size:clamp(52px,10vw,120px)}
 header h1 span{color:var(--amber)}
 header p{max-width:640px;font-size:clamp(18px,2.2vw,22px);margin:22px 0 0}
@@ -64,7 +64,7 @@ header p{max-width:640px;font-size:clamp(18px,2.2vw,22px);margin:22px 0 0}
 .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:48px 0 72px}
 @media (max-width:820px){.list{grid-template-columns:1fr}}
 .v{background:var(--panel);border:1px solid var(--edge);border-radius:14px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
-.v.hit{border-color:var(--amber);box-shadow:0 0 0 3px rgba(255,178,63,.25)}
+.v.hit{border-color:var(--amber);box-shadow:0 0 0 3px rgba(210,84,31,.25)}
 .v video{width:100%;aspect-ratio:16/9;display:block;background:var(--well)}
 .v .body{padding:20px 22px 22px}
 .v h2{font-size:clamp(34px,4vw,46px);display:flex;align-items:center;gap:12px;flex-wrap:wrap}
@@ -78,8 +78,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{text-decoration:none}
 
 /* xmas deal 2026 */
-.xbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:var(--amber,#ffb23f);color:var(--bg,#0e0f11);font:700 15px/1.2 Inter,sans-serif;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.5);text-decoration:none;white-space:nowrap;max-width:calc(100vw - 24px)}
-.xbar b{font-family:'JetBrains Mono',monospace;background:var(--bg,#0e0f11);color:var(--amber,#ffb23f);padding:4px 10px;border-radius:6px}
+.xbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:var(--amber,#d2541f);color:var(--bg,#ece6d9);font:700 15px/1.2 Inter,sans-serif;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.5);text-decoration:none;white-space:nowrap;max-width:calc(100vw - 24px)}
+.xbar b{font-family:'JetBrains Mono',monospace;background:var(--bg,#ece6d9);color:var(--amber,#d2541f);padding:4px 10px;border-radius:6px}
 .xbar s{opacity:.6}
 @media (max-width:600px){.xbar{font-size:13px;gap:8px;padding:8px 10px 8px 14px;bottom:10px}.xbar .xl{display:none}}
 body.xmas{padding-bottom:70px}
@@ -114,11 +114,11 @@ body.xmas .xtag{display:block}
 <div class="stripe" aria-hidden="true"></div>
 <nav><div class="wrap">
   <a class="logo" href="index.html" aria-label="MASKINHALLEN home"><svg class="santa" viewBox="0 0 60 52" aria-hidden="true"><path d="M6 40 C10 18 26 4 44 8 C52 10 56 20 54 30 C50 24 44 22 40 24 C36 30 34 36 34 40 Z" fill="#c8102e"/><rect x="2" y="38" width="38" height="10" rx="5" fill="#fff"/><circle cx="54" cy="32" r="6" fill="#fff"/></svg><svg class="mk" viewBox="0 0 1000 1000" aria-hidden="true">
-<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#3a3e45" stroke-width="75.0" stroke-linecap="round"/>
-<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#ffb23f" stroke-width="75.0" stroke-linecap="round"/>
-<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#f2f4f6" stroke-width="24.0" stroke-linecap="round"/>
-<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#f2f4f6" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#ffb23f" stroke-width="67.1" stroke-linecap="round"/></svg><span class="lw">MASKIN<span>HALLEN</span></span></a>
+<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#b9b09f" stroke-width="75.0" stroke-linecap="round"/>
+<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#d2541f" stroke-width="75.0" stroke-linecap="round"/>
+<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#26262a" stroke-width="24.0" stroke-linecap="round"/>
+<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#26262a" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#d2541f" stroke-width="67.1" stroke-linecap="round"/></svg><span class="lw">MASKIN<span>HALLEN</span></span></a>
   <div class="links"><a href="index.html#free">Free</a><a href="index.html#machines">Machines</a><a href="videos.html" aria-current="page">Videos</a><a href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Store ↗</a></div>
 </div></nav>
 

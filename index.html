@@ -14,11 +14,11 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0e0f11">
+<meta name="theme-color" content="#ece6d9">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0e0f11;--panel:#17181b;--card:#1c1e22;--well:#0b0c0d;--edge:#2a2d32;--edge2:#3a3e45;--amber:#ffb23f;--cold:#9fd3e6;--white:#f2f4f6;--text:#d5d9dd;--grey:#8a9097;--dim:#5e636a}
+:root{--bg:#ece6d9;--panel:#f5f1e8;--card:#faf7f0;--well:#e4ddcf;--edge:#d9d1c1;--edge2:#b9b09f;--amber:#d2541f;--cold:#1f6f8b;--white:#26262a;--text:#3a3833;--grey:#6b665c;--dim:#8a8478}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font:18px/1.6 Inter,system-ui,sans-serif;letter-spacing:.005em}
@@ -30,14 +30,14 @@ img{display:block;max-width:100%;height:auto}
 .chip{display:inline-block;font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--text);border:1px solid var(--edge2);border-radius:6px;padding:7px 10px}
 .chip.cold{background:var(--cold);color:var(--bg);border-color:var(--cold)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;border:1.5px solid var(--amber);color:var(--amber);font-weight:800;text-decoration:none;letter-spacing:.02em;transition:background .15s,transform .15s}
-.btn:hover{background:rgba(255,178,63,.12)}
+.btn:hover{background:rgba(210,84,31,.12)}
 .btn.solid{background:var(--amber);color:var(--bg)}
-.btn.solid:hover{background:#ffc366}
+.btn.solid:hover{background:#e06a35}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cold);outline-offset:3px}
 /* deal + nav */
 .deal{display:block;text-align:center;background:var(--amber);color:var(--bg);font-weight:700;padding:10px 16px;text-decoration:none;font-size:16px}
 .deal b{font-family:'JetBrains Mono',monospace;background:var(--bg);color:var(--amber);padding:2px 8px;border-radius:5px;margin:0 2px}
-nav{position:sticky;top:0;z-index:10;background:rgba(14,15,17,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
+nav{position:sticky;top:0;z-index:10;background:rgba(236,230,217,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--edge)}
 nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
 .logo{font-weight:900;letter-spacing:.24em;color:var(--white);text-decoration:none;font-size:15px;display:inline-flex;align-items:center;gap:12px}
 .logo .mk{width:34px;height:34px;flex:none}
@@ -51,7 +51,7 @@ nav .links a:hover{color:var(--white)}
 @media (max-width:440px){nav .links{gap:11px}nav .links a{font-size:14px}.logo{font-size:12px;letter-spacing:.12em}}
 @media (max-width:380px){nav .links a[href="#free"]{display:none}}
 /* hero */
-.hero{padding:84px 0 56px;border-bottom:1px solid var(--edge);background:radial-gradient(800px 500px at 85% 0%,rgba(255,178,63,.10),transparent 60%)}
+.hero{padding:84px 0 56px;border-bottom:1px solid var(--edge);background:radial-gradient(800px 500px at 85% 0%,rgba(210,84,31,.10),transparent 60%)}
 .hero h1{font-size:clamp(56px,11vw,150px)}
 .hero h1 span{color:var(--amber)}
 .hero .lead{font-size:clamp(20px,2.4vw,26px);line-height:1.45;max-width:680px;margin:28px 0 32px;color:var(--text)}
@@ -94,11 +94,11 @@ section{padding:88px 0}
 .c-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
 .c-body h3{font-size:30px;margin-bottom:8px}
 .c-body>p{margin:0;font-size:17px}
-.demo-dl{font:700 12px/1.6 'JetBrains Mono',monospace;letter-spacing:.06em;color:var(--grey);margin:4px 0 0}.demo-dl a{color:var(--cold);text-decoration:none;border-bottom:1px solid rgba(159,211,230,.35)}.demo-dl a:hover{color:var(--white)}
+.demo-dl{font:700 12px/1.6 'JetBrains Mono',monospace;letter-spacing:.06em;color:var(--grey);margin:4px 0 0}.demo-dl a{color:var(--cold);text-decoration:none;border-bottom:1px solid rgba(31,111,139,.35)}.demo-dl a:hover{color:var(--white)}
 .buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px}
 .price{font-weight:900;font-size:26px;color:var(--white)}
 .price s{color:var(--dim);font-weight:600;font-size:18px;margin-right:6px}
-.bundle{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(255,178,63,.14),rgba(255,178,63,.03));border:1.5px solid var(--amber);border-radius:16px;padding:28px 32px;margin-bottom:48px}
+.bundle{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(210,84,31,.14),rgba(210,84,31,.03));border:1.5px solid var(--amber);border-radius:16px;padding:28px 32px;margin-bottom:48px}
 .bundle h3{font-size:clamp(32px,4.5vw,52px);margin:8px 0 10px}
 .bundle h3 span{color:var(--amber)}
 .bundle p{margin:0;max-width:560px}
@@ -108,7 +108,7 @@ section{padding:88px 0}
 .newhall{margin-top:40px}
 .newhall .grid{margin-top:14px}
 .hero{padding-top:56px}
-.shot .zoom{position:absolute;right:10px;bottom:10px;font:700 12px/1 'JetBrains Mono',monospace;background:rgba(14,15,17,.85);color:var(--amber);border:1px solid var(--edge2);border-radius:6px;padding:7px 9px;opacity:0;transition:opacity .2s}
+.shot .zoom{position:absolute;right:10px;bottom:10px;font:700 12px/1 'JetBrains Mono',monospace;background:rgba(236,230,217,.85);color:var(--amber);border:1px solid var(--edge2);border-radius:6px;padding:7px 9px;opacity:0;transition:opacity .2s}
 .shot:hover .zoom,.shot:focus-visible .zoom{opacity:1}
 .shot img{transition:transform .4s}
 .card .shot:hover img{transform:scale(1.03)}
@@ -167,12 +167,12 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:56px;align-items:center}
 .hero-grid h1{font-size:clamp(52px,7.6vw,118px)}
 .reel-hero{position:relative;margin:0;justify-self:end;width:100%;max-width:340px}
-.reel-frame{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--well);border:1.5px solid var(--amber);box-shadow:0 0 0 6px rgba(255,178,63,.08),0 30px 80px rgba(0,0,0,.6),0 0 90px rgba(255,178,63,.18);cursor:pointer}
+.reel-frame{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:var(--well);border:1.5px solid var(--amber);box-shadow:0 0 0 6px rgba(210,84,31,.08),0 30px 80px rgba(0,0,0,.6),0 0 90px rgba(210,84,31,.18);cursor:pointer}
 .reel-frame video{width:100%;height:100%;object-fit:cover;display:block}
 .reel-tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);z-index:2;white-space:nowrap;box-shadow:0 0 0 4px var(--bg);font:700 12px/1 'JetBrains Mono',monospace;letter-spacing:.14em;background:var(--amber);color:var(--bg);padding:7px 9px;border-radius:6px}
 .reel-sound{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;white-space:nowrap;min-height:48px;padding:0 20px;border-radius:999px;border:0;background:var(--amber);color:var(--bg);font:800 16px/1 Inter,sans-serif;cursor:pointer;animation:reelpulse 1.94s ease-out infinite}
-.reel-sound.on{background:rgba(14,15,17,.8);color:var(--amber);border:1.5px solid var(--amber);animation:none}
-@keyframes reelpulse{0%{box-shadow:0 0 0 0 rgba(255,178,63,.7)}70%{box-shadow:0 0 0 18px rgba(255,178,63,0)}100%{box-shadow:0 0 0 0 rgba(255,178,63,0)}}
+.reel-sound.on{background:rgba(236,230,217,.8);color:var(--amber);border:1.5px solid var(--amber);animation:none}
+@keyframes reelpulse{0%{box-shadow:0 0 0 0 rgba(210,84,31,.7)}70%{box-shadow:0 0 0 18px rgba(210,84,31,0)}100%{box-shadow:0 0 0 0 rgba(210,84,31,0)}}
 .reel-hero figcaption{margin-top:14px;text-align:center;font:700 14px/1.5 'JetBrains Mono',monospace;letter-spacing:.08em;color:var(--grey)}
 .reel-hero figcaption b{color:var(--bg);background:var(--amber);padding:2px 8px;border-radius:5px}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:40px}.hero-grid h1{font-size:clamp(56px,11vw,150px)}.reel-hero{justify-self:center;max-width:320px}.reel-hero figcaption{font-size:12px;letter-spacing:.04em}}
@@ -185,8 +185,8 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media (max-width:760px){.sreel{grid-template-columns:1fr;padding:20px;gap:24px}.sreel .reel-frame{max-width:300px;margin:0 auto;width:100%}}
 
 /* xmas deal 2026 */
-.xbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:var(--amber,#ffb23f);color:var(--bg,#0e0f11);font:700 15px/1.2 Inter,sans-serif;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.5);text-decoration:none;white-space:nowrap;max-width:calc(100vw - 24px)}
-.xbar b{font-family:'JetBrains Mono',monospace;background:var(--bg,#0e0f11);color:var(--amber,#ffb23f);padding:4px 10px;border-radius:6px}
+.xbar{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;background:var(--amber,#d2541f);color:var(--bg,#ece6d9);font:700 15px/1.2 Inter,sans-serif;padding:10px 12px 10px 18px;border-radius:999px;box-shadow:0 8px 30px rgba(0,0,0,.5);text-decoration:none;white-space:nowrap;max-width:calc(100vw - 24px)}
+.xbar b{font-family:'JetBrains Mono',monospace;background:var(--bg,#ece6d9);color:var(--amber,#d2541f);padding:4px 10px;border-radius:6px}
 .xbar s{opacity:.6}
 @media (max-width:600px){.xbar{font-size:13px;gap:8px;padding:8px 10px 8px 14px;bottom:10px}.xbar .xl{display:none}}
 body.xmas{padding-bottom:70px}
@@ -204,7 +204,7 @@ body.xmas .xbar b{background:#fff;color:#c8102e}
 @keyframes jingle{0%,80%,100%{transform:translateX(-50%) rotate(0)}84%{transform:translateX(-50%) rotate(-4deg)}88%{transform:translateX(-50%) rotate(4deg)}92%{transform:translateX(-50%) rotate(-2deg)}96%{transform:translateX(-50%) rotate(2deg)}}
 .snow{position:fixed;inset:0;pointer-events:none;z-index:40;overflow:hidden;display:none}
 body.xmas .snow{display:block}
-.snow i{position:absolute;top:-20px;color:#fff;opacity:.8;font-style:normal;animation:fall linear infinite}
+.snow i{position:absolute;top:-20px;color:#b9b09f;opacity:.8;font-style:normal;animation:fall linear infinite}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){.snow{display:none!important}body.xmas .xbar{animation:none}}
 
@@ -221,11 +221,11 @@ body.xmas .xtag{display:block}
 <a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span class="xon">🎅🎄 DECEMBER SPECIAL 🎄🎅 · All 16 machines <s>€89</s> €48.95 with code <b>SILENT909</b> · ends 31 Dec · BETONG + GLAPP free ↗</span><span class="xoff">All 16 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</span></a>
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="MASKINHALLEN by Phunkshunz AUDIO"><svg class="santa" viewBox="0 0 60 52" aria-hidden="true"><path d="M6 40 C10 18 26 4 44 8 C52 10 56 20 54 30 C50 24 44 22 40 24 C36 30 34 36 34 40 Z" fill="#c8102e"/><rect x="2" y="38" width="38" height="10" rx="5" fill="#fff"/><circle cx="54" cy="32" r="6" fill="#fff"/></svg><svg class="mk" viewBox="0 0 1000 1000" aria-hidden="true">
-<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#3a3e45" stroke-width="75.0" stroke-linecap="round"/>
-<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#ffb23f" stroke-width="75.0" stroke-linecap="round"/>
-<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#f2f4f6" stroke-width="24.0" stroke-linecap="round"/>
-<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#f2f4f6" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#ffb23f" stroke-width="67.1" stroke-linecap="round"/></svg><span class="lw">MASKIN<span>HALLEN</span></span></a>
+<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#b9b09f" stroke-width="75.0" stroke-linecap="round"/>
+<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#d2541f" stroke-width="75.0" stroke-linecap="round"/>
+<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#26262a" stroke-width="24.0" stroke-linecap="round"/>
+<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#26262a" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#d2541f" stroke-width="67.1" stroke-linecap="round"/></svg><span class="lw">MASKIN<span>HALLEN</span></span></a>
   <div class="links"><a href="#new" style="color:var(--amber)">New</a><a href="#free">Free</a><a class="hide" href="#reviews">Reviews</a><a href="#machines">Machines</a><a href="videos.html">Videos</a><a class="hide" href="#install">Install</a><a class="hide" href="#about">About</a><a href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Store ↗</a></div>
 </div></nav>
 
@@ -689,11 +689,11 @@ body.xmas .xtag{display:block}
 
 <footer><div class="wrap">
   <div class="brand"><svg class="mk fm" viewBox="0 0 1000 1000" aria-hidden="true">
-<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#3a3e45" stroke-width="75.0" stroke-linecap="round"/>
-<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#ffb23f" stroke-width="75.0" stroke-linecap="round"/>
-<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#f2f4f6" stroke-width="24.0" stroke-linecap="round"/>
-<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#f2f4f6" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
-<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#ffb23f" stroke-width="67.1" stroke-linecap="round"/></svg><div><b class="disp">PHUNKSHUNZ</b><span class="lbl">AUDIO · MASKINHALLEN</span></div></div>
+<path d="M 245.4 754.6 A 360.0 360.0 0 1 1 754.6 754.6" fill="none" stroke="#b9b09f" stroke-width="75.0" stroke-linecap="round"/>
+<path d="M 245.4 754.6 A 360.0 360.0 0 0 1 634.9 166.2" fill="none" stroke="#d2541f" stroke-width="75.0" stroke-linecap="round"/>
+<line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#26262a" stroke-width="24.0" stroke-linecap="round"/>
+<path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#26262a" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#d2541f" stroke-width="67.1" stroke-linecap="round"/></svg><div><b class="disp">PHUNKSHUNZ</b><span class="lbl">AUDIO · MASKINHALLEN</span></div></div>
   <div class="idx"><a href="#betong">BETONG</a> · <a href="#glapp">GLAPP</a> · <a href="#kolv">KOLV</a> · <a href="#armering">ARMERING</a> · <a href="#turbin">TURBIN</a> · <a href="#smidet">SMIDET</a> · <a href="#fasfel">FASFEL</a> · <a href="#grund">GRUND</a> · <a href="#span">SPÅN</a> · <a href="#smuts">SMUTS</a> · <a href="#allanrop">ALLANROP</a> · <a href="#fukt">FUKT</a> · <a href="#fras">FRÄS</a> · <a href="#ventil">VENTIL</a> · <a href="#kulvert">KULVERT</a> · <a href="#rela">RELÄ</a> · <a href="#kugge">KUGGE</a> · <a href="#glod">GLÖD</a></div>
   <div class="row"><span class="lbl">Phunkshunz AUDIO · MASKINHALLEN · built in a shipyard</span>
   <a class="lbl" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">payhip.com/MASKINHALLEN ↗</a></div>
