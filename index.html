@@ -226,6 +226,8 @@ body.xmas .xtag{display:block}
 /* hero collage */@media (min-width:901px){.hero-grid{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)!important;gap:44px}.hero-grid h1{font-size:clamp(52px,6vw,100px)}}.hero-art{display:block}.hero-art img{width:100%;height:auto;border-radius:14px;box-shadow:0 12px 40px rgba(38,38,42,.25);transform:rotate(1.2deg);transition:transform .3s}.hero-art:hover img{transform:rotate(0) scale(1.01)}@media (max-width:900px){.hero-grid{grid-template-columns:1fr!important}.hero-art{margin-top:28px}.hero-art img{transform:none}}
 
 /* större logga */nav .wrap{height:84px!important}.logo{font-size:22px!important;letter-spacing:.2em!important;gap:16px!important}.logo .mk{width:56px!important;height:56px!important}@media (max-width:560px){nav .links{gap:11px!important;font-size:13px!important}nav .links a{white-space:nowrap}nav .wrap{height:70px!important}.logo .mk{width:48px!important;height:48px!important}}
+
+/* clean pass */.zone .card .plat{display:none}.zone .card:not(.wide) .c-body>p:not(.lrow):not(.demo-dl){display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;margin:6px 0 10px}.zone .card .c-body{padding:18px 20px 20px}.zone .card h3{font-size:30px;margin:2px 0 0}.lrow{display:flex;gap:18px;flex-wrap:wrap;margin:4px 0 6px;font-weight:800;font-size:15px}.lrow a{color:var(--white);text-decoration:none;border-bottom:2px solid var(--amber)}.lrow a+a{color:var(--amber);border-bottom-color:transparent}.demo-dl span{color:var(--white);margin-right:6px}.demo-dl span::after{content:" ↓"}.zone .buy{border-top:1px solid var(--edge);margin-top:auto;padding-top:14px}.newclothes{padding:9px 14px!important;font-size:14px!important;margin-bottom:18px!important;border-left-width:4px!important}.c-top{margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -243,7 +245,7 @@ body.xmas .xtag{display:block}
 <main id="top">
 <header class="hero"><div class="wrap">
 <div class="hero-grid"><div class="hero-text">
-  <div class="newclothes"><span class="nc">NEW CLOTHES</span><span><b>Same machines, same sound, fresh overalls.</b> The whole hall just got a new light paint job. The videos were shot before the makeover, so the panels look darker there. New clips are being filmed right now.</span></div>
+  <div class="newclothes"><span class="nc">NEW CLOTHES</span><span>Same machines, fresh light paint. The videos still show the old dark look.</span></div>
   <span class="lbl">Phunkshunz AUDIO · Stockholm</span>
   <h1 class="disp">Maskin<span>hallen</span></h1>
   <p class="lead">18 techno machines built for skewed, dragging, hypnotic grooves that always land on the one. Two of them are free. Start there.</p>
@@ -251,12 +253,7 @@ body.xmas .xtag{display:block}
   </div>
   <a class="hero-art" href="#drums" aria-label="See all machines"><img src="img/hero-collage.webp" alt="All MASKINHALLEN machines" width="1120" height="900"></a>
   </div>
-  <div class="facts">
-    <div><b>18</b><span>machines</span></div>
-    <div><b>2 free</b><span>BETONG + GLAPP</span></div>
-    <div><b><span class="xon">€48.95</span><span class="xoff">€89</span></b><span><span class="xon">all 16 · code SILENT909</span><span class="xoff">all 16 machines</span></span></div>
-    <div><b>Mac · Win · Linux</b><span>VST3 · AU · LV2</span></div>
-  </div>
+  
 </div></header>
 
 <section id="machines"><div class="wrap">
@@ -270,9 +267,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/kugge.html" style="text-decoration:none">KUGGE</a></h3>
     <p>A step sequencer in the spirit of the Korg SQ-10 (1978). Three rows of twelve knobs play your synths and drum machines over MIDI: notes, CC, pitch bend and velocity. Patch cables on the screen shorten the loop or skip steps, DRAG and TIME skew the groove, and gears let rows B and C walk against the bar. Locked to your DAW grid, it never drifts. 1,024 programs.</p>
     <ul class="feats"><li>3 × 12 steps, 6 modes, MIDI out</li><li>On-screen patch cables, DRAG and TIME per step</li><li>Locked to the DAW grid, 1,024 programs</li></ul>
-    <p><a href="m/kugge.html" style="color:var(--white);font-weight:800">Read more about KUGGE →</a></p>
-    <p><a href="manuals/KUGGE-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/KUGGE-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/KUGGE-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KUGGE-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/kugge.html">Read more →</a><a href="manuals/KUGGE-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/KUGGE-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/KUGGE-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KUGGE-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="kugge" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Buy KUGGE</a></div>
   </div>
 </article><article class="card rv" id="kolv">
@@ -282,9 +278,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/kolv.html" style="text-decoration:none">KOLV</a></h3>
     <p>A techno conductor that builds the whole track while it plays. The beat stumbles, mutates and grows for hours without repeating, in 22 styles from hypnotic minimal to hard funk. New in 1.7–1.8: BUILD picks how the track arc is built and VARIATION keeps every pass different. Through NAV it now swings with BETONG, and its pump makes room for BETONG’s kick. Plus a GROOVE tab, a kick workshop, your own sample library sorted by ear, and TRY and MORPH between ideas.</p>
     <ul class="feats"><li>Builds and evolves a full techno track for hours</li><li>GROOVE tab, kick workshop and your own library</li><li>Plays your own plugins from its rack</li></ul>
-    <p><a href="m/kolv.html" style="color:var(--white);font-weight:800">Read more about KOLV →</a></p>
-    <p><a href="manuals/KOLV-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/KOLV-DEMO-macOS-AppleSilicon.zip" download>Mac M1–M4</a> · <a href="downloads/KOLV-DEMO-macOS-Intel.zip" download>Mac Intel</a> · <a href="downloads/KOLV-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KOLV-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/kolv.html">Read more →</a><a href="manuals/KOLV-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/KOLV-DEMO-macOS-AppleSilicon.zip" download>Mac M1–M4</a> · <a href="downloads/KOLV-DEMO-macOS-Intel.zip" download>Mac Intel</a> · <a href="downloads/KOLV-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KOLV-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="kolv" href="https://payhip.com/b/byKko" target="_blank" rel="noopener">Buy KOLV</a></div>
   </div>
 </article><article class="card rv" id="smuts">
@@ -294,9 +289,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/smuts.html" style="text-decoration:none">SMUTS</a></h3>
     <p>Drop in a loop or your whole library at once. SMUTS chops it, sorts the slices by sound and builds new beats: micro-timing drag with the kick as anchor, loops that interlock and answer each other, patterns that slowly drift out of phase. New in 4.4: six macros, MUTATE, chop-in-time and slow movement on every macro.</p>
     <ul class="feats"><li>Import whole sample libraries in one go</li><li>Six macros that move on their own</li><li>Loops interlock and drift in and out of phase</li></ul>
-    <p><a href="m/smuts.html" style="color:var(--white);font-weight:800">Read more about SMUTS →</a></p>
-    <p><a href="manuals/SMUTS-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/SMUTS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SMUTS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SMUTS-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/smuts.html">Read more →</a><a href="manuals/SMUTS-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/SMUTS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SMUTS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SMUTS-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="smuts" href="https://payhip.com/b/UZWOH" target="_blank" rel="noopener">Buy SMUTS</a></div>
   </div>
 </article><article class="card rv wide" id="span">
@@ -306,9 +300,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/span.html" style="text-decoration:none">SPÅN</a></h3>
     <p>Load any sound and SPÅN shaves it into hundreds of tiny slices, then plays them back as 90s/00s minimal: clicks, ticks, chopped tones and little melodies that never quite repeat. SPÅN 2 chops by source type, feeds on any track through the sidechain, answers it, and plays its slices from MIDI.</p>
     <ul class="feats"><li>Any sound becomes a minimal groove</li><li>Sidechain in: SPÅN eats and answers your track</li><li>Play the shavings from your keyboard</li></ul>
-    <p><a href="m/span.html" style="color:var(--white);font-weight:800">Read more about SPÅN →</a></p>
-    <p><a href="manuals/SPAN-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/SPAN-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SPAN-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SPAN-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/span.html">Read more →</a><a href="manuals/SPAN-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/SPAN-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SPAN-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SPAN-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="span" href="https://payhip.com/b/IFrN9" target="_blank" rel="noopener">Buy SPÅN</a></div>
   </div>
 </article></div></div><div class="zone z-synths" id="synths"><h3 class="group lbl">Synths &amp; bass</h3><div class="grid"><article class="card rv" id="rela">
@@ -318,9 +311,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/rela.html" style="text-decoration:none">RELÄ</a></h3>
     <p>Two oscillators with FM, ring and fold, a filter with its own return path and an 8 × 8 brass patch bay: click a contact and a source starts moving a destination. Drag the X / Y pad and the sound bends live. 264 sounds in 17 groups, from sub bass and acid to FM bells, kicks and drones.</p>
     <ul class="feats"><li>8 × 8 patch bay, positive and negative cables</li><li>FM, ring, fold and a filter with return</li><li>264 sounds, MUTATE and an X / Y pad</li></ul>
-    <p><a href="m/rela.html" style="color:var(--white);font-weight:800">Read more about RELÄ →</a></p>
-    <p><a href="manuals/RELA-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/RELA-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/RELA-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/RELA-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/rela.html">Read more →</a><a href="manuals/RELA-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/RELA-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/RELA-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/RELA-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="rela" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Buy RELÄ</a></div>
   </div>
 </article><article class="card rv" id="armering">
@@ -330,9 +322,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/armering.html" style="text-decoration:none">ARMERING</a></h3>
     <p>A synth built for minimal and percussive techno. Two wavetable oscillators through skewed filters, euclidean rhythms that play the filter, and a 64-step sequencer with locks, variants and drift. KROPP gives it a body of concrete, metal, wood or glass. Now in a compact window with three tabs.</p>
     <ul class="feats"><li>Two wavetable oscillators, skewed filters</li><li>Euclidean filter rhythms and a 64-step sequencer</li><li>KROPP, KICK sidechain and ÅLDER</li></ul>
-    <p><a href="m/armering.html" style="color:var(--white);font-weight:800">Read more about ARMERING →</a></p>
-    <p><a href="manuals/ARMERING-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/ARMERING-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/ARMERING-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/ARMERING-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/armering.html">Read more →</a><a href="manuals/ARMERING-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/ARMERING-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/ARMERING-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/ARMERING-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="armering" href="https://payhip.com/b/NwXHu" target="_blank" rel="noopener">Buy ARMERING</a></div>
   </div>
 </article><article class="card rv" id="turbin">
@@ -342,9 +333,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/turbin.html" style="text-decoration:none">TURBIN</a></h3>
     <p>The big one. Two wavetable chambers feed a phase-mod hub, then two filters that can purr or scream. TURBIN 2 adds RPM, one knob that revs up the whole synth with inertia, and a chord machine that turns one key into dark, moving chords in time. Around 320 sounds to start from.</p>
     <ul class="feats"><li>Two wavetable chambers and a phase-mod hub</li><li>RPM knob and a chord machine</li><li>Around 320 sounds, 14 categories</li></ul>
-    <p><a href="m/turbin.html" style="color:var(--white);font-weight:800">Read more about TURBIN →</a></p>
-    <p><a href="manuals/TURBIN-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/TURBIN-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/TURBIN-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/TURBIN-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/turbin.html">Read more →</a><a href="manuals/TURBIN-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/TURBIN-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/TURBIN-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/TURBIN-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="turbin" href="https://payhip.com/b/kCEl0" target="_blank" rel="noopener">Buy TURBIN</a></div>
   </div>
 </article><article class="card rv" id="smidet">
@@ -354,9 +344,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/smidet.html" style="text-decoration:none">SMIDET</a></h3>
     <p>Four smiths hammer skewed euclidean patterns and rhythm turns into riffs, basslines, dub stabs and whole drum grooves. SMIDET 4 is a full synth: 26 sound engines from modal metal and a drum forge to acid, FM, rave saws, voices and granular clouds, plus your own sample folders. 302 presets.</p>
     <ul class="feats"><li>26 sound engines, drum forge included</li><li>Load your own folders and whole libraries</li><li>302 presets, from KICK to TUNG INDUSTRI</li></ul>
-    <p><a href="m/smidet.html" style="color:var(--white);font-weight:800">Read more about SMIDET →</a></p>
-    <p><a href="manuals/SMIDET-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/SMIDET-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SMIDET-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SMIDET-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/smidet.html">Read more →</a><a href="manuals/SMIDET-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/SMIDET-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SMIDET-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SMIDET-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="smidet" href="https://payhip.com/b/IN3fC" target="_blank" rel="noopener">Buy SMIDET</a></div>
   </div>
 </article><article class="card rv" id="fasfel">
@@ -366,9 +355,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/fasfel.html" style="text-decoration:none">FASFEL</a></h3>
     <p>Dry wood, metal and glass knocks that sit above your drums and bass. FASFEL 3 plays every knock against a flipped, detuned copy of itself, so they clash and come alive. Now it listens to your kick (choke, ring or hit), takes your own sound as the strike, plays hand-made techno patterns, drags them out as MIDI and tunes to any Scala file. 362 presets.</p>
     <ul class="feats"><li>Eight engines, morph between two layers</li><li>Phase error, phase drift and phase flip</li><li>362 presets, load your own sounds</li></ul>
-    <p><a href="m/fasfel.html" style="color:var(--white);font-weight:800">Read more about FASFEL →</a></p>
-    <p><a href="manuals/FASFEL-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/FASFEL-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FASFEL-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FASFEL-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/fasfel.html">Read more →</a><a href="manuals/FASFEL-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/FASFEL-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FASFEL-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FASFEL-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="fasfel" href="https://payhip.com/b/pRqF1" target="_blank" rel="noopener">Buy FASFEL</a></div>
   </div>
 </article><article class="card rv" id="grund">
@@ -378,9 +366,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/grund.html" style="text-decoration:none">GRUND</a></h3>
     <p>The low end of techno in one machine. GRUND 2 puts KICK, BASS and RUMBLE together so they share the bottom and never clash, and a BASSLINE that writes itself in seven styles. Seven bass engines from pure sub to acid, a glue knob that ducks the bass for the kick, and a rumble that pumps. New in 2.1: LEARN FROM KICK, CLUB CHECK, MIDI out, and ENGINE so the bass follows BETONG’s song engine.</p>
     <ul class="feats"><li>Kick, bass and rumble that never clash</li><li>LEARN FROM KICK tunes the bass to your kick</li><li>152 presets, CLUB CHECK for big systems</li></ul>
-    <p><a href="m/grund.html" style="color:var(--white);font-weight:800">Read more about GRUND →</a></p>
-    <p><a href="manuals/GRUND-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/GRUND-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/GRUND-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/GRUND-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/grund.html">Read more →</a><a href="manuals/GRUND-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/GRUND-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/GRUND-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/GRUND-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="grund" href="https://payhip.com/b/gja71" target="_blank" rel="noopener">Buy GRUND</a></div>
   </div>
 </article><article class="card rv wide odd2" id="allanrop">
@@ -390,9 +377,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/allanrop.html" style="text-decoration:none">ALLANROP</a></h3>
     <p>Robot, vocoder, talkbox, autotune, choir, megaphone and monster, all in one machine with its own speech engine built from scratch. Type a line and hear it come back in time with your track, or run your voice through it. The MAGI tab adds a shortwave transmitter, a hook chopper, a cathedral of voices and an echo that answers.</p>
     <ul class="feats"><li>Over 260 voice sounds in 15 groups</li><li>Own speech engine, Swedish and English</li><li>MAGI: shortwave, chopper, cathedral, answer</li></ul>
-    <p><a href="m/allanrop.html" style="color:var(--white);font-weight:800">Read more about ALLANROP →</a></p>
-    <p><a href="manuals/ALLANROP-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/ALLANROP-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/ALLANROP-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/ALLANROP-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/allanrop.html">Read more →</a><a href="manuals/ALLANROP-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/ALLANROP-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/ALLANROP-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/ALLANROP-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="allanrop" href="https://payhip.com/b/UdzMH" target="_blank" rel="noopener">Buy ALLANROP</a></div>
   </div>
 </article></div></div><div class="zone z-fx" id="fx"><h3 class="group lbl">Effects</h3><div class="grid"><article class="card rv" id="glod">
@@ -402,9 +388,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/glod.html" style="text-decoration:none">GLÖD</a></h3>
     <p>A warm bucket-brigade delay with a valve in the output and in the return, a flanger and a six-tap stereo ensemble in one brass box. Feed the repeats back into the glowing tube for dub throws, or open the ensemble for wide strings. Sync it to the tempo or let a kick in the side-chain make it breathe. 152 presets.</p>
     <ul class="feats"><li>BBD delay, flanger and six-tap ensemble</li><li>A valve in the output and in the return</li><li>CV side-chain input, 152 presets</li></ul>
-    <p><a href="m/glod.html" style="color:var(--white);font-weight:800">Read more about GLÖD →</a></p>
-    <p><a href="manuals/GLOD-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/GLOD-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/GLOD-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/GLOD-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/glod.html">Read more →</a><a href="manuals/GLOD-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/GLOD-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/GLOD-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/GLOD-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="glod" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Buy GLÖD</a></div>
   </div>
 </article><article class="card rv" id="fukt">
@@ -414,9 +399,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/fukt.html" style="text-decoration:none">FUKT</a></h3>
     <p>Two skewed filters, feedback, grit and a dub echo that runs back through the filters. Put it on a synth or a loop and it gets damp, rumbling and swinging, while the kick and sub stay solid. Rhythms and a modulation matrix move it in time. 300 presets. Crush, rumble, swing.</p>
     <ul class="feats"><li>Two skewed filters with feedback</li><li>Grit and a dub echo fed back through the filters</li><li>Kick and sub stay put</li></ul>
-    <p><a href="m/fukt.html" style="color:var(--white);font-weight:800">Read more about FUKT →</a></p>
-    <p><a href="manuals/FUKT-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/FUKT-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FUKT-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FUKT-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/fukt.html">Read more →</a><a href="manuals/FUKT-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/FUKT-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FUKT-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FUKT-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="fukt" href="https://payhip.com/b/bFKRd" target="_blank" rel="noopener">Buy FUKT</a></div>
   </div>
 </article><article class="card rv" id="fras">
@@ -426,9 +410,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/fras.html" style="text-decoration:none">FRÄS</a></h3>
     <p>The bar is a circle. Up to four shapes spin inside it, and every corner cuts into the sound with one of 19 effects. Put it on any loop and the cuts turn into bouncy, linear funk. FRÄS 1.0 adds the STÖK panel: longer cuts that ring out, tails, swaps in time and phrase building.</p>
     <ul class="feats"><li>Up to four spinning shapes, 19 effects</li><li>STÖK panel: tails, long cuts and swaps</li><li>Kick lock and bass guard keep the floor tight</li></ul>
-    <p><a href="m/fras.html" style="color:var(--white);font-weight:800">Read more about FRÄS →</a></p>
-    <p><a href="manuals/FRAS-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/FRAS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FRAS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FRAS-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/fras.html">Read more →</a><a href="manuals/FRAS-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/FRAS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FRAS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FRAS-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="fras" href="https://payhip.com/b/yeWTr" target="_blank" rel="noopener">Buy FRÄS</a></div>
   </div>
 </article><article class="card rv half" id="ventil">
@@ -438,9 +421,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/ventil.html" style="text-decoration:none">VENTIL</a></h3>
     <p>Swings anything with 90s/00s groove, adds living drift and throws dub echo only where it belongs. VENTIL 2.1 comes alive: LIFE lets the knobs wander within limits, OUTBURSTS throw short events in time, and a DJ filter and folder feed sit in a compact window. The perfect partner for SPÅN.</p>
     <ul class="feats"><li>90s/00s swing on anything</li><li>LIFE and OUTBURSTS: it moves by itself</li><li>DJ filter and dub throws only where they belong</li></ul>
-    <p><a href="m/ventil.html" style="color:var(--white);font-weight:800">Read more about VENTIL →</a></p>
-    <p><a href="manuals/VENTIL-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/VENTIL-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/VENTIL-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/VENTIL-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/ventil.html">Read more →</a><a href="manuals/VENTIL-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/VENTIL-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/VENTIL-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/VENTIL-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="ventil" href="https://payhip.com/b/AHBvo" target="_blank" rel="noopener">Buy VENTIL</a></div>
   </div>
 </article><article class="card rv half odd2" id="kulvert">
@@ -450,9 +432,8 @@ body.xmas .xtag{display:block}
     <h3 class="disp"><a href="m/kulvert.html" style="text-decoration:none">KULVERT</a></h3>
     <p>A narrow concrete tunnel under the floor. Hits go in dry and come back damp, hollow and dragging, while the sub stays mono and untouched. KULVERT 2 brings the tunnel to life: a train thunders past, water drips in your key, side passages echo, the fan chops the room.</p>
     <ul class="feats"><li>Basement room for drums and percs</li><li>The tunnel lives: train, drips, fan, lights</li><li>Sub stays mono and untouched</li></ul>
-    <p><a href="m/kulvert.html" style="color:var(--white);font-weight:800">Read more about KULVERT →</a></p>
-    <p><a href="manuals/KULVERT-Manual.pdf" style="color:var(--amber);font-weight:700" target="_blank" rel="noopener">Read the manual (PDF)</a></p>
-    <p class="demo-dl">FREE DEMO ↓ <a href="downloads/KULVERT-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/KULVERT-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KULVERT-DEMO-Linux.zip" download>Linux</a></p>
+    <p class="lrow"><a href="m/kulvert.html">Read more →</a><a href="manuals/KULVERT-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
+    <p class="demo-dl"><span>Free demo</span> <a href="downloads/KULVERT-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/KULVERT-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KULVERT-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="kulvert" href="https://payhip.com/b/9o0YI" target="_blank" rel="noopener">Buy KULVERT</a></div>
   </div>
 </article></div>
@@ -470,7 +451,7 @@ body.xmas .xtag{display:block}
     <p class="tagline">Polyrhythm techno drum machine</p>
     <p>Chops sounds into skewed, polyrhythmic techno that drags and stumbles but always lands on the one. Everything sounds like a damp concrete floor. New in 1.9: press play and it already sounds finished. LET IT LIVE builds the track in nine different ways and VARIATION makes every cycle different. Share beats as a line of text with BETONG CODE. New in 1.10: DROP and BREAK choose how the tension builds and breaks, and every NAV machine follows along. Full version, free forever.</p>
     <ul class="feats"><li>44 kits, 183 patterns, 55 FX presets</li><li>SLÄPP IN: any loop becomes kit, pattern and groove</li><li>MIDI in and out, dice in every section</li></ul>
-    <p><a href="m/betong.html" style="color:var(--white);font-weight:800">Read more about BETONG →</a></p>
+    <p class="lrow"><a href="m/betong.html">Read more →</a></p>
     <div class="dl"><a class="btn solid" href="https://github.com/phunkshunz/Betong-VSTi/releases/latest/download/BETONG-macOS.zip">Download for Mac</a><a class="btn" href="https://github.com/phunkshunz/Betong-VSTi/releases/latest/download/BETONG-Windows.zip">Windows</a><a class="btn" href="https://github.com/phunkshunz/Betong-VSTi/releases/latest/download/BETONG-Linux.zip">Linux</a></div>
     <p><a href="manuals/BETONG-Manual.pdf" target="_blank" rel="noopener" style="color:var(--amber);font-weight:700">Read the manual (PDF)</a></p>
     <p class="plat">Mac + Windows + Linux · VST3 · AU · LV2 · Standalone</p>
@@ -483,7 +464,7 @@ body.xmas .xtag{display:block}
     <p class="tagline">Micro-timing groove engine with heavy drums</p>
     <p>Decides when every hit lands: rims a hair late, percs drifting, the kick nailed to the grid. Since GLAPP 3 it has a heavy drum machine built in, with six dark kits and the darkness stage, and it still sends MIDI to BETONG or any drum machine. New in 3.4–3.5: KEY, SCALE and RIFF for basslines, stabs and hooks in key, and ENGINE makes GLAPP follow BETONG’s song engine.</p>
     <ul class="feats"><li>Drag, inertia, orbit and empty space</li><li>Six heavy kits built in, or MIDI out</li><li>550 presets in 11 styles</li></ul>
-    <p><a href="m/glapp.html" style="color:var(--white);font-weight:800">Read more about GLAPP →</a></p>
+    <p class="lrow"><a href="m/glapp.html">Read more →</a></p>
     <div class="dl"><a class="btn solid" href="https://github.com/phunkshunz/Glapp-VSTi/releases/latest/download/GLAPP-macOS.zip">Download for Mac</a><a class="btn" href="https://github.com/phunkshunz/Glapp-VSTi/releases/latest/download/GLAPP-Windows.zip">Windows</a><a class="btn" href="https://github.com/phunkshunz/Glapp-VSTi/releases/latest/download/GLAPP-Linux.zip">Linux</a></div>
     <p><a href="manuals/GLAPP-Manual.pdf" target="_blank" rel="noopener" style="color:var(--amber);font-weight:700">Read the manual (PDF)</a></p>
     <p class="plat">Mac + Windows + Linux · VST3 · AU · LV2</p>
