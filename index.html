@@ -36,6 +36,8 @@ img{display:block;max-width:100%;height:auto}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--cold);outline-offset:3px}
 .newclothes{display:flex;gap:14px;align-items:center;max-width:640px;margin:0 0 26px;padding:14px 18px;background:var(--panel);border:1.5px solid var(--amber);border-left-width:6px;border-radius:10px;font-size:16px;line-height:1.45;color:var(--text)}.newclothes b{color:var(--white);font-weight:900}@media (max-width:560px){.newclothes{flex-direction:column;align-items:flex-start;gap:6px}}.newclothes .nc{font:700 12px/1.2 'JetBrains Mono',monospace;letter-spacing:.14em;color:var(--amber);white-space:nowrap}
 .card .feats{display:none}.zone{scroll-margin-top:70px}
+@media (min-width:1001px){.zone .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.zone .grid>.card{grid-column:span 2}.zone .grid>.card.half{grid-column:span 3}.zone .grid>.card.wide{grid-column:1/-1}.zone .card.half,.zone .card.wide{flex-direction:row}.zone .card.half .shot{flex:0 0 50%;padding:0;align-items:stretch}.zone .card.half .shot img{width:100%;height:100%;object-fit:cover;object-position:left top;border-radius:0;box-shadow:none}.zone .card.wide .shot{flex:0 0 58%}.zone .card.wide .feats{display:block}}@media (min-width:641px) and (max-width:1000px){.zone .card.odd2{grid-column:1/-1;flex-direction:row}.zone .card.odd2 .shot{flex:0 0 52%}}.zone .card.half .shot,.zone .card.wide .shot,.zone .card.odd2 .shot{border-bottom:0;border-right:1px solid var(--edge);display:flex;align-items:center;background:var(--card);padding:16px}.zone .card.half .shot img,.zone .card.wide .shot img,.zone .card.odd2 .shot img{border-radius:6px;box-shadow:0 2px 10px rgba(38,38,42,.15)}@media (max-width:640px){.zone .card .shot{border-right:0;border-bottom:1px solid var(--edge)}}
+@media (max-width:560px){nav .links{gap:12px;font-size:14px}}
 /* deal + nav */
 .deal{display:block;text-align:center;background:var(--amber);color:var(--bg);font-weight:700;padding:10px 16px;text-decoration:none;font-size:16px}
 .deal b{font-family:'JetBrains Mono',monospace;background:var(--bg);color:var(--amber);padding:2px 8px;border-radius:5px;margin:0 2px}
@@ -291,7 +293,7 @@ body.xmas .xtag{display:block}
     <p class="demo-dl">FREE DEMO ↓ <a href="downloads/SMUTS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/SMUTS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/SMUTS-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="smuts" href="https://payhip.com/b/UZWOH" target="_blank" rel="noopener">Buy SMUTS</a></div>
   </div>
-</article><article class="card rv" id="span">
+</article><article class="card rv wide" id="span">
   <a class="shot" href="m/span.html"><img src="shots/span-s.webp" alt="SPÅN plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">MICROSAMPLER</span><span class="chip new">UPDATED</span><span class="plat">Mac + Windows + Linux</span></div>
@@ -375,7 +377,7 @@ body.xmas .xtag{display:block}
     <p class="demo-dl">FREE DEMO ↓ <a href="downloads/GRUND-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/GRUND-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/GRUND-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="grund" href="https://payhip.com/b/gja71" target="_blank" rel="noopener">Buy GRUND</a></div>
   </div>
-</article><article class="card rv" id="allanrop">
+</article><article class="card rv wide odd2" id="allanrop">
   <a class="shot" href="m/allanrop.html"><img src="shots/allanrop-s.webp" alt="ALLANROP plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">VOICE</span><span class="chip new">UPDATED</span><span class="plat">Mac + Windows + Linux</span></div>
@@ -423,7 +425,7 @@ body.xmas .xtag{display:block}
     <p class="demo-dl">FREE DEMO ↓ <a href="downloads/FRAS-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/FRAS-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/FRAS-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="fras" href="https://payhip.com/b/yeWTr" target="_blank" rel="noopener">Buy FRÄS</a></div>
   </div>
-</article><article class="card rv" id="ventil">
+</article><article class="card rv half" id="ventil">
   <a class="shot" href="m/ventil.html"><img src="shots/ventil-s.webp" alt="VENTIL plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">EFFECT</span><span class="chip new">UPDATED</span><span class="plat">Mac + Windows + Linux</span></div>
@@ -435,7 +437,7 @@ body.xmas .xtag{display:block}
     <p class="demo-dl">FREE DEMO ↓ <a href="downloads/VENTIL-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/VENTIL-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/VENTIL-DEMO-Linux.zip" download>Linux</a></p>
     <div class="buy"><span class="price">€20</span><a class="btn solid" data-buy="ventil" href="https://payhip.com/b/AHBvo" target="_blank" rel="noopener">Buy VENTIL</a></div>
   </div>
-</article><article class="card rv" id="kulvert">
+</article><article class="card rv half odd2" id="kulvert">
   <a class="shot" href="m/kulvert.html"><img src="shots/kulvert-s.webp" alt="KULVERT plugin interface" loading="lazy"><span class="zoom">Read more ↗</span></a>
   <div class="c-body">
     <div class="c-top"><span class="chip">EFFECT</span><span class="chip new">UPDATED</span><span class="plat">Mac + Windows + Linux</span></div>
