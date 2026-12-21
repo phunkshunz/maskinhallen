@@ -255,6 +255,22 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
 @media(max-width:740px){nav .logo .lw{display:none}}
 @media(max-width:820px){.listen-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){nav .wrap{padding-inline:12px;gap:8px}nav .links{gap:8px}nav .links a{font-size:13px;white-space:nowrap}.listen-grid,.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-grid h1{font-size:clamp(38px,11vw,61px)}.hero-text{min-width:0}}
+
+.hero{padding-top:48px}.hero .cta .solid{background:#a83c16;color:#fff4ea;border-color:#a83c16}.hero .cta .btn:not(.solid){color:#772b12}.hero-art{position:relative;text-decoration:none}
+.hero-art img{border-radius:11px;box-shadow:0 12px 30px #242b3440}
+.hero-zoom{display:block;color:var(--text);font:700 11px/1.45 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.11em;text-align:right;margin-top:8px}
+.hero-art:hover .hero-zoom,.hero-art:focus-visible .hero-zoom{text-decoration:underline;text-underline-offset:.2em}
+@media(min-width:901px){.hero .hero-grid{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr)!important;gap:34px}.hero h1{font-size:clamp(44px,5.2vw,72px);white-space:nowrap;letter-spacing:-.055em}.hero .lead{max-width:29ch}}
+.finder:not([hidden]){display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin:0 0 14px;padding:14px 17px;border:1px solid var(--edge);background:var(--panel);border-radius:10px}
+.finder label{display:block;font-weight:800;color:var(--white)}
+.finder p{margin:4px 0 0;font-size:14px;line-height:1.55}
+.finder-example,.finder-field button{font:inherit;background:none;border:0;border-bottom:1px solid currentColor;color:var(--cold);padding:0 1px;cursor:pointer}
+.finder-field{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;flex:0 1 415px}
+.finder-field input{min-height:44px;min-width:0;flex:1 1 180px;border:1px solid var(--edge2);background:var(--card);border-radius:6px;padding:8px 11px;font:inherit;font-size:16px;color:var(--white)}
+.finder-field :is(input,button):focus-visible,.finder-example:focus-visible{outline:2px solid var(--cold);outline-offset:3px}
+#machine-count{font:700 11px/1.4 'JetBrains Mono',monospace;color:var(--grey)}
+.finder-empty:not([hidden]){margin:0 0 15px;padding:14px;background:var(--card);border-radius:8px;color:var(--white)}
+#machines [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -277,7 +293,7 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
   <p class="lead">Techno plugins from Stockholm. Drums that lean behind the beat, sequences that keep shifting, and rooms that sound like concrete. Hear the machines in action, then try them in your own track.</p>
   <div class="cta"><a class="btn solid" href="#listen">Hear the machines</a><a class="btn" href="#free">Get BETONG + GLAPP free</a><a class="hero-browse" href="#machines">Browse all 18 machines ↓</a></div>
   </div>
-  <a class="hero-art" href="#machines" aria-label="Browse the machines"><img src="img/hero-machine-rack.webp" alt="Original interfaces of KOLV, SMUTS, KUGGE, BETONG, GLÖD and KULVERT" width="1500" height="1210" fetchpriority="high"></a>
+  <a class="hero-art" href="img/hero-machine-catalogue.webp" target="_blank" rel="noopener" aria-label="Open the full-size machine catalogue"><img src="img/hero-machine-catalogue.webp" alt="Original screenshots of all 16 paid MASKINHALLEN machines" width="1800" height="1534" fetchpriority="high"><span class="hero-zoom">16 original interfaces · Open full size ↗</span></a>
   </div>
   
 </div></header>
@@ -305,6 +321,11 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
 <section id="machines"><div class="wrap">
   <div class="shead"><div><span class="lbl">The series</span><h2 class="disp">The machines.</h2></div>
   <p>16 paid machines with free demos. Two full versions are free. Pick a category or find the download for your system on each card.</p></div>
+  <div class="finder" id="finder" hidden>
+    <div><label for="machine-query">Find a machine</label><p>Search by name or sound. Try <button type="button" class="finder-example" data-query="kick">kick</button>, <button type="button" class="finder-example" data-query="delay">delay</button> or <button type="button" class="finder-example" data-query="sequencer">sequencer</button>.</p></div>
+    <div class="finder-field"><input id="machine-query" type="search" placeholder="Search the paid machines" autocomplete="off"><button type="button" id="machine-clear" hidden>Clear</button><span id="machine-count" role="status" aria-live="polite"></span></div>
+  </div>
+  <p id="machine-empty" class="finder-empty" hidden>No matches. Try a different name or sound.</p>
   <div class="catalog-nav" aria-label="Machine categories">
     <a class="chip" href="#drums">Drums &amp; groove</a><a class="chip" href="#synths">Synths</a><a class="chip" href="#fx">Effects</a><a class="chip" href="#free">Free machines</a>
   </div>
@@ -648,6 +669,39 @@ if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce
 document.querySelectorAll('#listen video').forEach(player => player.addEventListener('play', () => {
   document.querySelectorAll('#listen video').forEach(other => { if (other !== player) other.pause(); });
 }));
+</script>
+<script>
+(() => {
+  const panel = document.getElementById('finder');
+  const input = document.getElementById('machine-query');
+  const count = document.getElementById('machine-count');
+  const clear = document.getElementById('machine-clear');
+  const empty = document.getElementById('machine-empty');
+  const zones = [...document.querySelectorAll('#machines .zone')];
+  const cards = zones.flatMap(zone => [...zone.querySelectorAll('article')]);
+  const clean = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const hay = new Map(cards.map(card => [card, clean(card.textContent)]));
+  const refresh = () => {
+    const words = clean(input.value.trim()).split(/\s+/).filter(Boolean);
+    let shown = 0;
+    for (const card of cards) {
+      card.hidden = !words.every(word => hay.get(card).includes(word));
+      if (!card.hidden) { shown++; if (words.length) card.classList.add('in'); }
+    }
+    for (const zone of zones) zone.hidden = !zone.querySelector('article:not([hidden])');
+    count.textContent = shown + ' of ' + cards.length + ' machines';
+    clear.hidden = !input.value;
+    empty.hidden = shown !== 0;
+  };
+  input.addEventListener('input', refresh);
+  clear.addEventListener('click', () => { input.value = ''; refresh(); input.focus(); });
+  panel.querySelectorAll('[data-query]').forEach(button => button.addEventListener('click', () => {
+    input.value = button.dataset.query; refresh(); input.focus();
+  }));
+  document.querySelectorAll('a[href="#drums"], a[href="#synths"], a[href="#fx"]').forEach(link => link.addEventListener('click', () => { if (input.value) { input.value = ''; refresh(); } }));
+  panel.hidden = false;
+  refresh();
+})();
 </script>
 <script>(function(){if(Date.now()<Date.parse("2026-12-31T23:00:00Z"))document.body.classList.add("xmas");else{var x=document.getElementById("xbar");if(x)x.remove();}})();</script>
 
