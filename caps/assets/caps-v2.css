@@ -21,3 +21,5 @@
 .board-scene.oblique .knob.selected::after,.board-scene.oblique .knob:hover::after{border-color:#ff9960;box-shadow:0 0 0 2px #ff8d4533}
 .board-scene.oblique .knob.anchor::after{border-color:#ffdabb;box-shadow:0 0 0 3px #e96d4a90}
 .board-scene.oblique .knob:focus-visible{outline:2px solid #ffb07d;outline-offset:1px}
+
+.multi-select-row{margin-top:8px;display:flex;flex-wrap:wrap;gap:6px}.multi-select-row button{min-height:44px;flex:1 1 100px}.multi-select-row button:disabled{opacity:.55;cursor:not-allowed}.multi-select-hint{margin:4px 0 0;font-size:12px;line-height:1.35;color:#a8c2d2}
