@@ -457,7 +457,19 @@
     "category": "midi",
     "fit": "reference",
     "source": "https://userguides.novationmusic.com/hc/en-gb/articles/30683924222098-Launch-Control-3-s-Specifications",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://userguides.novationmusic.com/hc/en-gb/articles/30683943007250-Launch-Control-3-hardware-overview",
+      "counts": {
+        "rotary": 16,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "novation-launch-control-original-mk1-compact",
@@ -817,7 +829,19 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://support.roland.com/hc/en-us/articles/201966419-JUNO-106-Technical-Specifications",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.roland.com/assets/media/pdf/JUNO-106_OM.pdf#page=3",
+      "counts": {
+        "rotary": 2,
+        "fader": 20
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-tr-707-original",
@@ -827,7 +851,19 @@
     "category": "drum",
     "fit": "reference",
     "source": "https://analogpolyphonic.com/public/files/roland-tr-707-service-notes.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.roland.com/assets/media/pdf/TR-707_OM.pdf#page=3",
+      "counts": {
+        "rotary": 1,
+        "fader": 12
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-tr-727-original",
@@ -837,7 +873,19 @@
     "category": "drum",
     "fit": "reference",
     "source": "https://analogpolyphonic.com/public/files/roland-tr-707-service-notes.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.roland.com/assets/media/pdf/TR-727_OM.pdf#page=5",
+      "counts": {
+        "rotary": 1,
+        "fader": 12
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-tr-808-original",
