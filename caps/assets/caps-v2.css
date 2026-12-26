@@ -9,3 +9,15 @@
 
 /* Top/oblique controller view, sharing one set of exact design positions. */
 .board-view-controls{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;min-width:0}.board-top{flex-wrap:wrap}.board-view-controls button[aria-pressed=true]{border-color:#ffb08a;background:#e4753f;color:#fff}.board-scene.oblique{aspect-ratio:1120/735}.knob img{width:var(--sprite-size,100%);height:auto;max-width:none;aspect-ratio:1}.board-scene.oblique .knob{width:8.8%;transform:translate(-50%,-88%);z-index:var(--depth,1)}.board-scene.oblique .knob img{position:absolute;bottom:2%;left:50%;transform:translateX(-50%)}.board-scene.oblique .knob.anchor{z-index:5}.board-scene.oblique .knob.selected{border-radius:16px}.selected-shape{display:flex;gap:10px;justify-content:space-between;align-items:center;min-height:132px}.selected-shape #current-size{display:block;color:var(--muted);margin-top:5px;font:600 11px/1.5 var(--mono)}.selected-render{display:flex;flex-direction:column;align-items:center;flex-shrink:0;text-align:center}.selected-render img{width:106px;height:106px;object-fit:contain;filter:drop-shadow(3px 4px 3px #293c4938)}.selected-render small{font-size:11px;color:var(--muted);line-height:1.2}.knob img:not([src]){visibility:hidden}@media(max-width:540px){.board-view-controls{justify-content:flex-start}.board-view-controls button{min-height:42px}.selected-render img{width:85px;height:85px}.selected-shape{min-height:112px}}
+
+/* XL3 three-quarter: keep original top layout, rotate the plane only; CAD sprites stay upright. */
+.board-scene.oblique{aspect-ratio:1300/900}
+.board-scene.oblique .knob{width:var(--angle-w);height:var(--angle-h);aspect-ratio:auto;transform:translate(var(--angle-x),var(--angle-y));padding:0;border:0!important;background:none!important;box-shadow:none!important;border-radius:4px;display:block;z-index:var(--depth,1)}
+.board-scene.oblique .knob.anchor{z-index:var(--depth,1)}
+.board-scene.oblique .knob img{position:absolute;left:var(--angle-img-x);top:var(--angle-img-y);bottom:auto;transform:none;width:var(--angle-img-w);height:auto;max-width:none;aspect-ratio:1;z-index:2;filter:drop-shadow(1px 2px 2px #050b10b0)}
+.board-scene.oblique .knob::before,.board-scene.oblique .knob::after{content:"";position:absolute;left:var(--angle-base-x);top:var(--angle-base-y);transform:translate(-50%,-50%);width:var(--angle-foot-w);height:var(--angle-foot-h);border-radius:50%;pointer-events:none}
+.board-scene.oblique .knob::before{background:#02070bc9;filter:blur(2px);z-index:0;transform:translate(-44%,-37%)}
+.board-scene.oblique .knob::after{border:2px solid transparent;z-index:1}
+.board-scene.oblique .knob.selected::after,.board-scene.oblique .knob:hover::after{border-color:#ff9960;box-shadow:0 0 0 2px #ff8d4533}
+.board-scene.oblique .knob.anchor::after{border-color:#ffdabb;box-shadow:0 0 0 3px #e96d4a90}
+.board-scene.oblique .knob:focus-visible{outline:2px solid #ffb07d;outline-offset:1px}
