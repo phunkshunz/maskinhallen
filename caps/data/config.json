@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "verifiedDeviceId": "novation-launch-control-xl-3",
-  "gaugeUrl": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-b2-tight-free-fit-check-1-5",
+  "gaugeUrl": "https://cults3d.com/en/3d-model/gadget/phknz-fit-lab-all-model-specific-knob-fader-fit-tests-free-stl",
   "availableGaugeResults": [
     1,
     2,
@@ -187,7 +187,7 @@
     }
   },
   "availableMarkerColors": [],
-  "fitLabUrl": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-free-fit-lab-16-rotary-fader-tests",
+  "fitLabUrl": "https://cults3d.com/en/3d-model/gadget/phknz-fit-lab-all-model-specific-knob-fader-fit-tests-free-stl",
   "fitLabCandidates": 16,
   "fitLabFaderPhysicallyTested": false
 }
