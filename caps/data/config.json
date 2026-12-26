@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "verifiedDeviceId": "novation-launch-control-xl-3",
+  "gaugeUrl": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-b2-tight-free-fit-check-1-5",
+  "availableGaugeResults": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "testedGauge": 3,
+  "currency": "SEK",
+  "series": [
+    {
+      "id": "STANDARD",
+      "count": 8,
+      "price": 59,
+      "url": "https://cults3d.com/en/3d-model/gadget/phknz-caps-standard-8-rotary-knob-stl-models-for-launch-control-xl-3-b2-tight"
+    },
+    {
+      "id": "KANT",
+      "count": 5,
+      "price": 59,
+      "url": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-kant-5-faceted-dj-knob-stl-models"
+    },
+    {
+      "id": "MONOLIT",
+      "count": 5,
+      "price": 59,
+      "url": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-monolit-5-industrial-dj-knob-stl-mode"
+    },
+    {
+      "id": "SKALA",
+      "count": 5,
+      "price": 59,
+      "url": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-skala-5-rotary-dj-knob-stl-models"
+    }
+  ],
+  "collection": {
+    "count": 23,
+    "price": 89,
+    "url": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-complete-collection-23-dj-knob-stl-mo"
+  },
+  "contactUrl": "https://payhip.com/MASKINHALLEN/contact",
+  "colors": [
+    {
+      "id": "black",
+      "name": "Black",
+      "hex": "#000000"
+    },
+    {
+      "id": "chestnut",
+      "name": "Roasted Chestnut Black",
+      "hex": "#1d0e07"
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight Black",
+      "hex": "#28334a"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "hex": "#ffffff"
+    },
+    {
+      "id": "ceramic",
+      "name": "Ceramic White",
+      "hex": "#f4f9ff"
+    },
+    {
+      "id": "bone",
+      "name": "Bone White",
+      "hex": "#eee7d4"
+    },
+    {
+      "id": "beige",
+      "name": "Beige",
+      "hex": "#f0e0d6"
+    },
+    {
+      "id": "grey",
+      "name": "Grey",
+      "hex": "#75787b"
+    },
+    {
+      "id": "red",
+      "name": "Red",
+      "hex": "#bc2726"
+    },
+    {
+      "id": "magenta",
+      "name": "Magenta",
+      "hex": "#c52e79"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender Purple",
+      "hex": "#685bc7"
+    },
+    {
+      "id": "klein",
+      "name": "Klein Blue",
+      "hex": "#1729ab"
+    },
+    {
+      "id": "cyan",
+      "name": "Cyan",
+      "hex": "#00a3e0"
+    },
+    {
+      "id": "yellow",
+      "name": "Yellow",
+      "hex": "#fff13f"
+    },
+    {
+      "id": "vivid",
+      "name": "Vivid Yellow",
+      "hex": "#eac642"
+    },
+    {
+      "id": "orange",
+      "name": "Sunny Orange",
+      "hex": "#ed7334"
+    },
+    {
+      "id": "green",
+      "name": "Green",
+      "hex": "#1daa27"
+    },
+    {
+      "id": "olive",
+      "name": "Olive Green",
+      "hex": "#5a6d3d"
+    },
+    {
+      "id": "oak",
+      "name": "Oak",
+      "hex": "#c2b29a"
+    },
+    {
+      "id": "coffee",
+      "name": "Coffee Brown",
+      "hex": "#362111"
+    }
+  ],
+  "paletteSource": "https://store.sunlu.com/collections/pla-plus-pla-3d-filament-1-75mm/products/1-75mm-sunlu-pla-plus-3d-printer-filament-5kg-roll-5kg-spool",
+  "materialSource": "https://www.sunlu.com/products/pla-plus-filament",
+  "layoutSource": "https://userguides.novationmusic.com/hc/en-gb/articles/26190543883538-Launch-Control-XL-3-hardware-overview",
+  "layout": {
+    "widthMm": 250,
+    "depthMm": 239,
+    "viewBox": [
+      1000,
+      956
+    ],
+    "x": [
+      234,
+      331,
+      428,
+      525,
+      622,
+      719,
+      815,
+      912
+    ],
+    "y": [
+      113,
+      234,
+      355
+    ],
+    "controlType": "endless",
+    "markerEligible": false
+  },
+  "controlTypes": {
+    "endless": {
+      "markerEligible": false
+    },
+    "absolute": {
+      "markerEligible": true,
+      "requiresMeasuredOrientation": true
+    },
+    "fader": {
+      "markerEligible": true,
+      "requiresMeasuredStemAndTravel": true
+    }
+  },
+  "availableMarkerColors": []
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "standard-tower-index",
+    "series": "STANDARD",
+    "name": "Tower Index",
+    "top": "/caps/assets/knobs/standard-tower-index-top.png",
+    "angle": "/caps/assets/knobs/standard-tower-index-angle.png",
+    "heightMm": 18.6,
+    "widthMm": 14.2
+  },
+  {
+    "id": "standard-fat-index",
+    "series": "STANDARD",
+    "name": "Fat Index",
+    "top": "/caps/assets/knobs/standard-fat-index-top.png",
+    "angle": "/caps/assets/knobs/standard-fat-index-angle.png",
+    "heightMm": 15.6,
+    "widthMm": 18.4
+  },
+  {
+    "id": "standard-tower-encoder",
+    "series": "STANDARD",
+    "name": "Tower Encoder",
+    "top": "/caps/assets/knobs/standard-tower-encoder-top.png",
+    "angle": "/caps/assets/knobs/standard-tower-encoder-angle.png",
+    "heightMm": 18.6,
+    "widthMm": 14.2
+  },
+  {
+    "id": "standard-fat-encoder",
+    "series": "STANDARD",
+    "name": "Fat Encoder",
+    "top": "/caps/assets/knobs/standard-fat-encoder-top.png",
+    "angle": "/caps/assets/knobs/standard-fat-encoder-angle.png",
+    "heightMm": 15.1,
+    "widthMm": 18.4
+  },
+  {
+    "id": "standard-studio-eq",
+    "series": "STANDARD",
+    "name": "Studio Eq",
+    "top": "/caps/assets/knobs/standard-studio-eq-top.png",
+    "angle": "/caps/assets/knobs/standard-studio-eq-angle.png",
+    "heightMm": 12.2,
+    "widthMm": 13.7
+  },
+  {
+    "id": "standard-loop-square",
+    "series": "STANDARD",
+    "name": "Loop Square",
+    "top": "/caps/assets/knobs/standard-loop-square-top.png",
+    "angle": "/caps/assets/knobs/standard-loop-square-angle.png",
+    "heightMm": 12.1,
+    "widthMm": 16.3
+  },
+  {
+    "id": "standard-browse-dish",
+    "series": "STANDARD",
+    "name": "Browse Dish",
+    "top": "/caps/assets/knobs/standard-browse-dish-top.png",
+    "angle": "/caps/assets/knobs/standard-browse-dish-angle.png",
+    "heightMm": 14.6,
+    "widthMm": 19.3
+  },
+  {
+    "id": "standard-jog-scallop",
+    "series": "STANDARD",
+    "name": "Jog Scallop",
+    "top": "/caps/assets/knobs/standard-jog-scallop-top.png",
+    "angle": "/caps/assets/knobs/standard-jog-scallop-angle.png",
+    "heightMm": 13.6,
+    "widthMm": 18.3
+  },
+  {
+    "id": "kant-browse",
+    "series": "KANT",
+    "name": "Browse",
+    "top": "/caps/assets/knobs/kant-browse-top.png",
+    "angle": "/caps/assets/knobs/kant-browse-angle.png",
+    "heightMm": 15.4,
+    "widthMm": 19.4
+  },
+  {
+    "id": "kant-eq",
+    "series": "KANT",
+    "name": "Eq",
+    "top": "/caps/assets/knobs/kant-eq-top.png",
+    "angle": "/caps/assets/knobs/kant-eq-angle.png",
+    "heightMm": 12.9,
+    "widthMm": 14.6
+  },
+  {
+    "id": "kant-jog",
+    "series": "KANT",
+    "name": "Jog",
+    "top": "/caps/assets/knobs/kant-jog-top.png",
+    "angle": "/caps/assets/knobs/kant-jog-angle.png",
+    "heightMm": 13.7,
+    "widthMm": 17.9
+  },
+  {
+    "id": "kant-loop",
+    "series": "KANT",
+    "name": "Loop",
+    "top": "/caps/assets/knobs/kant-loop-top.png",
+    "angle": "/caps/assets/knobs/kant-loop-angle.png",
+    "heightMm": 13.0,
+    "widthMm": 17.6
+  },
+  {
+    "id": "kant-pfl",
+    "series": "KANT",
+    "name": "Pfl",
+    "top": "/caps/assets/knobs/kant-pfl-top.png",
+    "angle": "/caps/assets/knobs/kant-pfl-angle.png",
+    "heightMm": 17.2,
+    "widthMm": 14.5
+  },
+  {
+    "id": "monolit-stator-eq",
+    "series": "MONOLIT",
+    "name": "Stator Eq",
+    "top": "/caps/assets/knobs/monolit-stator-eq-top.png",
+    "angle": "/caps/assets/knobs/monolit-stator-eq-angle.png",
+    "heightMm": 12.6,
+    "widthMm": 13.7
+  },
+  {
+    "id": "monolit-steg-loop",
+    "series": "MONOLIT",
+    "name": "Steg Loop",
+    "top": "/caps/assets/knobs/monolit-steg-loop-top.png",
+    "angle": "/caps/assets/knobs/monolit-steg-loop-angle.png",
+    "heightMm": 12.7,
+    "widthMm": 15.4
+  },
+  {
+    "id": "monolit-nav-browse",
+    "series": "MONOLIT",
+    "name": "Nav Browse",
+    "top": "/caps/assets/knobs/monolit-nav-browse-top.png",
+    "angle": "/caps/assets/knobs/monolit-nav-browse-angle.png",
+    "heightMm": 14.9,
+    "widthMm": 19.4
+  },
+  {
+    "id": "monolit-friktion-jog",
+    "series": "MONOLIT",
+    "name": "Friktion Jog",
+    "top": "/caps/assets/knobs/monolit-friktion-jog-top.png",
+    "angle": "/caps/assets/knobs/monolit-friktion-jog-angle.png",
+    "heightMm": 13.7,
+    "widthMm": 17.9
+  },
+  {
+    "id": "monolit-regel-pfl",
+    "series": "MONOLIT",
+    "name": "Regel Pfl",
+    "top": "/caps/assets/knobs/monolit-regel-pfl-top.png",
+    "angle": "/caps/assets/knobs/monolit-regel-pfl-angle.png",
+    "heightMm": 16.6,
+    "widthMm": 13.5
+  },
+  {
+    "id": "skala-browse",
+    "series": "SKALA",
+    "name": "Browse",
+    "top": "/caps/assets/knobs/skala-browse-top.png",
+    "angle": "/caps/assets/knobs/skala-browse-angle.png",
+    "heightMm": 14.5,
+    "widthMm": 19.6
+  },
+  {
+    "id": "skala-eq",
+    "series": "SKALA",
+    "name": "Eq",
+    "top": "/caps/assets/knobs/skala-eq-top.png",
+    "angle": "/caps/assets/knobs/skala-eq-angle.png",
+    "heightMm": 12.9,
+    "widthMm": 14.0
+  },
+  {
+    "id": "skala-jog",
+    "series": "SKALA",
+    "name": "Jog",
+    "top": "/caps/assets/knobs/skala-jog-top.png",
+    "angle": "/caps/assets/knobs/skala-jog-angle.png",
+    "heightMm": 13.3,
+    "widthMm": 18.3
+  },
+  {
+    "id": "skala-loop",
+    "series": "SKALA",
+    "name": "Loop",
+    "top": "/caps/assets/knobs/skala-loop-top.png",
+    "angle": "/caps/assets/knobs/skala-loop-angle.png",
+    "heightMm": 13.1,
+    "widthMm": 15.4
+  },
+  {
+    "id": "skala-pfl",
+    "series": "SKALA",
+    "name": "Pfl",
+    "top": "/caps/assets/knobs/skala-pfl-top.png",
+    "angle": "/caps/assets/knobs/skala-pfl-angle.png",
+    "heightMm": 17.0,
+    "widthMm": 13.8
+  }
+]

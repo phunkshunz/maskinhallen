@@ -271,7 +271,12 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
 #machine-count{font:700 11px/1.4 'JetBrains Mono',monospace;color:var(--grey)}
 .finder-empty:not([hidden]){margin:0 0 15px;padding:14px;background:var(--card);border-radius:8px;color:var(--white)}
 #machines [hidden]{display:none!important}
-.featured-shot{display:grid;place-items:center;min-height:180px;background:var(--well);padding:10px;border-bottom:1px solid var(--edge)}.featured-shot img{width:100%;height:auto;max-height:230px;object-fit:contain}.featured-card .listen-copy{min-height:127px}.featured-card .listen-copy a{display:inline-block;margin-top:8px}@media(max-width:640px){.featured-shot img{max-height:280px}.featured-card .listen-copy{min-height:0}} </style>
+.featured-shot{display:grid;place-items:center;min-height:180px;background:var(--well);padding:10px;border-bottom:1px solid var(--edge)}.featured-shot img{width:100%;height:auto;max-height:230px;object-fit:contain}.featured-card .listen-copy{min-height:127px}.featured-card .listen-copy a{display:inline-block;margin-top:8px}@media(max-width:640px){.featured-shot img{max-height:280px}.featured-card .listen-copy{min-height:0}}
+/* Independent PHKNZ CAPS link; no change to machine catalogue or buy links. */
+nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hover{color:#8f3919}
+.caps-launch{display:flex;flex-direction:column;gap:3px;max-width:31ch;margin-top:16px;padding:12px 14px;border:1px solid var(--edge2);background:var(--panel);border-radius:8px;color:var(--text);text-decoration:none;font-size:14px;line-height:1.35}.caps-launch b{color:var(--amber);font:800 12px/1.35 'JetBrains Mono',monospace;letter-spacing:.08em}.caps-launch:hover,.caps-launch:focus-visible{border-color:var(--cold);color:var(--cold)}
+@media(max-width:570px){nav .links{flex-wrap:wrap;justify-content:flex-end;align-content:center;row-gap:2px!important}nav .links a{line-height:1.5}.caps-launch{max-width:none}}
+</style>
 </head>
 <body>
 <a class="deal" id="deal" href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener"><span class="xon">December bundle offer · 16 paid machines <s>€89</s> €48.95 with code <b>SILENT909</b> · ends 31 Dec · BETONG + GLAPP free ↗</span><span class="xoff">All 16 machines for €89 · €20 each · free demo of every machine · BETONG + GLAPP free ↗</span></a>
@@ -282,7 +287,7 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
 <line x1="500.0" y1="68.8" x2="500.0" y2="8.8" stroke="#26262a" stroke-width="24.0" stroke-linecap="round"/>
 <path d="M 640.0 300.0 C 610.0 255.0 520.0 250.0 500.0 330.0 L 470.0 650.0 C 460.0 735.0 390.0 760.0 345.0 715.0" fill="none" stroke="#26262a" stroke-width="78.0" stroke-linecap="round" stroke-linejoin="round"/>
 <line x1="405.0" y1="455.0" x2="600.0" y2="455.0" stroke="#d2541f" stroke-width="67.1" stroke-linecap="round"/></svg><span class="lw">MASKIN<span>HALLEN</span></span></a>
-  <div class="links"><a href="#drums">Drums</a><a href="#synths">Synths</a><a href="#fx">Effects</a><a href="#free">Free</a><a href="#listen">Featured</a><a class="hide" href="#reviews">Reviews</a><a class="hide" href="#install">Install</a><a class="hide" href="#about">About</a><a href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Store ↗</a></div>
+  <div class="links"><a href="#drums">Drums</a><a href="#synths">Synths</a><a href="#fx">Effects</a><a class="caps-nav" href="caps/" aria-label="PHKNZ CAPS device designer">CAPS</a><a href="#free">Free</a><a href="#listen">Featured</a><a class="hide" href="#reviews">Reviews</a><a class="hide" href="#install">Install</a><a class="hide" href="#about">About</a><a href="https://payhip.com/MASKINHALLEN" target="_blank" rel="noopener">Store ↗</a></div>
 </div></nav>
 
 <main id="top">
@@ -292,6 +297,7 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
   <h1 class="disp">Maskin<span>hallen</span></h1>
   <p class="lead">Techno plugins from Stockholm. Drums that lean behind the beat, sequences that keep shifting, and rooms that sound like concrete. Explore the machines, then try them in your own track.</p>
   <div class="cta"><a class="btn solid" href="#listen">Explore the machines</a><a class="btn" href="#free">Get BETONG + GLAPP free</a><a class="hero-browse" href="#machines">Browse all 18 machines ↓</a></div>
+  <a class="caps-launch" href="caps/"><b>PHKNZ CAPS</b><span>Design your controller’s look · 87 device models ↗</span></a>
   </div>
   <a class="hero-art" href="img/hero-machine-catalogue.webp" target="_blank" rel="noopener" aria-label="Open the full-size machine catalogue"><img src="img/hero-machine-catalogue.webp" alt="Original screenshots of all 16 paid MASKINHALLEN machines" width="1800" height="1534" fetchpriority="high"><span class="hero-zoom">16 original interfaces · Open full size ↗</span></a>
   </div>
