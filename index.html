@@ -278,6 +278,10 @@ body.xmas .deal b{background:#f7f3ea;color:#7e351a}
 nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hover{color:#8f3919}
 .caps-launch{display:flex;flex-direction:column;gap:3px;max-width:31ch;margin-top:16px;padding:12px 14px;border:1px solid var(--edge2);background:var(--panel);border-radius:8px;color:var(--text);text-decoration:none;font-size:14px;line-height:1.35}.caps-launch b{color:var(--amber);font:800 12px/1.35 'JetBrains Mono',monospace;letter-spacing:.08em}.caps-launch:hover,.caps-launch:focus-visible{border-color:var(--cold);color:var(--cold)}
 @media(max-width:570px){nav .links{flex-wrap:wrap;justify-content:flex-end;align-content:center;row-gap:2px!important}nav .links a{line-height:1.5}.caps-launch{max-width:none}}
+#reviews .featured-reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px;margin:0 0 18px}
+#reviews .featured-reviews .review{margin:0!important}
+#reviews .review-source{display:block;font:600 11px/1.5 'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:none;color:var(--grey);margin-top:7px}
+#reviews .review-source a{color:var(--amber);text-decoration:underline;text-underline-offset:2px}
 </style>
 </head>
 <body>
@@ -535,7 +539,21 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
 </div></section>
 
 <section id="reviews" style="border-top:1px solid var(--edge)"><div class="wrap">
-  <div class="shead"><div><span class="lbl">From the floor</span><h2 class="disp">They said.</h2></div><p>Real words from people who make music with the machines. Sent to us through the store and on Facebook.</p></div>
+  <div class="shead"><div><span class="lbl">From the floor</span><h2 class="disp">They said.</h2></div><p>Real words from people who make music with the machines. Store feedback, Facebook messages and public community comments.</p></div>
+  <div class="featured-reviews">
+    <figure class="review rv">
+      <blockquote>the quality of betong and glapp were so good. &hellip; nice site, awesome sounding dsp. thanks!</blockquote>
+      <figcaption><b>Mickey_M</b> ***** <span class="review-source">Reddit &middot; BETONG / GLAPP &middot; <a href="https://www.reddit.com/r/VSTi/comments/1xwa693/comment/19t6ky5a2dy2s/" target="_blank" rel="noopener noreferrer">Original comment ↗</a></span></figcaption>
+    </figure>
+    <figure class="review rv">
+      <blockquote>I've been loving BETONG - having an absolute blast!</blockquote>
+      <figcaption><b>sonofred</b> *** <span class="review-source">Reddit &middot; BETONG &middot; <a href="https://www.reddit.com/r/VSTi/comments/1yp8za7/comment/19uer1l0hpiap/" target="_blank" rel="noopener noreferrer">Original comment ↗</a></span></figcaption>
+    </figure>
+    <figure class="review rv">
+      <blockquote>If it were possible for me to use only one drum machine plugin, this one would work well.</blockquote>
+      <figcaption><b>pek</b> *** <span class="review-source">KVR Audio &middot; BETONG &middot; <a href="https://www.kvraudio.com/forum/viewtopic.php?p=9323165#p9323165" target="_blank" rel="noopener noreferrer">Original comment ↗</a></span></figcaption>
+    </figure>
+  </div>
   <div class="reviews">
     <!-- Nytt omdöme: kopiera en <figure> och byt text och namn. Bara förnamn + stjärnor. -->
     <figure class="review rv">
