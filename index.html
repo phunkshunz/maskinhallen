@@ -282,6 +282,9 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
 #reviews .featured-reviews .review{margin:0!important}
 #reviews .review-source{display:block;font:600 11px/1.5 'JetBrains Mono',monospace;letter-spacing:.04em;text-transform:none;color:var(--grey);margin-top:7px}
 #reviews .review-source a{color:var(--amber);text-decoration:underline;text-underline-offset:2px}
+@media(max-width:850px){nav .links{flex-wrap:wrap;justify-content:flex-end;min-width:0;gap:7px 14px}}
+@media(max-width:340px){footer .brand{gap:10px}footer .brand .fm{width:50px;height:50px}footer .brand b{font-size:27px}footer .brand .lbl{font-size:10px;letter-spacing:.13em}}
+#reviews .review-source a{white-space:nowrap}
 </style>
 </head>
 <body>
@@ -331,7 +334,7 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
   <div class="c-body">
     <div class="c-top"><span class="chip">STEP SEQUENCER</span><span class="chip new">NEW</span><span class="plat">Mac + Windows + Linux</span></div>
     <h3 class="disp"><a href="m/kugge.html" style="text-decoration:none">KUGGE</a></h3>
-    <p>A step sequencer in the spirit of the Korg SQ-10 (1978). Three rows of twelve knobs play your synths and drum machines over MIDI: notes, CC, pitch bend and velocity. Patch cables on the screen shorten the loop or skip steps, DRAG and TIME skew the groove, and gears let rows B and C walk against the bar. Locked to your DAW grid, it never drifts. 1,024 programs.</p>
+    <p>A step sequencer in the spirit of the Korg SQ-10 (1978). Three rows of twelve knobs play your synths and drum machines over MIDI: notes, CC, pitch bend and velocity. Patch cables on the screen shorten the loop or skip steps, DRAG and TIME skew the groove, and gears let rows B and C walk against the bar. Designed to follow your DAW's transport. 1,024 programs.</p>
     <ul class="feats"><li>3 × 12 steps, 6 modes, MIDI out</li><li>On-screen patch cables, DRAG and TIME per step</li><li>Locked to the DAW grid, 1,024 programs</li></ul>
     <p class="lrow"><a href="m/kugge.html">Read more →</a><a href="manuals/KUGGE-Manual.pdf" target="_blank" rel="noopener">Manual (PDF)</a></p>
     <p class="demo-dl"><span>Free demo</span> <a href="downloads/KUGGE-DEMO-macOS.zip" download>Mac</a> · <a href="downloads/KUGGE-DEMO-Windows.zip" download>Windows</a> · <a href="downloads/KUGGE-DEMO-Linux.zip" download>Linux</a></p>
@@ -623,11 +626,11 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
 <section id="faq" style="border-top:1px solid var(--edge)"><div class="wrap">
   <div class="shead"><div><span class="lbl">FAQ</span><h2 class="disp">Good to know.</h2></div><p>Anything else? Ask through the store and the person who built the machines answers.</p></div>
   <div class="faq"><div>
-    <details><summary>What do I need?</summary><p>A Mac with macOS 11 or later (Intel or Apple Silicon), 64-bit Windows 10/11, or 64-bit Linux (x86_64). Any host that loads VST3, AU or LV2.</p></details>
+    <details><summary>What do I need?</summary><p>A Mac with macOS 11 or later (Intel or Apple Silicon), 64-bit Windows 10/11, or 64-bit Linux (x86_64). Available formats vary by product and version. Use a DAW that supports a format included in the OS-specific download on the product page.</p></details>
     <details><summary>Are the free ones really free?</summary><p>Yes. BETONG and GLAPP are full versions. No email, no time limit, no noise.</p></details>
     <details><summary>Do they run on Windows?</summary><p>Look for the Windows download on the machine’s card. If Windows flags the installer, verify that it came from the official download link and check the installation notes before continuing.</p></details>
-    <details><summary>Is the interface in English?</summary><p>Yes. The machines have Swedish names on the panel, but one click on <b>SV | EN</b> in the logo switches every label, menu and tooltip to English. Your choice is remembered across all machines. Preset names stay Swedish on purpose.</p></details>
-    <details><summary>Do they run on Linux?</summary><p>Yes. Every machine comes as VST3 and LV2 for 64-bit Linux (x86_64). The installer puts them in <code>~/.vst3</code> and <code>~/.lv2</code>. Works in Bitwig, Reaper, Ardour and other Linux hosts.</p></details>
+    <details><summary>Is the interface in English?</summary><p>The machines have Swedish names. Look for <b>SV | EN</b> where available to switch the interface language. Translation and language settings vary by product and version.</p></details>
+    <details><summary>Do they run on Linux?</summary><p>Linux downloads are listed on the product pages. Available formats vary by product and version; choose a format supported by your DAW and follow the instructions in the Linux download.</p></details>
   </div><div>
     <details><summary>How do I pay?</summary><p>Card or PayPal through Payhip, in euro. VAT is handled automatically. You get the download link straight away. The bundle of 16 paid machines is €89; BETONG and GLAPP free editions are also included (18 machines total).</p></details>
     <details><summary>Do I get updates?</summary><p>Yes. New versions of what you bought are free. Download again from your Payhip receipt or the email Payhip sent you.</p></details>
