@@ -17,7 +17,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://www.akaipro.com/apc40-mk2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.inmusicbrands.com/akai/attachments/apc40II/APC40%20mkII%20-%20User%20Guide%20-%20v1.0.pdf#page=4",
+      "counts": {
+        "rotary": 18,
+        "fader": 10
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "akai-mpc-live-ii",
@@ -27,7 +39,21 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://cdn.inmusicbrands.com/akai/M2P11C6VI/MPC%20X%2C%20MPC%20Live%2C%20MPC%20Live%20II%2C%20MPC%20One%2C%20MPC%20Key%2061%2C%20MPC%20Studio%20mk2%2C%20MPC%20Touch%20-%20User%20Guide%20-%20v2.11.6.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://device.report/m/98138a9e32b84f6146aee38f6d2efd1ad8996d06f7ec4c5bf91ecb369b27a3c4.pdf#page=22",
+      "counts": {
+        "rotary": 6,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "referenceType": "manual-mirror",
+      "variantNote": "Q-Link touch-sensing and data-dial push travel need separate functional and fit tests. An ordinary cap may impair touch sensing."
+    }
   },
   {
     "id": "akai-mpc-one",
@@ -37,7 +63,21 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://support.akaipro.com/en/support/solutions/articles/69000880105-akai-pro-mpc-series-comparison-guide",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://device.report/m/98138a9e32b84f6146aee38f6d2efd1ad8996d06f7ec4c5bf91ecb369b27a3c4.pdf#page=26",
+      "counts": {
+        "rotary": 5,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "referenceType": "manual-mirror",
+      "variantNote": "MPC One+ exact revision shown. Q-Link touch-sensing and data-dial push travel need separate functional and fit tests. An ordinary cap may impair touch sensing."
+    }
   },
   {
     "id": "allen-heath-xone-92-mk2-2024",
@@ -201,7 +241,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://www.arturia.com/products/hybrid-synths/beatstep-pro/overview",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://medias.arturia.net/images/products/beatstep-pro/catalog-image.png",
+      "counts": {
+        "rotary": 20,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "arturia-drumbrute-impact",
@@ -233,7 +285,19 @@
     "category": "synth",
     "fit": "measurement",
     "source": "https://www.arturia.com/products/hardware-synths/microfreak/details",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://medias.arturia.net/images/products/microfreak/catalog-image.png",
+      "counts": {
+        "rotary": 20,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "arturia-minilab-original-mk1",
@@ -243,7 +307,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://www.arturia.com/company/press/press-releases/press-release-minilab-24012013",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.arturia.com/products/minilab/manual/MiniLab_Manual_EN.pdf#page=8",
+      "counts": {
+        "rotary": 16,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "behringer-rd-8-original",
@@ -253,7 +329,20 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.behringer.com/en/products/0704-AAA",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.strumentimusicali.net/manuali/2019/09/03/36/behringer-rd8rhythmdesigner-en.pdf#page=6",
+      "counts": {
+        "rotary": 33,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "referenceType": "manual-mirror"
+    }
   },
   {
     "id": "behringer-rd-9",
@@ -263,7 +352,20 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.behringer.com/en/products/0704-AAB",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://shop.suonostore.com/wp-content/uploads/2021/06/GUIDA-RAPIDA-BEHRINGER-RD-9-RHYTHM-DESIGNER-DRUM-MACHINE.pdf#page=8",
+      "counts": {
+        "rotary": 37,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "referenceType": "manual-mirror"
+    }
   },
   {
     "id": "elektron-analog-rytm-mkii",
@@ -273,7 +375,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.elektron.se/support-downloads/analog-rytm-mkii",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.elektron.se/media/2024/09/AnalogRytmMKIIQuickGuide_ENG_231122.pdf#page=11",
+      "counts": {
+        "rotary": 11,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "elektron-digitakt-ii",
@@ -283,7 +397,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.elektron.se/support-downloads/digitakt-ii",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.elektron.se/media/2026/10/Digitakt-2-User-Manual_ENG_OS1.17_260930.pdf#page=12",
+      "counts": {
+        "rotary": 10,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "elektron-digitakt-original",
@@ -293,7 +419,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.elektron.se/support-downloads/digitakt",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.elektron.se/media/2026/10/Digitakt-User-Manual_ENG_OS1.54_260930.pdf#page=12",
+      "counts": {
+        "rotary": 10,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "elektron-syntakt",
@@ -303,7 +441,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.elektron.se/support-downloads/syntakt",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.elektron.se/media/2026/10/Syntakt-User-Manual_ENG_OS1.42_260930.pdf#page=12",
+      "counts": {
+        "rotary": 10,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "korg-ms-10-vintage",
@@ -423,7 +573,21 @@
     "category": "synth",
     "fit": "measurement",
     "source": "https://www.m-vave.com/product?id=fm-1",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://m.media-amazon.com/images/I/A1f3AttkBFL.pdf#page=1",
+      "counts": {
+        "rotary": 8,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "referenceType": "importer-manual",
+      "variantNote": "This diagram reflects the exact importer manual panel version; the manufacturer model identity is separately documented. Other production revisions and shaft dimensions are not confirmed."
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-f1",
@@ -521,7 +685,20 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_s4_mk2_manual_english.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_s4_mk2_manual_english.pdf#page=17",
+      "counts": {
+        "rotary": 35,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Exact MK2 top panel shown; front retractable Cue Mix, Cue Volume and Mic Volume, jog wheels and buttons are context outside these cap positions. No fit is confirmed."
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-s4-mk3",
@@ -641,7 +818,20 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.nordkeyboards.com/legacy-products/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/290/Nord%20Electro%204D%20English%20User%20Manual%20v1.1x%20Edition%20D.pdf#page=5",
+      "counts": {
+        "rotary": 10,
+        "fader": 9
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Diagram shown: Nord Electro 4D 61 mechanical drawbar front-panel variant only. Electro 4 SW73 and HP variants are not shown or confirmed. Keyboard omitted; panel layout reference only."
+    }
   },
   {
     "id": "nord-lead-1-original",
@@ -651,7 +841,21 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.nordkeyboards.com/legacy-products/nord-lead/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/233/Nord%20Lead%20English%20User%20Manual%20v2.0%20Edition%202.x.pdf#page=11",
+      "counts": {
+        "rotary": 26,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Keyboard version shown; panel sections verified in the official manual and overall placement corroborated against a separate exact-model visual. No rack variant or physical fit inferred.",
+      "corroboratingVisual": "https://fr.audiofanzine.com/synthe-modelisation/clavia/Nord-Lead-1/"
+    }
   },
   {
     "id": "nord-lead-2",
@@ -661,7 +865,21 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://stage.nordkeyboards.com/legacy-products/nord-lead-2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/217/Nord%20Lead%202%20English%20User%20Manual%20v1.0.pdf#page=9",
+      "counts": {
+        "rotary": 26,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Keyboard version shown; panel sections verified in the official manual and overall placement corroborated against a separate exact-model visual. No rack variant or physical fit inferred.",
+      "corroboratingVisual": "https://commons.wikimedia.org/wiki/File:Clavia_Nord_Lead_2,_Soma_Studios.jpg"
+    }
   },
   {
     "id": "nord-lead-2x",
@@ -671,7 +889,21 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.nordkeyboards.com/legacy-products/nord-lead-2x/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/218/Nord%20Lead%202x%20English%20User%20Manual%20v1.0%20Edition%201.1.pdf#page=12",
+      "counts": {
+        "rotary": 26,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Keyboard version shown; panel sections verified in the official manual and overall placement corroborated against a separate exact-model visual. No rack variant or physical fit inferred.",
+      "corroboratingVisual": "https://commons.wikimedia.org/wiki/File:Clavia_Nord_Lead_2x_front.jpg"
+    }
   },
   {
     "id": "nord-lead-3",
@@ -681,7 +913,20 @@
     "category": "synth",
     "fit": "dimensional",
     "source": "https://www.nordkeyboards.com/legacy-products/nord-lead-3/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/223/Nord%20Lead%203%20English%20User%20Manual%20v1.2%20Edition%201.2x.pdf#page=10",
+      "counts": {
+        "rotary": 31,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Keyboard version shown; rack variants are not represented."
+    }
   },
   {
     "id": "nord-lead-a1",
@@ -691,7 +936,20 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.nordkeyboards.com/products/nord-lead-a1/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/88/Nord%20Lead%20A1%20English%20User%20Manual%20v1.3x%20Edition%20F.pdf#page=6",
+      "counts": {
+        "rotary": 26,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Keyboard version shown; rack variants are not represented."
+    }
   },
   {
     "id": "nord-stage-3",
@@ -701,7 +959,20 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.nordkeyboards.com/legacy-products/nord-stage-3/accessories/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.nordkeyboards.com/wt/documents/52/Nord%20Stage%203%20English%20User%20Manual%20v2.6x%20Edition%20N.pdf#page=8",
+      "counts": {
+        "rotary": 41,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ],
+      "variantNote": "Diagram shown: Stage 3 LED drawbar control panel shared by 88 and HP76 models. No keyboard variant inferred. Compact with mechanical drawbars is not shown or confirmed."
+    }
   },
   {
     "id": "novation-circuit-rhythm",
@@ -810,7 +1081,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "third-party-visual"
     }
   },
   {
@@ -832,7 +1104,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -920,7 +1193,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -986,7 +1260,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1030,7 +1305,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1052,7 +1328,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1096,7 +1373,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1118,7 +1396,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1140,7 +1419,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1162,7 +1442,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1184,7 +1465,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1206,7 +1488,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1228,7 +1511,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1250,7 +1534,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1272,7 +1557,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1294,7 +1580,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1316,7 +1603,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1338,7 +1626,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1426,7 +1715,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
@@ -1448,7 +1738,8 @@
       "views": [
         "angle",
         "top"
-      ]
+      ],
+      "referenceType": "manual-mirror"
     }
   },
   {
