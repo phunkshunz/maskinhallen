@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://phunkshunzaudio.se/sitemap.xml
+Sitemap: https://phunkshunzaudio.se/caps/sitemap.xml

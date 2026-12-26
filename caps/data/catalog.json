@@ -47,7 +47,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.allen-heath.com/content/uploads/2024/10/Xone92-Mk2-User-Guide.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allen-heath.com/content/uploads/2023/01/Xone92-Mk2-Top-White-1024x724.jpg.webp",
+      "counts": {
+        "rotary": 56,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "allen-heath-xone-92-original",
@@ -57,7 +69,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.allen-heath.com/content/uploads/2023/06/Xone92-User-Guide-Issue-4.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/Xone92-User-Guide-Issue-4.pdf#page=39",
+      "counts": {
+        "rotary": 55,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "allen-heath-xone-96",
@@ -67,7 +91,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://support.allen-heath.com/hc/en-gb/articles/43053562464017-Xone-96-User-Guide",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allen-heath.com/content/uploads/2023/01/Xone-96-Page-1-1024x682.jpg.webp",
+      "counts": {
+        "rotary": 67,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "allen-heath-xone-k2",
@@ -77,7 +113,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://allen-heath.com/content/uploads/2023/06/XoneK2_UG_AP8509_3.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allen-heath.com/content/uploads/2023/06/XoneK2_UG_AP8509_3.pdf#page=9",
+      "counts": {
+        "rotary": 18,
+        "fader": 4
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "allen-heath-xone-k3",
@@ -87,7 +135,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://support.allen-heath.com/hc/en-gb/articles/39744774067985-Xone-K3-User-Guide",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://support.allen-heath.com/hc/article_attachments/39744783002769",
+      "counts": {
+        "rotary": 18,
+        "fader": 4
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "alphatheta-ddj-grv6",
@@ -97,7 +157,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://downloads.support.alphatheta.com/manuals/DDJ_GRV6_DRI1927A_manual.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/manuals/DDJ_GRV6_DRI1927A_manual.pdf#page=9",
+      "counts": {
+        "rotary": 27,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "alphatheta-xdj-az",
@@ -107,7 +179,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://downloads.support.alphatheta.com/manuals/all-in-one-dj-systems/XDJ-AZ/XDJ-AZ_DRI1936B_manual.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/manuals/all-in-one-dj-systems/XDJ-AZ/html/en/000COV_en/Part_names/Part_names.htm",
+      "counts": {
+        "rotary": 44,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "arturia-beatstep-pro",
@@ -127,7 +211,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.arturia.com/products/hardware-synths/drumbrute-impact/details",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.arturia.net/products/drumbrute-impact/manual/drumbrute-impact_Manual_1_0_EN.pdf#page=11",
+      "counts": {
+        "rotary": 28,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "arturia-microfreak",
@@ -217,7 +313,19 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://syntaur.com/parts/korg/ms-10",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.korg.com/us/support/download/files/4acbe9c099f15c436a47cf7a886d7bae.pdf#page=4",
+      "counts": {
+        "rotary": 20,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "korg-ms-20-fs-reissue",
@@ -227,7 +335,19 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.korg.com/uk/products/synthesizers/ms_20fs/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.korg.com/us/support/download/files/b5b9f61569722ed2b504ed488fd856b4.pdf#page=3",
+      "counts": {
+        "rotary": 36,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "korg-ms-20-kit-2014",
@@ -237,7 +357,19 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.korg.com/us/products/dj/ms_20kit/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.korg.com/us/support/download/files/162724309153415279bab97d802ea2b2.pdf#page=13",
+      "counts": {
+        "rotary": 36,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "korg-ms-20-mini",
@@ -247,7 +379,19 @@
     "category": "synth",
     "fit": "dimensional",
     "source": "https://www.korg.com/us/products/synthesizers/ms_20mini/page_1.php",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.korg.com/us/support/download/files/49526bcf3eaca9f3d7e9585a53aca430.pdf#page=1",
+      "counts": {
+        "rotary": 36,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "korg-ms-20-vintage",
@@ -257,7 +401,19 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://syntaur.com/parts/korg/ms-20-vintage",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.korg.com/us/support/download/files/9af7ceee94ace953cb8abbea2d113bcd.pdf#page=5",
+      "counts": {
+        "rotary": 36,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "m-vave-fm-1",
@@ -277,7 +433,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_f1_manual_english.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_f1_manual_english.pdf#page=19",
+      "counts": {
+        "rotary": 5,
+        "fader": 4
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-s2-mk1",
@@ -287,7 +455,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.native-instruments.com/fileadmin/ni_media/downloads/manuals/CONTROLLER_EDITOR_Manual_English.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/CONTROLLER_EDITOR_Manual_English.pdf#page=228",
+      "counts": {
+        "rotary": 23,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-s2-mk2",
@@ -297,7 +477,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://support.native-instruments.com/support/solutions/articles/69000879433-comparing-the-traktor-kontrol-s2-s4-with-the-new-traktor-kontrol-s3",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/CONTROLLER_EDITOR_Manual_English.pdf#page=233",
+      "counts": {
+        "rotary": 23,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-s2-mk3",
@@ -307,7 +499,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/TRAKTOR_KONTROL_S2_MK3_Manual_English_1218.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/TRAKTOR_KONTROL_S2_MK3_Manual_English_1218.pdf#page=15",
+      "counts": {
+        "rotary": 20,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-s4-mk2",
@@ -327,7 +531,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/TRAKTOR_KONTROL_S4_MK3_Manual_English_0219.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/TRAKTOR_KONTROL_S4_MK3_Manual_English_0219.pdf#page=17",
+      "counts": {
+        "rotary": 38,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-x1-mk2",
@@ -337,7 +553,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_x1_mk2_manual_english.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_x1_mk2_manual_english.pdf#page=36",
+      "counts": {
+        "rotary": 11,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-kontrol-z1-original",
@@ -347,7 +575,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_z1_manual_english.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/traktor_kontrol_z1_manual_english.pdf#page=24",
+      "counts": {
+        "rotary": 13,
+        "fader": 3
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-x1-mk3",
@@ -357,7 +597,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/online-guides/traktor-x1-mk3-manual/en/hardware-overview",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/Traktor_X1_MK3_Manual_English_0923.pdf#page=7",
+      "counts": {
+        "rotary": 12,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "native-instruments-traktor-z1-mk2",
@@ -367,7 +619,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://docs.native-instruments.com/ni-tech-manuals/traktor-z1-mk2-manual/en/using-the-z1-with-traktor",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://docs.native-instruments.com/pdf-guides/traktor/Traktor_Z1_Manual_EN_30102024.pdf#page=11",
+      "counts": {
+        "rotary": 13,
+        "fader": 3
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "nord-electro-4",
@@ -447,7 +711,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://userguides.novationmusic.com/hc/en-gb/articles/25494352288146-Circuit-Rhythm-hardware-overview",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://userguides.novationmusic.com/hc/en-gb/articles/25494352288146-Circuit-Rhythm-hardware-overview",
+      "counts": {
+        "rotary": 10,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "novation-launch-control-3",
@@ -479,7 +755,19 @@
     "category": "midi",
     "fit": "partial",
     "source": "https://downloads.novationmusic.com/novation/launch/launch-control",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://fael-downloads-prod.focusrite.com/customer/prod/s3fs-public/downloads/Launch%20Control%20GSG%20v2.pdf#page=1",
+      "counts": {
+        "rotary": 16,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "novation-launch-control-xl-mk2",
@@ -489,7 +777,19 @@
     "category": "midi",
     "fit": "measurement",
     "source": "https://novationmusic.com/products/launch-control-xl-mk2",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://novationmusic.com/products/launch-control-xl-mk2",
+      "counts": {
+        "rotary": 24,
+        "fader": 8
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-1000mk2",
@@ -499,7 +799,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-1000mk2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.musiciansfriend.com/pro-audio/pioneer-cdj-1000mk2-pro-cd-player",
+      "counts": {
+        "rotary": 2,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-1000mk3",
@@ -509,7 +821,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-1000mk3/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://aarental.com/wp-content/uploads/CDJ-1000MK3_Manual.pdf#page=10",
+      "counts": {
+        "rotary": 3,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-2000",
@@ -519,7 +843,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-2000/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=15",
+      "counts": {
+        "rotary": 4,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-2000nxs",
@@ -529,7 +865,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-2000nxs/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=5",
+      "counts": {
+        "rotary": 3,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-2000nxs2",
@@ -539,7 +887,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-2000nxs2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=3",
+      "counts": {
+        "rotary": 3,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-3000",
@@ -549,7 +909,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-3000/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://kulturbuero.ch/files-sg/CDJ-3000_manual_EN.pdf#page=14",
+      "counts": {
+        "rotary": 3,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-900",
@@ -559,7 +931,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-900/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=16",
+      "counts": {
+        "rotary": 2,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-cdj-900nxs",
@@ -569,7 +953,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/cdj-900nxs/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=7",
+      "counts": {
+        "rotary": 2,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-1000",
@@ -579,7 +975,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-1000/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://files.bbystatic.com/yVk9Vb36EtcDdgIPmRVNxA==/8ffa87d6-024f-41c0-8404-74383239b3db.pdf#page=6",
+      "counts": {
+        "rotary": 36,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-400",
@@ -589,7 +997,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-400/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/manuals/dj-controllers/DDJ-400/DDJ-400_DRI1551B_manual.pdf#page=5",
+      "counts": {
+        "rotary": 15,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-800",
@@ -599,7 +1019,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-800/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.recordcase.de/media/f0/g0/af/1700636247/pioneer-ddj-800-quickstart-guide.pdf?ts=1700636247#page=7",
+      "counts": {
+        "rotary": 26,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-flx10",
@@ -609,7 +1041,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://pioneer-support.zendesk.com/hc/en-us/articles/16716272919193-How-to-use-your-DDJ-FLX10-controller-Instruction-Manual",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.fullcompass.com/common/files/85661-DDJFLX10OwnersManual.pdf#page=10",
+      "counts": {
+        "rotary": 36,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-flx4",
@@ -619,7 +1063,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://downloads.support.alphatheta.com/software_info/dj-controllers/DDJ-FLX4/DDJ-FLX4_MIDI_message_List_E1.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/software_info/dj-controllers/DDJ-FLX4/DDJ-FLX4_MIDI_message_List_E1.pdf#page=1",
+      "counts": {
+        "rotary": 16,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-rb",
@@ -629,7 +1085,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-rb/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.recordcase.de/media/aa/44/01/1700636195/pioneer-ddj-rb-manual-en.pdf?ts=#page=5",
+      "counts": {
+        "rotary": 15,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-rr",
@@ -639,7 +1107,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-rr/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.fullcompass.com/common/files/27860-PioneerDJDDJRRManual.pdf#page=7",
+      "counts": {
+        "rotary": 23,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-rx",
@@ -649,7 +1129,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-rx/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://device.report/m/c9065ed14003f32ba8ba1350630b69d296c56c6db0831a92e53ab0d4e9e30a05.pdf#page=9",
+      "counts": {
+        "rotary": 31,
+        "fader": 8
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-sb",
@@ -659,7 +1151,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-sb/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allfordj.ru/upload/iblock/c31/rukovodstvo_polzovatelya_pioneer_ddj_sb_s_silver.pdf#page=7",
+      "counts": {
+        "rotary": 14,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-sr",
@@ -669,7 +1173,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-sr/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.recordcase.de/media/a4/aa/5a/1700636238/pioneer-ddj-sr-manual-en.pdf?ts=#page=9",
+      "counts": {
+        "rotary": 22,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-sx",
@@ -679,7 +1195,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-sx/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allfordj.ru/upload/iblock/453/rukovodstvo_polzovatelya_pioneer_ddj_sx_n.pdf#page=11",
+      "counts": {
+        "rotary": 32,
+        "fader": 8
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-sx2",
@@ -689,7 +1217,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-sx2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.allfordj.ru/upload/iblock/3d6/rukovodstvo_polzovatelya_pioneer_ddj_sx2.pdf#page=9",
+      "counts": {
+        "rotary": 32,
+        "fader": 8
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-ddj-sz",
@@ -699,7 +1239,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-controllers/ddj-sz/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://c3.zzounds.com/media/DDJ-SZ_OperatingInstructionsBasic011714-f66afd80fdb11b5d0336a28d67ee7b5f.pdf#page=9",
+      "counts": {
+        "rotary": 47,
+        "fader": 7
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-djm-600",
@@ -709,7 +1261,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/en/product/dj-mixers/djm-600/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.800main.com/Docs/Pioneer_DJM-600.pdf#page=8",
+      "counts": {
+        "rotary": 30,
+        "fader": 6
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-djm-800",
@@ -719,7 +1283,19 @@
     "category": "dj",
     "fit": "reference",
     "source": "https://www.pioneerdj.com/zh-cn/product/dj-mixers/djm-800/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://c3.zzounds.com/media/DJM800_OI-fd76723957aa9ccad0e652d459aa25a1.pdf#page=9",
+      "counts": {
+        "rotary": 33,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-djm-900nxs",
@@ -729,7 +1305,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-mixers/djm-900nxs/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://progresionaudiovisual.com/sites/default/files/2024-05/DJM-900nexus_OperatingInstructions070511.pdf#page=12",
+      "counts": {
+        "rotary": 37,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-djm-900nxs2",
@@ -739,7 +1327,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-mixers/djm-900nxs2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://device.report/m/1c9be26b8c9039200f06d317ef1ce64ce29a71a80e3f235ca9f6593784c4220c.pdf#page=7",
+      "counts": {
+        "rotary": 39,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-djm-a9",
@@ -749,7 +1349,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://downloads.support.alphatheta.com/manuals/DJM_A9_DRI1785B_manual.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/manuals/DJM_A9_DRI1785B_manual.pdf#page=9",
+      "counts": {
+        "rotary": 44,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-xdj-1000",
@@ -759,7 +1371,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/xdj-1000/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=11",
+      "counts": {
+        "rotary": 2,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-xdj-1000mk2",
@@ -769,7 +1393,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/dj-players-turntables/xdj-1000mk2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.rekordbox.com/files/20200124130852/CDJ_XDJ_Control_Mapping_en.pdf#page=9",
+      "counts": {
+        "rotary": 2,
+        "fader": 1
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-xdj-rx",
@@ -779,7 +1415,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/all-in-one-dj-systems/xdj-rx/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://www.lndsonorisation.com/wp-content/uploads/XDJ-RX_manual_EN.pdf#page=9",
+      "counts": {
+        "rotary": 25,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-xdj-rx2",
@@ -789,7 +1437,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://www.pioneerdj.com/en/product/all-in-one-dj-systems/xdj-rx2/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://device.report/m/a954c8d799f6a9f7256d3e5172b4dd3073644bea77cbb9d61ca58f21d0b1108e.pdf#page=12",
+      "counts": {
+        "rotary": 27,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "pioneer-dj-xdj-rx3",
@@ -799,7 +1459,19 @@
     "category": "dj",
     "fit": "measurement",
     "source": "https://downloads.support.alphatheta.com/manuals/XDJ_RX3_DRI1702C_manual.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://downloads.support.alphatheta.com/manuals/XDJ_RX3_DRI1702C_manual.pdf#page=19",
+      "counts": {
+        "rotary": 27,
+        "fader": 5
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-boutique-tr-08",
@@ -809,7 +1481,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.roland.com/global/products/tr-08/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://static.roland.com/assets/media/pdf/TR-08_eng04_W.pdf#page=1",
+      "counts": {
+        "rotary": 27,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-boutique-tr-09",
@@ -819,7 +1503,19 @@
     "category": "drum",
     "fit": "measurement",
     "source": "https://www.roland.com/us/products/tr-09/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://static.roland.com/assets/media/pdf/TR-09_eng03_W.pdf#page=1",
+      "counts": {
+        "rotary": 28,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-juno-106",
@@ -895,7 +1591,19 @@
     "category": "drum",
     "fit": "reference",
     "source": "https://www.roland.com/us/company/press_releases/2018/ROLAND-VIRTUAL-SONICS-ANNOUNCES-ROLAND-S-FIRST-EVE/",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://cdn.roland.com/assets/media/pdf/TR-808_OM.pdf#page=4",
+      "counts": {
+        "rotary": 28,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "roland-tr-909-original",
@@ -905,7 +1613,19 @@
     "category": "drum",
     "fit": "dimensional",
     "source": "https://notebook.zoeblade.com/Downloads/Documentation/Roland/TR-909_service_notes.pdf",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://static.roland.com/assets/media/pdf/TR-909_OM.pdf#page=3",
+      "counts": {
+        "rotary": 29,
+        "fader": 0
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   },
   {
     "id": "yamaha-dx7-mk1",
@@ -915,6 +1635,18 @@
     "category": "synth",
     "fit": "reference",
     "source": "https://www.synth-parts.com/en/products/potentiometer/slide-potentiometer/5405/yamaha-dx-serie-slidepotentiometer-data-entry-ewana0c10b14",
-    "blueprint": null
+    "blueprint": {
+      "status": "source-referenced",
+      "source": "https://usa.yamaha.com/files/download/other_assets/6/320786/DX7S.pdf#page=3",
+      "counts": {
+        "rotary": 0,
+        "fader": 2
+      },
+      "fitConfirmed": false,
+      "views": [
+        "angle",
+        "top"
+      ]
+    }
   }
 ]

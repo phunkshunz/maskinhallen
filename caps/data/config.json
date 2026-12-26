@@ -186,5 +186,8 @@
       "requiresMeasuredStemAndTravel": true
     }
   },
-  "availableMarkerColors": []
+  "availableMarkerColors": [],
+  "fitLabUrl": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-free-fit-lab-16-rotary-fader-tests",
+  "fitLabCandidates": 16,
+  "fitLabFaderPhysicallyTested": false
 }
