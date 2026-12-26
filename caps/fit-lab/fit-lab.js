@@ -1,16 +1,39 @@
 (() => {
 'use strict';
-const q=s=>document.querySelector(s), cards=[...document.querySelectorAll('.fit-model')], search=q('#fit-search'), status=q('#fit-status'), count=q('#fit-search-count');
+const q=s=>document.querySelector(s), cards=[...document.querySelectorAll('.fit-model')], search=q('#fit-search'), status=q('#fit-status'), count=q('#fit-search-count'), category=q('#fit-category'), picker=q('#fit-model-picker'), results=q('#fit-results'), toggle=q('#fit-show-all'), clear=q('#fit-clear-selection'), note=q('#fit-selection-note'), advanced=q('#fit-advanced'), matching=q('#fit-match-gauges');
 const lang=(en,sv)=>document.documentElement.lang==='sv'?sv:en;
-const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
-let expanded=false;
-const toggle=q('#fit-show-all');
-function filter(){let n=0; const term=norm(search.value), target=location.hash.slice(1); for(const card of cards){card.hidden=!(norm(card.dataset.modelSearch+' '+(card.dataset.aliases||'')).includes(term)&&(term||expanded||card.dataset.measureFirst!=='true'||card.id===target));if(!card.hidden)n++} count.textContent=lang(`${n} of ${cards.length} models`,`${n} av ${cards.length} modeller`);if(toggle){toggle.setAttribute('aria-expanded',String(expanded));const label=toggle.querySelector('span');if(label){label.dataset.en=expanded?'Show only model-specific routes':'Show all 133 device routes';label.dataset.sv=expanded?'Visa bara modellspecifika vägar':'Visa alla 133 modellvägar';label.textContent=lang(label.dataset.en,label.dataset.sv)}}}
-toggle?.addEventListener('click',()=>{expanded=!expanded;filter()});
-search.addEventListener('input',filter);document.querySelectorAll('.fit-index a').forEach(a=>a.addEventListener('click',()=>{search.value='';filter()}));
-window.addEventListener('hashchange',()=>{if(location.hash){search.value='';filter()}});filter();
-if(location.hash){const target=document.getElementById(location.hash.slice(1));if(target?.dataset.measureFirst==='true')requestAnimationFrame(()=>target.scrollIntoView())}
-document.querySelector("#lang-switch")?.addEventListener("click",filter);
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const byId=new Map(cards.map(c=>[c.id,c]));
+const popular=['novation-launch-control-xl-3','korg-ms-20-vintage','roland-tr-808-original','marantz-2220b','elektron-digitakt-original','alesis-3630-original'];
+let expanded=false, selected=null, moved=[];
+const title=c=>c.querySelector('h2')?.textContent.trim()||c.id;
+const tag=c=>c.querySelector('.fit-heading .tag')?.textContent.trim()||lang('Measure first','Mät först');
+function filtered(){const term=norm(search.value), group=category.value;return cards.filter(c=>(group==='all'||group===c.dataset.fitGroup)&&norm(c.dataset.modelSearch+' '+(c.dataset.aliases||'')).includes(term)).sort((a,b)=>title(a).localeCompare(title(b)))}
+function setNote(){note.textContent=selected?lang('Showing only '+title(selected)+'. Read its exact scope before printing.','Visar endast '+title(selected)+'. Läs exakt omfattning innan utskrift.'):lang('Select one model above to see only the relevant tests.','Välj en modell ovan för att bara visa relevanta prov.');clear.hidden=!selected}
+function refresh(){
+ const all=filtered(), query=norm(search.value), generic=!query&&category.value==='all';
+ const shown=expanded?all:generic?popular.map(id=>byId.get(id)).filter(Boolean):all.slice(0,8);
+ picker.replaceChildren();let ph=document.createElement('option');ph.value='';ph.textContent=lang('— Choose exact model —','— Välj exakt modell —');picker.append(ph);for(const c of all){const o=document.createElement('option');o.value=c.id;o.textContent=title(c);picker.append(o)}if(selected&&all.includes(selected))picker.value=selected.id;else picker.value='';
+ results.replaceChildren();for(const c of shown){let li=document.createElement('div');li.setAttribute('role','listitem');const b=document.createElement('button');b.type='button';b.className='fit-choice';b.dataset.modelChoice=c.id;b.setAttribute('aria-pressed',String(selected===c));const t=document.createElement('strong');t.textContent=title(c);const chip=document.createElement('small');chip.textContent=tag(c);b.append(t,chip);b.addEventListener('click',()=>selectModel(c.id,true,true));li.append(b);results.append(li)}
+ count.textContent=generic&&!expanded?lang('Quick choices · '+cards.length+' models available','Snabbval · '+cards.length+' modeller tillgängliga'):lang(all.length+' of '+cards.length+' exact models'+(shown.length<all.length?' · '+shown.length+' shown':''),all.length+' av '+cards.length+' exakta modeller'+(shown.length<all.length?' · '+shown.length+' visas':''));
+ if(!all.length)count.textContent=lang('No matching model. Try another spelling or choose all categories.','Ingen matchande modell. Prova annan stavning eller välj alla kategorier.');
+ toggle.hidden=all.length<=shown.length&&!expanded;toggle.setAttribute('aria-expanded',String(expanded));const lbl=toggle.querySelector('span');if(lbl){lbl.dataset.en=expanded?'Show fewer model choices':'Show all matching model choices';lbl.dataset.sv=expanded?'Visa färre modellalternativ':'Visa alla matchande modellalternativ';lbl.textContent=lang(lbl.dataset.en,lbl.dataset.sv)}setNote()
+}
+function restorePacks(){for(const {node,placeholder} of moved){if(placeholder.parentNode)placeholder.replaceWith(node)}moved=[];matching.replaceChildren()}
+function attachPacks(card){const own=new Set([...card.querySelectorAll('[data-pack]')].map(b=>b.dataset.pack));const links=[...card.querySelectorAll('a[href^="#family-"],a[href="#marantz-square34"]')];for(const a of links){const id=a.getAttribute('href').slice(1),pack=document.getElementById(id);if(!pack?.classList.contains('fit-pack')||card.contains(pack)||matching.contains(pack))continue;const names=[...new Set([...pack.querySelectorAll('[data-pack]')].map(b=>b.dataset.pack))];if(names.length&&names.every(n=>own.has(n)))continue;const placeholder=document.createComment('FIT pack original position '+id);pack.before(placeholder);matching.append(pack);moved.push({node:pack,placeholder});names.forEach(n=>own.add(n))}}
+function selectModel(id,updateHash=false,scroll=false){const card=byId.get(id);if(!card)return;restorePacks();selected=card;for(const c of cards)c.hidden=c!==card;attachPacks(card);for(const detail of [...card.querySelectorAll('details'),...matching.querySelectorAll('details')])detail.open=false;refresh();if(updateHash)history.replaceState(null,'',location.pathname+location.search+'#'+encodeURIComponent(id));if(scroll){const h=card.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}card.scrollIntoView({block:'start',behavior:'smooth'})}}
+function clearSelection(changeHash=true){restorePacks();selected=null;for(const c of cards)c.hidden=true;if(changeHash&&location.hash)history.replaceState(null,'',location.pathname+location.search);refresh()}
+function processHash(scroll=true){let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}if(!id){clearSelection(false);return}if(byId.has(id)){if(selected?.id!==id)selectModel(id,false,scroll);return}const target=document.getElementById(id);if(!target)return;if(selected&&(selected.contains(target)||matching.contains(target))){if(scroll)target.scrollIntoView({block:'start'});return}const owner=target.closest('.fit-model');if(owner){selectModel(owner.id,false,false);if(scroll)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));return}if(advanced.contains(target)||target===advanced){advanced.open=true;if(scroll)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}))}}
+document.documentElement.classList.add('fit-ready');
+search.addEventListener('input',()=>{expanded=false;clearSelection(true)});
+search.addEventListener('keydown',e=>{if(e.key==='Enter'){const all=filtered();if(all.length===1){e.preventDefault();selectModel(all[0].id,true,true)}else{e.preventDefault();picker.focus()}}});
+category.addEventListener('change',()=>{expanded=false;clearSelection(true)});
+picker.addEventListener('change',()=>{if(picker.value)selectModel(picker.value,true,true);else clearSelection(true)});
+toggle.addEventListener('click',()=>{expanded=!expanded;refresh()});
+clear.addEventListener('click',()=>{clearSelection(true);search.focus()});
+document.querySelector('#lang-switch')?.addEventListener('click',refresh);
+window.addEventListener('hashchange',()=>processHash(true));
+clearSelection(false);if(location.hash)processHash(true);
 const buttons=[...document.querySelectorAll('.fit-download')];
 let supported=!!(window.DecompressionStream&&window.crypto?.subtle);try{if(supported)new DecompressionStream('deflate-raw')}catch{supported=false}
 if(!supported){status.textContent=lang('Individual STL download is unavailable in this browser; use the complete ZIP links.','Enskild STL-nedladdning stöds inte i denna webbläsare; använd komplett ZIP.');return}
