@@ -1,0 +1,54 @@
+SKIFTVERK 1.0.1
+Phunkshunz Audio / Maskinhallen
+Instrument quick-start and reference (English)
+
+WHAT IT IS
+A generative synthesizer built around a shift-register sequencer, two
+oscillators and a Polivoks-style resonant filter. It creates evolving
+pitches, gates and rhythms and can be played as an instrument. It is
+not an audio-input insert filter.
+
+START IN FOUR STEPS
+1. Add SKIFTVERK to an instrument track, open the editor and unlock it
+   using your purchased key if required. Lower the output level.
+2. Choose a category and preset, use the arrows to browse, and start DAW
+   transport or the instrument's RUN control. Explore the REGISTER page.
+3. Change clock, length and register controls; use HOLD to pause
+   evolution, STEP to advance, RESET to reset, or RESEED for a variation.
+   Experiment with the pitch, gate and accent lanes.
+4. Move to OSC and FILTER to shape the sound. Save the patch before
+   using the dice tools for new ideas.
+
+PAGES AND PERFORMANCE
+REGISTER: controls the shift register, clock, melody, pitch, gate and
+accent edits. Register length may be set from 4 to 64. Use the step,
+reset, freeze/reseed and logic/performance controls to introduce or
+restrain variation; the visible register shows the active bits.
+OSC: two VCOs, oscillator mix and sound shaping with oscillator-level,
+waveform and pulse-width controls. Use the mixer to balance voices.
+FILTER: resonant Polivoks-style filter controls for cutoff, resonance
+and drive; LP, BP, HP and NOTCH mode buttons. Start with low resonance
+and drive, then adjust the amplifier and filter envelopes.
+MOD / MIDI: modulation matrix and performance/MIDI options; explore
+routing while maintaining manageable modulation depth and output level.
+EXTRA: additional controls and settings. The + button opens detailed
+controls; MAIN returns to the front panel.
+DICE AND LOCKS: randomize all, oscillator, filter, modulation or register
+sections. Use the section locks to preserve parts of your current sound.
+A / B compares patch snapshots; UNDO restores the saved previous
+snapshot. SAVE stores a named user preset. BANK imports preset/bank
+XML files or exports your user bank. Save a backup before experiments.
+SV / EN switches between Swedish and English controls.
+The front panel includes live audio and control traces.
+
+LICENSE AND TROUBLESHOOTING
+If the Unlock overlay appears, paste your purchased key in the License
+key field and click Unlock. Close/reopen the DAW if necessary. No valid
+key means silent audio and no MIDI. Your SKIFTVERK product key only
+unlocks its own machine; the compatible Maskinhallen bundle key is
+also accepted. Never share keys in screenshots or public messages.
+If you hear no sound after successful activation, check the DAW track,
+transport, instrument RUN/HOLD state, gate edits, filter cutoff,
+output level and a factory preset. Extreme resonance and drive may
+produce strong level peaks, so adjust gradually at safe monitor volume.
+Support: https://www.phunkshunzaudio.se/

@@ -1,0 +1,14 @@
+# KUGGE 2.2.1 Patch Station
+
+1. Load KUGGE into the DAW, enter existing license if needed and route MIDI to a synthesizer. Output audio is deliberately silent.
+2. Select a factory preset or a recipe family, name and STEPS/FILL/ROTATION. New Recipe loads a complete pattern and virtual patch. The amount sets the blend with your existing row values. Locked steps keep their note values.
+3. Patch TRIG 1–12 to Reset, Step or Start/Stop. A/B/C, SUM and CV1/2 can feed LINEAR, ×2/V or ÷2/V. A/B/C, CV1/2 and MULTI can feed the two mixer inputs. Right-click a TRIG source to toggle its MIDI trigger output. SUM cannot be routed to its own mixer inputs. Self-triggering clock feedback is not offered. Click a destination to disconnect it, or drag/click a source and destination to connect.
+4. Use Safe Dice to vary patch only, Patch Lock to hold the patch and Undo/A/B to return. The bottom lane Dice buttons affect individual rows. Save opens the user bank.
+5. The six modes are 3×12 stepped, continuous, one-shot and 1×24 stepped, continuous, one-shot (A+B serial, C repeats). A/B voltage ranges are bipolar ±1 V or ±5 V; C 0–5 V. Voltage here is internal and converted into MIDI. Detail view contains the original portamento, CV clock depth/offsets, drag/time/gear, MIDI routes, multiple trigger and individual gates. 
+6. Advanced pages contain probability, ratchet, step locks, direction/mutation, modulation patch, scales/microtuning, eight memories, morph/chain, MIDI and NAV. In MIDI > Virtual Inputs, select incoming CC numbers and MIDI note trigger numbers (-1 off). Switch Virtual Patch on to use them. Groove Grid preserves loop length with per-step durations; disable Groove Grid for the previous strict-grid behavior. Free clock allows independent virtual voltage clock feedback. 
+
+Portamento sends MIDI CC5/CC65; not all synths interpret them. MIDI bend acts on a whole channel; new virtual patch mode avoids retuning unrelated sounding notes, so isolate bend/microtuned lanes on different receiving channels. Mac virtual clock is tempo-estimation based, not hardware CV; test physical devices separately. Existing output routing and licence semantics retained. 
+
+**Classic Circuits:** choose the factory Classic Circuits category or the same family in RECIPE FAMILY. 48 original acid, Detroit, EBM, electro, dry minimal, hypnotic, dub and classic arp patterns with selected key, accents and groove. Existing 1,024 factory indices unchanged. This is not a song transcription bank.
+
+**Portable banks:** SAVE opens User Bank. Select User or an installed bank; type a new bank name and save to create it. Export selected bank to a `.kuggebank` file. Import `.kuggebank` or a single `.kugge` preset on another computer; duplicates install under a new folder name, without replacing existing presets. Only instrument states are included, never activation keys.

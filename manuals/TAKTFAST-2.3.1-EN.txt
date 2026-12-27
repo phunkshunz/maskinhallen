@@ -1,0 +1,62 @@
+TAKTFAST 2.3.1
+Phunkshunz Audio / Maskinhallen
+Instrument quick-start and reference (English)
+
+WHAT IT IS
+A 16-pad drum and percussion instrument with a sequencer, layered sample
+playback and drum synthesis, made for building rhythmic patterns. Each pad
+has its own track, with up to 128 steps and individual timing. This is not
+an insert effect or a melodic bass synthesizer.
+
+START IN FOUR STEPS
+1. Add TAKTFAST to an instrument track, open its editor and unlock it using
+   your purchased key if required. Set the DAW volume to a safe level.
+2. Select a factory preset using the category and preset selectors. The
+   arrows move through the preset choices. Start DAW playback, or use the
+   plugin's Play control for its internal pattern playback.
+3. Choose a pad and edit its step pattern; change step count and rhythmic
+   subdivision to find variations. Switch 16/32-step views to reach other
+   steps. Use the individual track controls for groove and sound.
+4. Save your pattern/preset or bank before experimenting further. Build
+   alternate scenes for performance and export MIDI if you want to move
+   the pattern into your DAW.
+
+KEY CONTROLS
+Pattern: global 4–128 steps; straight, triplet or dotted subdivisions.
+Track: individual length, direction (forward, reverse, ping-pong, random),
+shuffle, choke and output assignment. Individual step parameters and
+graph views allow detailed variation.
+Pad sounds: right-click a pad to change/add sound, lock the pad, clear
+it or restore factory kit sounds on unlocked pads. Up to eight sound
+slots per pad; playback modes include velocity, cycle and random.
+Use sound controls and envelopes to tailor percussion. Keep your original
+samples and rights-cleared content; a bank exported without sounds
+requires those files to remain available.
+Scenes: eight pattern memories with direct, next-beat or next-bar changes;
+the scene menu can save current edits or automatically save on switching.
+Assign MIDI notes or keyboard shortcuts using the scene context menu.
+Recording: record/overdub or replace step hits, optionally preserve hit
+timing as step offset; count-in and metronome are available.
+MIDI: import/export MIDI; use the MIDI menu for files.
+Random creativity: use the Techno Brain and track/pad idea tools for
+controlled variations. Lock sounds you want to retain first.
+Mix: use Main or individual Out 1–16 destinations from the pad menu.
+Enable additional outputs in your DAW if supported by that format/host.
+For a reliable first session, start with all tracks routed to Main.
+Presets: use the category/preset menu and user-bank tools; banks may be
+exported with or without user samples. Back up your banks and samples.
+Appearance: select theme and size; English/Swedish interface labels are
+available.
+
+LICENSE AND TROUBLESHOOTING
+If the Unlock overlay is shown, paste your own purchased key and press
+Unlock. Close/reopen your DAW if needed. No valid key means silent audio
+and no MIDI. Your TAKTFAST product key is separate from other individual
+product keys; the compatible Maskinhallen bundle key can also unlock
+this machine. Never send your key in screenshots or forum posts.
+If you hear no sound after activation, check DAW transport, active pattern
+steps, pad/output assignments, and whether Main or a direct output is
+enabled. If a custom kit cannot locate a sample, restore the original
+source files or reload from a bank containing those sounds.
+The original TAKTFAST MIT license notice accompanies this distribution.
+Support: https://www.phunkshunzaudio.se/

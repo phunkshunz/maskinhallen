@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KOLV Manual · MASKINHALLEN</title>
-<meta name="description" content="The complete manual for KOLV, the techno conductor that builds the track while it plays. Quick start, every control, the arc, styles, lanes, the rack and tips.">
+<meta name="description" content="Historical KOLV v1.8 workflow reference. The current KOLV 1.13.1 English guide and platform-specific downloads are linked here.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <meta name="theme-color" content="#ece6d9">
@@ -106,8 +106,8 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 
 <main>
 <section class="hero">
-  <span class="lbl">Manual · MASKINHALLEN · v1.8</span>
-  <h1>KOLV<span>The techno conductor that builds the track while it plays.</span></h1>
+  <span class="lbl">Historical manual · MASKINHALLEN · v1.8</span><p class="note"><b>Current version 1.13.1:</b> <a href="manuals/KOLV-1.13.1-CURRENT-EN.pdf" target="_blank" rel="noopener">Open current English guide ↗</a>. The interface and controls below describe the older v1.8 workflow and may differ.</p>
+  <h1>KOLV<span>The pulse that won’t sit still.</span></h1>
   <p class="lead">KOLV doesn't play a loop. It writes a whole techno track in real time: kick, hats, clicks, percussion, bass and stabs, shaped into an arc with an intro, groove, tension, drop and release. The beat stumbles, mutates and grows for hours without repeating, and it always lands on the one.</p>
   <p>All 235 sounds and 44 kits from BETONG are built in, so KOLV sounds right the moment you press play. Every label in KOLV can be shown in Swedish or English with the <span class="k">SV | EN</span> button. This manual uses the English names, with the Swedish one in grey where it helps.</p>
   <figure class="shot"><a href="shots/kolv.webp" target="_blank" rel="noopener"><img src="shots/kolv.webp" alt="The KOLV interface: header with ideas, arc bar, six tracks with step grids, and the four tabs" loading="lazy"></a><figcaption>KOLV in full. Header at the top, the arc under it, six tracks in the middle, and the four tabs at the bottom.</figcaption></figure>
@@ -139,14 +139,10 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 </ol>
 <div class="note"><b>Only the kick and stab are playing?</b> That's the intro. KOLV brings tracks in as the energy rises, just like a DJ would. Wait a few bars, or switch off ENERGY <span class="k">AUTO</span> and turn ENERGY above 60 %. See <a href="#arc">The arc &amp; energy</a>.</div>
 
-<h2 id="install"><small>02</small>Install</h2>
-<p>Unzip the file you downloaded. Don't use GitHub's green "Code" button, that's only the source code.</p>
-<div class="grid2">
-  <div class="card"><h4>Mac</h4><p>Pick the zip for your Mac: <b>M1–M4</b> (Apple Silicon) or <b>Intel</b>. Unzip, open Terminal and run:</p><pre>bash ~/Downloads/KOLV/installera.command</pre><p>For the demo: <span class="k">bash ~/Downloads/KOLV-DEMO/installera.command</span>. It copies the VST3 and AU and removes macOS's block on unsigned plugins. macOS 11 Big Sur or newer.</p></div>
-  <div class="card"><h4>Windows</h4><p>Right-click the zip and choose <b>Extract all</b>. Double-click <span class="k">installera.bat</span> and say yes to the admin prompt. KOLV.vst3 lands in <span class="k">C:\Program Files\Common Files\VST3</span>. The .exe is the standalone app.</p></div>
-  <div class="card"><h4>Linux</h4><p>Unzip and run:</p><pre>bash KOLV/installera-linux.sh</pre><p>VST3 goes to <span class="k">~/.vst3</span>, LV2 to <span class="k">~/.lv2</span>.</p></div>
-</div>
-<p>Then restart your DAW or rescan plugins (in Bitwig: Settings › Locations › Plug-ins › Rescan) and search for <b>KOLV</b>. The demo installs as <b>KOLV-DEMO</b> and can sit next to the full version.</p>
+<h2 id="install"><small>02</small>Current installation</h2>
+<p>Choose one KOLV 1.13.1 package from <a href="https://payhip.com/b/byKko" target="_blank" rel="noopener">the official product page</a>. Current downloads are separate by OS and plugin format; use only the correct package.</p>
+<div class="grid2"><div class="card"><h4>macOS</h4><p>VST3, CLAP or AU.</p></div><div class="card"><h4>Windows x64</h4><p>VST3 or CLAP.</p></div><div class="card"><h4>Linux x64</h4><p>VST3 or CLAP.</p></div></div>
+<p>Read the <a href="manuals/KOLV-1.13.1-CURRENT-EN.pdf" target="_blank" rel="noopener">current English guide</a>, extract the named folder and follow its installer/README. Rescan your DAW. Do not disable system security. The historical workflow below is v1.8, not the current release.</p>
 
 <h2 id="tour"><small>03</small>The screen</h2>
 <div class="grid2">
@@ -379,14 +375,10 @@ footer{border-top:1px solid var(--edge);margin-top:80px;padding:30px 0;color:var
 <tr><td>LEARN MIDI, LIKE, EXPORT MIDI, MIDI OUT</td><td>—</td><td>✓</td></tr>
 <tr><td>Saves with your project</td><td>—</td><td>✓</td></tr>
 </table></div>
-<p class="noprint"><a class="btn solid" href="https://payhip.com/b/byKko" target="_blank" rel="noopener">Unlock KOLV: €20 (or all 13 machines for €89)</a></p>
+<p class="noprint"><a class="btn solid" href="https://payhip.com/b/byKko" target="_blank" rel="noopener">Unlock KOLV · €20</a> <a class="btn" href="https://payhip.com/b/BUPES" target="_blank" rel="noopener">Complete · 27 editions · €99</a></p>
 
 <h2 id="faq"><small>19</small>Troubleshooting</h2>
-<h3>KOLV doesn't show up in my DAW</h3>
-<p>Rescan plugins and search for KOLV under instruments. On Mac, run the install script again: it removes the quarantine that makes macOS hide unsigned plugins. On Windows, check that KOLV.vst3 is in <span class="k">C:\Program Files\Common Files\VST3</span>.</p>
-<h3>"KOLV is damaged" or "can't be opened" on Mac</h3>
-<p>That's macOS blocking an unsigned download. Run <span class="k">bash ~/Downloads/KOLV/installera.command</span> again, or in Terminal: <span class="k">xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/KOLV.vst3</span></p>
-<h3>No sound</h3>
+<h3>KOLV does not show up in my DAW</h3><p>Confirm the format and platform you downloaded, follow the current installer/README and rescan your compatible DAW. See the <a href="manuals/KOLV-1.13.1-CURRENT-EN.pdf" target="_blank" rel="noopener">current English guide</a>. Do not disable system security.</p><h3>No sound</h3>
 <p>KOLV only plays when your DAW's transport is running (or PLAY in the standalone app). Check VOLUME and the track levels, and that ENERGY isn't at zero with AUTO off.</p>
 <h3>Only the kick and stab are playing</h3>
 <p>You're in the INTRO. See <a href="#arc">The arc &amp; energy</a>.</p>
