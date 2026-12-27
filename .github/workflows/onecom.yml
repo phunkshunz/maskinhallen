@@ -1,0 +1,47 @@
+name: Uppdatera phunkshunzaudio.se
+
+# Vid varje ändring på main: bygg sidan, lägg fillistan på grenen onecom och be one.com hämta den.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Hämta demos till downloads/"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: onecom
+  cancel-in-progress: true
+
+jobs:
+  uppdatera:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Bygg och spara fillistan
+        run: |
+          set -euo pipefail
+          bash tools/onecom/bygg.sh . "$RUNNER_TEMP/ut"
+          mkdir "$RUNNER_TEMP/gren"
+          BYGGE=$(python3 tools/onecom/manifest.py . "$RUNNER_TEMP/ut" "$RUNNER_TEMP/gren/manifest.json")
+          echo "BYGGE=$BYGGE" >> "$GITHUB_ENV"
+          blob=$(git hash-object -w "$RUNNER_TEMP/gren/manifest.json")
+          trad=$(printf '100644 blob %s\tmanifest.json\n' "$blob" | git mktree)
+          commit=$(git -c user.name=onecom -c user.email=onecom@users.noreply.github.com commit-tree "$trad" -m "Fillista för one.com, bygge $BYGGE")
+          git push -f origin "$commit:refs/heads/onecom"
+      - name: Be one.com hämta
+        run: |
+          # GitHub kan visa den gamla fillistan i upp till fem minuter, därför försöker vi flera gånger.
+          for i in $(seq 60); do
+            svar=$(curl -sS -m 110 -X POST https://phunkshunzaudio.se/uppdatera.php 2>&1 | head -c 200 || true)
+            echo "$i: $svar"
+            [ "$svar" = "LIVE $BYGGE" ] && { echo "Sidan är uppdaterad."; exit 0; }
+            sleep 15
+          done
+          echo "::error::one.com blev inte uppdaterad. Den gamla sidan ligger kvar."; exit 1
