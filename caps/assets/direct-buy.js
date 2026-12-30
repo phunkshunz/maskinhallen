@@ -18,16 +18,16 @@
       try{const u=new URL(raw);if(u.protocol!=='https:'||u.hostname!=='payhip.com'||!/^\/b\/[A-Za-z0-9]+\/?$/.test(u.pathname)||u.search||u.hash||u.port||u.username||u.password)return null;return u.href;}catch{return null;}
     };
     let config;
-    try{const response=await fetch(assets('data/direct-buy.json?v=hero4'),{credentials:'same-origin',cache:'no-cache'});if(!response.ok)return;config=await response.json();}catch{return;}
+    try{const response=await fetch(assets('data/direct-buy.json?v=hero5'),{credentials:'same-origin',cache:'no-cache'});if(!response.ok)return;config=await response.json();}catch{return;}
     if(config?.version!==1||!Array.isArray(config.products))return;
     const entries=config.products.flatMap(entry=>{
-      const cults=exactCults(entry?.cults),payhip=exactPayhip(entry?.payhip);
-      if(!cults||!payhip||typeof entry.label!=='string'||!entry.label.trim()||!Array.isArray(entry.routes))return [];
+      const directOnly=entry?.directOnly===true,cults=exactCults(entry?.cults),payhip=exactPayhip(entry?.payhip);
+      if((!directOnly&&!cults)||!payhip||typeof entry.label!=='string'||!entry.label.trim()||!Array.isArray(entry.routes))return [];
       const routes=entry.routes.filter(r=>typeof r==='string'&&/^[a-z0-9-]+$/.test(r));
       const checkout=(()=>{try{const u=new URL(entry.checkout),k=new URL(payhip).pathname.split('/').filter(Boolean).pop();return u.protocol==='https:'&&u.hostname==='payhip.com'&&u.pathname==='/buy'&&!u.hash&&u.searchParams.get('s')==='1'&&u.searchParams.get('cart_links[]')===k&&u.searchParams.get('qty['+k+']')==='1'&&[...u.searchParams].length===3?u.href:null;}catch{return null;}})();
       const validPrice=(p,c)=>p&&p.currency===c&&typeof p.amount==='number'&&Number.isFinite(p.amount)&&p.amount>0?p:null;
       const payhipPrice=validPrice(entry.payhipPrice,'EUR'),cultsPrice=validPrice(entry.cultsPrice,'SEK');
-      return routes.length&&payhipPrice&&cultsPrice?[{cults,payhip,checkout,label:entry.label,routes,payhipPrice,cultsPrice,finderLabelEn:entry.finderLabelEn,finderLabelSv:entry.finderLabelSv,xl3Product:entry.xl3Product}]:[];
+      return routes.length&&payhipPrice&&(directOnly?checkout&& !cults:cultsPrice)?[{directOnly,cults,payhip,checkout,label:entry.label,routes,payhipPrice,cultsPrice,finderLabelEn:entry.finderLabelEn,finderLabelSv:entry.finderLabelSv,xl3Product:entry.xl3Product}]:[];
     });
     const textSpan=(en,sv)=>{const span=document.createElement('span');span.dataset.en=en;span.dataset.sv=sv;span.textContent=tx(en,sv);return span;};
     const cta=(href,kind,checkout=false)=>{
@@ -58,7 +58,7 @@
     const key=modelRoute(location.pathname);if(!key)return;
     const links=qa('main a[href], main [data-product] a[data-shop]').map(a=>({a,url:exactCults(a.href),xl3Product:a.closest('[data-product]')?.dataset.product})).filter(x=>x.url||x.xl3Product);
     // Require confirmed route AND an existing exact Cults checkout on the page; no invented product.
-    const matched=entries.filter(e=>e.routes.includes(key)&&links.some(l=>l.url===e.cults||(key==='novation-launch-control-xl-3'&&e.xl3Product&&e.xl3Product===l.xl3Product)));
+    const matched=entries.filter(e=>e.routes.includes(key)&&(e.directOnly?qa('main a[data-direct-product][href]').some(a=>a.dataset.directProduct===new URL(e.payhip).pathname.split('/').filter(Boolean).pop()&&a.href===e.checkout):links.some(l=>l.url===e.cults||(key==='novation-launch-control-xl-3'&&e.xl3Product&&e.xl3Product===l.xl3Product))));
     if(!matched.length)return;
     const title=q('.page-title')||q('main h1');if(!title)return;
     const section=document.createElement('section');section.className='panel';section.dataset.directBuyPanel='true';section.style.cssText='padding:12px;margin:0 0 16px;max-width:100%;overflow:hidden';
@@ -80,18 +80,18 @@
     `;document.head.append(pageStyle);
     const hero=config.heroes?.[key];
     if(hero&&hero.src==='assets/paid-hero/'+key+'.webp'&&Number.isInteger(hero.width)&&Number.isInteger(hero.height)&&hero.width>0&&hero.height>0){
-      const img=document.createElement('img');img.dataset.directBuyImage='true';img.src=assets(hero.src+'?v=hero4');const standalone=hero.kind==='standalone';img.alt=standalone?tx('Actual standalone 3D cap profiles','Verkliga fristående hattprofiler i 3D'):hero.kind==='control-panel'?tx('3D preview of the relevant control panel','3D-vy av aktuell kontrollpanel'):hero.kind==='schematic-panel'?tx('Schematic 3D panel and exact tempo cap CAD','Schematisk 3D-panel och exakt CAD för tempo-ratt'):tx('3D preview of the machine with the applicable replacement kit','3D-vy av maskinen med aktuellt reservdelskit');img.width=hero.width;img.height=hero.height;img.loading='eager';img.decoding='async';img.style.marginBottom='7px';section.append(img);
+      const img=document.createElement('img');img.dataset.directBuyImage='true';img.src=assets(hero.src+'?v=hero5');const standalone=hero.kind==='standalone';img.alt=standalone?tx('Actual standalone 3D cap profiles','Verkliga fristående hattprofiler i 3D'):hero.kind==='control-panel'?tx('3D preview of the relevant control panel','3D-vy av aktuell kontrollpanel'):hero.kind==='schematic-panel'?tx('Schematic 3D panel and exact tempo cap CAD','Schematisk 3D-panel och exakt CAD för tempo-ratt'):tx('3D preview of the machine with the applicable replacement kit','3D-vy av maskinen med aktuellt reservdelskit');img.width=hero.width;img.height=hero.height;img.loading='eager';img.decoding='async';img.style.marginBottom='7px';section.append(img);
     }
     const topEntries=hero?.primaryCults?matched.filter(e=>e.cults===hero.primaryCults):key==='novation-launch-control-xl-3'?matched.filter(e=>e.xl3Product==='COMPLETE'):matched;
     for(const entry of topEntries){
-      const row=document.createElement('div');row.className='actions';row.style.margin='0 0 5px';row.append(offer(entry,'direct'),offer(entry,'cults'));section.append(row);
+      const row=document.createElement('div');row.className='actions';row.style.margin='0 0 5px';row.append(offer(entry,'direct'));if(entry.directOnly)row.style.gridTemplateColumns='minmax(0,1fr)';else row.append(offer(entry,'cults'));section.append(row);
       const label=document.createElement('strong');label.textContent=entry.label;label.style.cssText='display:block;font-size:13px;margin:0 0 5px';section.append(label);
     }
     const note=document.createElement('p');note.className='fine';note.style.margin='0';
     note.append(typeof hero?.noteEn==='string'&&typeof hero?.noteSv==='string'?textSpan(hero.noteEn,hero.noteSv):hero?.kind==='standalone'?textSpan('Actual 3D cap profiles, not a full machine view. Digital STL only. Measure first; physical fit not tested. Tax at checkout.','Verkliga 3D-hattprofiler, inte en maskinvy. Endast digital STL. Mät först; fysisk passform ej testad. Moms i kassan.'):hero?.kind==='control-panel'?textSpan('Control-panel 3D preview, not the whole instrument. MASTER VOLUME cap only. Digital STL. Measure first; physical fit not tested. Tax at checkout.','3D-vy av kontrollpanelen, inte hela instrumentet. Endast MASTER VOLUME-ratt. Digital STL. Mät först; fysisk passform ej testad. Moms i kassan.'):hero?.kind==='schematic-panel'?textSpan('Schematic 3D panel with actual TEMPO cap CAD only; other controls excluded. Digital STL. Measure first; physical fit not tested. Tax at checkout.','Schematisk 3D-panel med faktisk CAD för endast TEMPO-ratt; övriga reglage ingår inte. Digital STL. Mät först; fysisk passform ej testad. Moms i kassan.'):key==='novation-launch-control-xl-3'?textSpan('3D preview · digital rotary STL only; faders separate. Measure first; #3 is the physically tested reference. Tax at checkout. Other kits below.','3D-vy · endast digitala ratt-STL; faderhattar separat. Mät först; #3 är fysiskt testad referens. Moms i kassan. Övriga kit nedan.'):textSpan('3D preview · digital STL only. Measure first; physical fit not tested. Exact kit scope below. Tax at checkout.','3D-vy · endast digital STL. Mät först; fysisk passform ej testad. Exakt kitinnehåll nedan. Moms i kassan.'));section.append(note);
     title.after(section);
     for(const {a,url,xl3Product} of links){
-      const entry=matched.find(e=>e.cults===url||(key==='novation-launch-control-xl-3'&&xl3Product===e.xl3Product));
+      const entry=matched.find(e=>!e.directOnly&&(e.cults===url||(key==='novation-launch-control-xl-3'&&xl3Product===e.xl3Product)));
       if(!entry)continue;
       // Preserve existing purchase controls, pricing and original href; add sibling CTA only where valid.
       const parent=a.parentElement;

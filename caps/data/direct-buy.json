@@ -678,6 +678,21 @@
         "currency": "SEK"
       },
       "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=LP9AG&qty%5BLP9AG%5D=1"
+    },
+    {
+      "routes": [
+        "pioneer-dj-djm-800"
+      ],
+      "directOnly": true,
+      "payhip": "https://payhip.com/b/eKgfU",
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=eKgfU&qty%5BeKgfU%5D=1",
+      "label": "Pioneer DJ DJM-800 · CH 1–4 HI/MID/LOW · 12 EQ positions only",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "finderLabelEn": "Direct purchase available",
+      "finderLabelSv": "Direktköp tillgängligt"
     }
   ],
   "heroes": {
@@ -894,6 +909,13 @@
       "src": "assets/paid-hero/marantz-4270.webp",
       "width": 1395,
       "height": 740
+    },
+    "pioneer-dj-djm-800": {
+      "src": "assets/paid-hero/pioneer-dj-djm-800.webp",
+      "width": 1200,
+      "height": 842,
+      "noteEn": "3D preview · coloured 12 EQ caps only. Grey controls and faders excluded. Digital STL. Measured D6 × 4.5 mm shafts only; stock shaft and seat unverified, physical fit not tested. Tax at checkout.",
+      "noteSv": "3D-vy · endast 12 färgade EQ-rattar. Grå reglage och faders ingår inte. Digital STL. Endast uppmätta D6 × 4,5 mm-axlar; originalaxel och säte ej verifierade, fysisk passform ej testad. Moms i kassan."
     }
   }
 }
