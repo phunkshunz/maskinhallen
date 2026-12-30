@@ -237,7 +237,7 @@ footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .finder-field :is(input,button):focus-visible,.finder-example:focus-visible{outline:2px solid var(--cold);outline-offset:3px}
 #machine-count{font:700 11px/1.4 'JetBrains Mono',monospace;color:var(--grey)}
 .finder-empty:not([hidden]){margin:0 0 15px;padding:14px;background:var(--card);border-radius:8px;color:var(--white)}
-#machines [hidden]{display:none!important}
+#machines [hidden],#free[hidden],#free [hidden]{display:none!important}
 .featured-shot{display:grid;place-items:center;min-height:180px;background:var(--well);padding:10px;border-bottom:1px solid var(--edge)}.featured-shot img{width:100%;height:auto;max-height:230px;object-fit:contain}.featured-card .listen-copy{min-height:127px}.featured-card .listen-copy a{display:inline-block;margin-top:8px}@media(max-width:640px){.featured-shot img{max-height:280px}.featured-card .listen-copy{min-height:0}}
 /* Independent PHKNZ CAPS link; no change to machine catalogue or buy links. */
 nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hover{color:#8f3919}
@@ -274,7 +274,7 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
   <span class="lbl">Phunkshunz AUDIO · Stockholm</span>
   <h1 class="disp">Maskin<span>hallen</span></h1>
   <p class="lead">Techno plugins from Stockholm. Drums that lean behind the beat, sequences that keep shifting, and rooms that sound like concrete. Explore the machines, then try them in your own track.</p>
-  <div class="cta"><a class="btn solid" href="#complete">Complete · €99</a><a class="btn" href="#essentials">Essentials · €49</a><a class="btn" href="#free">Get three free machines</a><a class="hero-browse" href="#machines">Explore all 27 editions ↓</a></div>
+  <div class="cta"><a class="btn solid" href="#free">Try three free plugins</a><a class="btn" href="videos.html?v=shift010">Hear the machines</a><a class="btn" href="#bundles">Compare collections</a><a class="hero-browse" href="#machines">Explore all 27 editions ↓</a></div>
   <a class="caps-launch" href="caps/"><b>PHKNZ CAPS</b><span>Custom knob and fader caps to 3D print. Pick your shapes and colors →</span></a>
   </div>
   <a class="hero-art" href="img/hero-machine-catalogue-27.webp" target="_blank" rel="noopener" aria-label="Open full-size Maskinhallen Complete artwork"><img src="img/hero-machine-catalogue-27.webp" alt="Maskinhallen Complete, 27 editions: 24 paid plus three free, €99 one-time before applicable tax. Selected actual native plugin interfaces." width="1080" height="1350" fetchpriority="high"><span class="hero-zoom">Complete · 27 editions · Open full size ↗</span></a>
@@ -290,8 +290,8 @@ nav .links .caps-nav{color:var(--amber);font-weight:850}nav .links .caps-nav:hov
   <div class="shead"><div><span class="lbl">The series</span><h2 class="disp">The machines.</h2></div>
   <p>Explore all 27 editions: 24 paid and three free. Every card lists the supplied plugin formats by platform. Choose a category, compare the bundles, or find the individual machine.</p></div>
   <div class="finder" id="finder" hidden>
-    <div><label for="machine-query">Find a machine</label><p>Search by name or sound. Try <button type="button" class="finder-example" data-query="kick">kick</button>, <button type="button" class="finder-example" data-query="delay">delay</button> or <button type="button" class="finder-example" data-query="sequencer">sequencer</button>.</p></div>
-    <div class="finder-field"><input id="machine-query" type="search" placeholder="Search the paid machines" autocomplete="off"><button type="button" id="machine-clear" hidden>Clear</button><span id="machine-count" role="status" aria-live="polite"></span></div>
+    <div><label for="machine-query">Find a machine</label><p>Search paid and free editions by name or sound. Try <button type="button" class="finder-example" data-query="kick">kick</button>, <button type="button" class="finder-example" data-query="delay">delay</button> or <button type="button" class="finder-example" data-query="sequencer">sequencer</button>.</p></div>
+    <div class="finder-field"><input id="machine-query" type="search" placeholder="Search all 27 editions" autocomplete="off"><button type="button" id="machine-clear" hidden>Clear</button><span id="machine-count" role="status" aria-live="polite"></span></div>
   </div>
   <p id="machine-empty" class="finder-empty" hidden>No matches. Try a different name or sound.</p>
   <div class="catalog-nav" aria-label="Machine categories">
@@ -676,27 +676,40 @@ document.querySelectorAll('#listen video').forEach(player => player.addEventList
   const clear = document.getElementById('machine-clear');
   const empty = document.getElementById('machine-empty');
   const zones = [...document.querySelectorAll('#machines .zone')];
-  const cards = zones.flatMap(zone => [...zone.querySelectorAll('article')]);
-  const clean = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  const hay = new Map(cards.map(card => [card, clean(card.textContent)]));
+  const freeSection = document.getElementById('free');
+  const freeCards = [...freeSection.querySelectorAll('article.free-card')];
+  const cards = [...zones.flatMap(zone => [...zone.querySelectorAll('article.card')]), ...freeCards];
+  const clean = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[-_/]+/g,' ').replace(/\s+/g,' ').trim();
+  const aliases = {"kugge":"midi sequencer stegsekvenserare","kolv":"track builder arrangemang rytm groove","smuts":"sampler loop hacka rytm","span":"mikrosampler sample minimal trummor","betong-xl":"drum trummaskin trummor percussion kick","glapp-xl":"midi groove trummor rytm","taktfast":"drum trummaskin slagverk trummor","stallverket":"arrangemang latbyggare conductor sekvenserare","rela":"synt synth synthesizer bass bas oscillator","armering":"synt synth bass bas rytm","turbin":"synt synth bass bas akkord chords","smidet":"synt synth bas bass rytm","fasfel":"synt synth slagverk percussion rytm","grund":"synt synth bas bass kick rumble sub","allanrop":"robot voice roest röst vocoder sang tal","skiftverk":"synt synth filter oscillator","glod":"delay echo eko flanger kor chorus","fukt":"filter drive distortion dub eko grit","fras":"effect effekt multi fx glitch rytm","ventil":"effect effekt dub eko delay groove","kulvert":"reverb rumsklang eko delay rumble","fasvakt":"phase fas low end bas bass kick","frigang":"equalizer eq dynamik sidokedja","svall":"volume filter modulation volym eko delay","betong":"drum trummaskin trummor percussion kick","glapp":"midi groove trummor trummaskin rytm","fukt-free":"filter drive distortion dub effekt grit lite"};
+  const hay = new Map(cards.map(card => [card, clean(card.textContent + ' ' + card.id + ' ' + (aliases[card.id] || ''))]));
+  const names = new Map(cards.map(card => [card, clean(card.querySelector('h3').textContent)]));
   const refresh = () => {
-    const words = clean(input.value.trim()).split(/\s+/).filter(Boolean);
+    const query = clean(input.value).replace(/\b(gratis|freeware)\b/g, 'free');
+    const words = query.split(/\s+/).filter(Boolean);
+    const exact = cards.filter(card => names.get(card) === query || (query && names.get(card).replace(/ (?:free|xl)$/,'') === query));
     let shown = 0;
     for (const card of cards) {
-      card.hidden = !words.every(word => hay.get(card).includes(word));
-      if (!card.hidden) { shown++; if (words.length) card.classList.add('in'); }
+      const isFree = freeCards.includes(card);
+      const isXL = names.get(card).split(' ').includes('xl');
+      const matches = exact.length ? exact.includes(card) : words.every(word =>
+        word === 'free' ? isFree : word === 'xl' ? isXL : hay.get(card).includes(word)
+      );
+      card.hidden = !matches;
+      if (matches) { shown++; if (words.length) card.classList.add('in'); }
     }
     for (const zone of zones) zone.hidden = !zone.querySelector('article:not([hidden])');
-    count.textContent = shown + ' of ' + cards.length + ' machines';
+    freeSection.hidden = !freeCards.some(card => !card.hidden);
+    count.textContent = shown + ' of ' + cards.length + ' editions';
     clear.hidden = !input.value;
     empty.hidden = shown !== 0;
   };
+  const reset = () => { if (input.value) { input.value = ''; refresh(); } };
   input.addEventListener('input', refresh);
-  clear.addEventListener('click', () => { input.value = ''; refresh(); input.focus(); });
+  clear.addEventListener('click', () => { reset(); input.focus(); });
   panel.querySelectorAll('[data-query]').forEach(button => button.addEventListener('click', () => {
     input.value = button.dataset.query; refresh(); input.focus();
   }));
-  document.querySelectorAll('a[href="#drums"], a[href="#synths"], a[href="#fx"]').forEach(link => link.addEventListener('click', () => { if (input.value) { input.value = ''; refresh(); } }));
+  document.querySelectorAll('a[href="#drums"], a[href="#synths"], a[href="#fx"], a[href="#free"], a[href="#machines"], a[href="#betong"], a[href="#glapp"], a[href="#fukt-free"]').forEach(link => link.addEventListener('click', reset));
   panel.hidden = false;
   refresh();
 })();

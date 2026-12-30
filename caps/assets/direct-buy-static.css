@@ -1,0 +1,12 @@
+/* Static, progressively enhanced CAPS purchase panels. */
+.caps-static-buy{padding:12px;margin:0 0 16px;max-width:100%;overflow:hidden}
+.direct-buy-ready .page-title{padding-bottom:10px}
+.caps-static-buy [data-direct-buy-image]{display:block;width:100%;height:auto;max-height:440px;object-fit:contain;background:#d9dad6;border-radius:8px;margin-bottom:7px}
+.caps-static-buy .static-buy-actions{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:8px;align-items:start;max-width:560px;margin:0 0 5px}
+.caps-static-buy .static-buy-actions.single{grid-template-columns:minmax(0,1fr)}
+.static-buy-offer{display:flex;flex-direction:column;align-items:stretch;gap:3px;min-width:0;max-width:100%}.static-buy-offer .btn{width:100%;min-height:44px;font-size:14px;line-height:1.15;padding:8px 10px;overflow-wrap:anywhere;white-space:normal;text-align:center}.static-buy-price{font-weight:700}.caps-static-buy .static-buy-label{display:block;font-size:13px;margin:0 0 5px}.caps-static-buy .static-buy-note{margin:0}.caps-static-buy .static-printed-cta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--border);padding-top:8px;margin-top:8px}.static-printed-cta .btn{min-height:42px;font-size:13px;white-space:normal;overflow-wrap:anywhere}.static-printed-cta .fine{margin:0;flex:1 1 180px}.static-direct-badge{color:var(--orange);font-weight:750;margin:0 0 8px}
+@media(max-width:540px){.direct-buy-ready .page-title{padding-bottom:7px;gap:8px;align-items:start}.direct-buy-ready .page-title h1{font-size:clamp(25px,7vw,35px);margin:4px 0}.direct-buy-ready .page-title .lead{font-size:13px;line-height:1.25}.direct-buy-ready .page-title .tag{font-size:9px;padding:4px 6px;margin-top:3px;max-width:100px;white-space:normal}.caps-static-buy{padding:7px!important}.caps-static-buy [data-direct-buy-image]{max-height:230px}.static-buy-offer .btn{font-size:12px;padding:8px 5px}.static-printed-cta .btn{width:100%}}
+
+/* Search stays above film; active queries reveal the results without extra scrolling. */
+#devices #caps-custom-film{padding:10px 0 12px!important}
+#devices:has(#device-search:not(:placeholder-shown)) #caps-custom-film,#devices:has(#brand-filter option:checked:not([value="all"])) #caps-custom-film,#devices:has(#fit-filter option:checked:not([value="all"])) #caps-custom-film{display:none}
