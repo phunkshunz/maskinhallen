@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "products": [
+    {
+      "routes": [
+        "korg-ms-20-mini"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-ms-20-mini-phknz-36-rotary-knob-position-kit-stl-measure-first",
+      "payhip": "https://payhip.com/b/HzsI9",
+      "label": "Korg MS-20 mini · 36 rotary knob positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "elektron-digitakt-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/elektron-digitakt-i-9-endless-encoder-positions-phknz-measure-first-d45-knob",
+      "payhip": "https://payhip.com/b/P8HIx",
+      "label": "Elektron Digitakt I · 9 endless encoder positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "yamaha-rm1x",
+        "yamaha-rs7000"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/yamaha-rm1x-rs7000-phknz-4-encoder-knob-caps-stl",
+      "payhip": "https://payhip.com/b/vGPAZ",
+      "label": "Yamaha RM1x / RS7000 · 4 encoder positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "elektron-machinedrum-sps1-mki"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/elektron-machinedrum-sps-1-original-mki-phknz-9-encoder-cap-d45-measure-first",
+      "payhip": "https://payhip.com/b/xDpu7",
+      "label": "Elektron Machinedrum SPS-1 original MKI · 9 encoder positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "elektron-octatrack-mki"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/elektron-octatrack-mki-7-encoder-knob-caps-phknz-d45-measure-first-replaceme",
+      "payhip": "https://payhip.com/b/I0Ho2",
+      "label": "Elektron Octatrack MKI · 7 encoder positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-complete-collection-23-dj-knob-stl-mo",
+      "payhip": "https://payhip.com/b/7FiPp",
+      "label": "Launch Control XL 3 · COMPLETE rotary collection",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "finderLabelEn": "Direct purchase · COMPLETE",
+      "finderLabelSv": "Direktköp · COMPLETE"
+    }
+  ]
+}
