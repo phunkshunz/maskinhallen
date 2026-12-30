@@ -99,6 +99,70 @@
       },
       "finderLabelEn": "Direct purchase · COMPLETE",
       "finderLabelSv": "Direktköp · COMPLETE"
+    },
+    {
+      "routes": [
+        "behringer-bcr2000"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/behringer-bcr2000-lower-24-non-push-encoder-knob-caps-phknz-d45-measure-firs",
+      "payhip": "https://payhip.com/b/MxlEo",
+      "label": "Behringer BCR2000 · lower 24 non-push encoders",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "m-vave-fm-1"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/m-vave-fm-1-right-k1-k4-only-phknz-micro-t18-knob-caps-stl-measure-first",
+      "payhip": "https://payhip.com/b/pvqTf",
+      "label": "M-VAVE FM-1 · seven R2 overcaps",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "roland-fantom-x6-x7-x8"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-fantom-x6-x7-x8-phknz-6-rotary-knob-caps-stl",
+      "payhip": "https://payhip.com/b/I84Ak",
+      "label": "Roland Fantom-X6 / X7 / X8 · 6 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      }
+    },
+    {
+      "routes": [
+        "korg-krome-61-73-88"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-krome-61-73-88-phknz-5-rotary-knob-caps-stl",
+      "payhip": "https://payhip.com/b/W9YRZ",
+      "label": "Korg KROME 61 / 73 / 88 (original) · 5 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      }
     }
   ]
 }
