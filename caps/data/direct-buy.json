@@ -264,6 +264,211 @@
         "currency": "SEK"
       },
       "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=0913C&qty%5B0913C%5D=1"
+    },
+    {
+      "routes": [
+        "doepfer-pocket-fader"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/doepfer-pocket-fader-16-fader-cap-positions-phknz-standard-vag-measure-fir",
+      "payhip": "https://payhip.com/b/c1xoV",
+      "label": "Doepfer Pocket Fader · 16 fader cap positions",
+      "payhipPrice": {
+        "amount": 3.47,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 39,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=c1xoV&qty%5Bc1xoV%5D=1"
+    },
+    {
+      "routes": [
+        "doepfer-dark-time"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/doepfer-dark-time-phknz-18-position-replacement-knob-cap-toolkit-t18-measure",
+      "payhip": "https://payhip.com/b/wPms2",
+      "label": "Doepfer Dark Time · 18 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=wPms2&qty%5BwPms2%5D=1"
+    },
+    {
+      "routes": [
+        "korg-minilogue-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-minilogue-original-x-13290-phknz-linje-27-potential-rotary-positions-d4",
+      "payhip": "https://payhip.com/b/Pou6g",
+      "label": "Korg minilogue original X-13290 · 27 potential rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=Pou6g&qty%5BPou6g%5D=1"
+    },
+    {
+      "routes": [
+        "korg-ms-10-vintage"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-ms-10-vintage-complete-20-position-rotary-knob-kit-classic-kant-stl",
+      "payhip": "https://payhip.com/b/8V1a4",
+      "label": "Korg MS-10 vintage · 20 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=8V1a4&qty%5B8V1a4%5D=1"
+    },
+    {
+      "routes": [
+        "korg-ms-20-vintage"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-ms-20-vintage-complete-36-position-rotary-knob-kit-classic-kant-stl",
+      "payhip": "https://payhip.com/b/BWamI",
+      "label": "Korg MS-20 vintage · 36 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=BWamI&qty%5BBWamI%5D=1"
+    },
+    {
+      "routes": [
+        "korg-sq-10-vintage"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/korg-sq-10-vintage-39-small-rotary-positions-phknz-18t-measure-first-knob-ca",
+      "payhip": "https://payhip.com/b/WYqQ4",
+      "label": "Korg SQ-10 vintage · 39 small rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=WYqQ4&qty%5BWYqQ4%5D=1"
+    },
+    {
+      "routes": [
+        "roland-juno-106"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-juno-106-ewa-nk0d15b54-replacement-stem-only-3-phknz-fader-profiles-s",
+      "payhip": "https://payhip.com/b/RQ3VN",
+      "label": "Roland JUNO-106 · fader caps for specific replacement stem only",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=RQ3VN&qty%5BRQ3VN%5D=1"
+    },
+    {
+      "routes": [
+        "yamaha-avantgrand-n3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/yamaha-avantgrand-n3-master-volume-knob-cap-wq267400-phknz-stl-measure-fir",
+      "payhip": "https://payhip.com/b/0mugU",
+      "label": "Yamaha AvantGrand N3 · MASTER VOLUME only",
+      "payhipPrice": {
+        "amount": 2.58,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 29,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=0mugU&qty%5B0mugU%5D=1"
+    },
+    {
+      "routes": [
+        "roland-tr-808-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-tr-808-original-28-position-rotary-knob-cap-replacement-kit-condition",
+      "payhip": "https://payhip.com/b/51h8y",
+      "label": "Roland TR-808 original · 28 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=51h8y&qty%5B51h8y%5D=1"
+    },
+    {
+      "routes": [
+        "roland-tr-909-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-tr-909-original-29-rotary-positions-phknz-11-23-mm-measure-first-d4",
+      "payhip": "https://payhip.com/b/38jTt",
+      "label": "Roland TR-909 original · 29 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=38jTt&qty%5B38jTt%5D=1"
+    },
+    {
+      "routes": [
+        "roland-sp-404mkii"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-sp-404mkii-4-top-rotary-knob-caps-phknz-measure-first-d45-stl",
+      "payhip": "https://payhip.com/b/5oJq6",
+      "label": "Roland SP-404MKII · four top rotary positions only",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=5oJq6&qty%5B5oJq6%5D=1"
+    },
+    {
+      "routes": [
+        "roland-tr-707-original",
+        "roland-tr-727-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/roland-tr-707-tr-727-original-tempo-knob-cap-2247029000-phknz-d45-stl",
+      "payhip": "https://payhip.com/b/FVUpI",
+      "label": "Roland TR-707 / TR-727 originals · TEMPO cap only",
+      "payhipPrice": {
+        "amount": 3.47,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 39,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=FVUpI&qty%5BFVUpI%5D=1"
     }
   ],
   "heroes": {
@@ -321,6 +526,75 @@
       "src": "assets/paid-hero/elektron-octatrack-mki.webp",
       "width": 1024,
       "height": 760
+    },
+    "doepfer-pocket-fader": {
+      "src": "assets/paid-hero/doepfer-pocket-fader.webp",
+      "width": 1440,
+      "height": 576,
+      "kind": "standalone"
+    },
+    "doepfer-dark-time": {
+      "src": "assets/paid-hero/doepfer-dark-time.webp",
+      "width": 1158,
+      "height": 869
+    },
+    "korg-minilogue-original": {
+      "src": "assets/paid-hero/korg-minilogue-original.webp",
+      "width": 1110,
+      "height": 765
+    },
+    "korg-ms-10-vintage": {
+      "src": "assets/paid-hero/korg-ms-10-vintage.webp",
+      "width": 1050,
+      "height": 721
+    },
+    "korg-ms-20-vintage": {
+      "src": "assets/paid-hero/korg-ms-20-vintage.webp",
+      "width": 1036,
+      "height": 721
+    },
+    "korg-sq-10-vintage": {
+      "src": "assets/paid-hero/korg-sq-10-vintage.webp",
+      "width": 1244,
+      "height": 818
+    },
+    "roland-juno-106": {
+      "src": "assets/paid-hero/roland-juno-106.webp",
+      "width": 924,
+      "height": 644
+    },
+    "yamaha-avantgrand-n3": {
+      "src": "assets/paid-hero/yamaha-avantgrand-n3.webp",
+      "width": 1092,
+      "height": 476,
+      "kind": "control-panel"
+    },
+    "roland-tr-808-original": {
+      "src": "assets/paid-hero/roland-tr-808-original.webp",
+      "width": 1410,
+      "height": 960
+    },
+    "roland-tr-909-original": {
+      "src": "assets/paid-hero/roland-tr-909-original.webp",
+      "width": 1024,
+      "height": 760
+    },
+    "roland-sp-404mkii": {
+      "src": "assets/paid-hero/roland-sp-404mkii.webp",
+      "width": 896,
+      "height": 714
+    },
+    "roland-tr-707-original": {
+      "src": "assets/paid-hero/roland-tr-707-original.webp",
+      "width": 1120,
+      "height": 496,
+      "kind": "schematic-panel"
+    },
+    "roland-tr-727-original": {
+      "src": "assets/paid-hero/roland-tr-727-original.webp",
+      "width": 1120,
+      "height": 505,
+      "kind": "schematic-panel"
     }
   }
 }
