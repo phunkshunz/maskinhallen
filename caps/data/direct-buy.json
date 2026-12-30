@@ -15,7 +15,8 @@
       "cultsPrice": {
         "amount": 89,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=HzsI9&qty%5BHzsI9%5D=1"
     },
     {
       "routes": [
@@ -31,7 +32,8 @@
       "cultsPrice": {
         "amount": 59,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=P8HIx&qty%5BP8HIx%5D=1"
     },
     {
       "routes": [
@@ -48,7 +50,8 @@
       "cultsPrice": {
         "amount": 59,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=vGPAZ&qty%5BvGPAZ%5D=1"
     },
     {
       "routes": [
@@ -64,7 +67,8 @@
       "cultsPrice": {
         "amount": 59,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=xDpu7&qty%5BxDpu7%5D=1"
     },
     {
       "routes": [
@@ -80,7 +84,8 @@
       "cultsPrice": {
         "amount": 59,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=I0Ho2&qty%5BI0Ho2%5D=1"
     },
     {
       "routes": [
@@ -88,7 +93,7 @@
       ],
       "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-complete-collection-23-dj-knob-stl-mo",
       "payhip": "https://payhip.com/b/7FiPp",
-      "label": "Launch Control XL 3 · COMPLETE rotary collection",
+      "label": "Launch Control XL 3 · COMPLETE rotary collection (faders not included)",
       "payhipPrice": {
         "amount": 7.92,
         "currency": "EUR"
@@ -98,7 +103,9 @@
         "currency": "SEK"
       },
       "finderLabelEn": "Direct purchase · COMPLETE",
-      "finderLabelSv": "Direktköp · COMPLETE"
+      "finderLabelSv": "Direktköp · COMPLETE",
+      "xl3Product": "COMPLETE",
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=7FiPp&qty%5B7FiPp%5D=1"
     },
     {
       "routes": [
@@ -114,7 +121,8 @@
       "cultsPrice": {
         "amount": 89,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=MxlEo&qty%5BMxlEo%5D=1"
     },
     {
       "routes": [
@@ -130,7 +138,8 @@
       "cultsPrice": {
         "amount": 59,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=pvqTf&qty%5BpvqTf%5D=1"
     },
     {
       "routes": [
@@ -146,7 +155,8 @@
       "cultsPrice": {
         "amount": 89,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=I84Ak&qty%5BI84Ak%5D=1"
     },
     {
       "routes": [
@@ -162,7 +172,155 @@
       "cultsPrice": {
         "amount": 89,
         "currency": "SEK"
-      }
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=W9YRZ&qty%5BW9YRZ%5D=1"
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/phknz-caps-standard-8-rotary-knob-stl-models-for-launch-control-xl-3-b2-tight",
+      "payhip": "https://payhip.com/b/gUxW4",
+      "label": "Launch Control XL 3 · STANDARD",
+      "xl3Product": "STANDARD",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=gUxW4&qty%5BgUxW4%5D=1"
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-kant-5-faceted-dj-knob-stl-models",
+      "payhip": "https://payhip.com/b/Rs5i1",
+      "label": "Launch Control XL 3 · KANT",
+      "xl3Product": "KANT",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=Rs5i1&qty%5BRs5i1%5D=1"
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-monolit-5-industrial-dj-knob-stl-mode",
+      "payhip": "https://payhip.com/b/wxuEG",
+      "label": "Launch Control XL 3 · MONOLIT",
+      "xl3Product": "MONOLIT",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=wxuEG&qty%5BwxuEG%5D=1"
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-caps-skala-5-rotary-dj-knob-stl-models",
+      "payhip": "https://payhip.com/b/1J2j3",
+      "label": "Launch Control XL 3 · SKALA",
+      "xl3Product": "SKALA",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=1J2j3&qty%5B1J2j3%5D=1"
+    },
+    {
+      "routes": [
+        "novation-launch-control-xl-3"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/novation-launch-control-xl-3-phknz-fader-caps-6-classic-replacement-designs",
+      "payhip": "https://payhip.com/b/0913C",
+      "label": "Launch Control XL 3 · FADER",
+      "xl3Product": "FADER",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=0913C&qty%5B0913C%5D=1"
     }
-  ]
+  ],
+  "heroes": {
+    "novation-launch-control-xl-3": {
+      "src": "assets/paid-hero/novation-launch-control-xl-3.webp",
+      "width": 1124,
+      "height": 1020
+    },
+    "behringer-bcr2000": {
+      "src": "assets/paid-hero/behringer-bcr2000.webp",
+      "width": 848,
+      "height": 760
+    },
+    "korg-krome-61-73-88": {
+      "src": "assets/paid-hero/korg-krome-61-73-88.webp",
+      "width": 1500,
+      "height": 705
+    },
+    "m-vave-fm-1": {
+      "src": "assets/paid-hero/m-vave-fm-1.webp",
+      "width": 1024,
+      "height": 768
+    },
+    "roland-fantom-x6-x7-x8": {
+      "src": "assets/paid-hero/roland-fantom-x6-x7-x8.webp",
+      "width": 1500,
+      "height": 705
+    },
+    "yamaha-rm1x": {
+      "src": "assets/paid-hero/yamaha-rm1x.webp",
+      "width": 1400,
+      "height": 1050
+    },
+    "yamaha-rs7000": {
+      "src": "assets/paid-hero/yamaha-rs7000.webp",
+      "width": 1400,
+      "height": 1050
+    },
+    "korg-ms-20-mini": {
+      "src": "assets/paid-hero/korg-ms-20-mini.webp",
+      "width": 1500,
+      "height": 888
+    },
+    "elektron-digitakt-original": {
+      "src": "assets/paid-hero/elektron-digitakt-original.webp",
+      "width": 1024,
+      "height": 760
+    },
+    "elektron-machinedrum-sps1-mki": {
+      "src": "assets/paid-hero/elektron-machinedrum-sps1-mki.webp",
+      "width": 1024,
+      "height": 760
+    },
+    "elektron-octatrack-mki": {
+      "src": "assets/paid-hero/elektron-octatrack-mki.webp",
+      "width": 1024,
+      "height": 760
+    }
+  }
 }

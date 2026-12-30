@@ -18,20 +18,21 @@
       try{const u=new URL(raw);if(u.protocol!=='https:'||u.hostname!=='payhip.com'||!/^\/b\/[A-Za-z0-9]+\/?$/.test(u.pathname)||u.search||u.hash||u.port||u.username||u.password)return null;return u.href;}catch{return null;}
     };
     let config;
-    try{const response=await fetch(assets('data/direct-buy.json'),{credentials:'same-origin',cache:'no-cache'});if(!response.ok)return;config=await response.json();}catch{return;}
+    try{const response=await fetch(assets('data/direct-buy.json?v=hero2'),{credentials:'same-origin',cache:'no-cache'});if(!response.ok)return;config=await response.json();}catch{return;}
     if(config?.version!==1||!Array.isArray(config.products))return;
     const entries=config.products.flatMap(entry=>{
       const cults=exactCults(entry?.cults),payhip=exactPayhip(entry?.payhip);
       if(!cults||!payhip||typeof entry.label!=='string'||!entry.label.trim()||!Array.isArray(entry.routes))return [];
       const routes=entry.routes.filter(r=>typeof r==='string'&&/^[a-z0-9-]+$/.test(r));
+      const checkout=(()=>{try{const u=new URL(entry.checkout),k=new URL(payhip).pathname.split('/').filter(Boolean).pop();return u.protocol==='https:'&&u.hostname==='payhip.com'&&u.pathname==='/buy'&&!u.hash&&u.searchParams.get('s')==='1'&&u.searchParams.get('cart_links[]')===k&&u.searchParams.get('qty['+k+']')==='1'&&[...u.searchParams].length===3?u.href:null;}catch{return null;}})();
       const validPrice=(p,c)=>p&&p.currency===c&&typeof p.amount==='number'&&Number.isFinite(p.amount)&&p.amount>0?p:null;
       const payhipPrice=validPrice(entry.payhipPrice,'EUR'),cultsPrice=validPrice(entry.cultsPrice,'SEK');
-      return routes.length&&payhipPrice&&cultsPrice?[{cults,payhip,label:entry.label,routes,payhipPrice,cultsPrice,finderLabelEn:entry.finderLabelEn,finderLabelSv:entry.finderLabelSv}]:[];
+      return routes.length&&payhipPrice&&cultsPrice?[{cults,payhip,checkout,label:entry.label,routes,payhipPrice,cultsPrice,finderLabelEn:entry.finderLabelEn,finderLabelSv:entry.finderLabelSv,xl3Product:entry.xl3Product}]:[];
     });
     const textSpan=(en,sv)=>{const span=document.createElement('span');span.dataset.en=en;span.dataset.sv=sv;span.textContent=tx(en,sv);return span;};
-    const cta=(href,kind)=>{
+    const cta=(href,kind,checkout=false)=>{
       const a=document.createElement('a');a.className='btn '+(kind==='direct'?'solid':'');a.href=href;a.target='_blank';a.rel='noopener';a.dataset.directBuy=kind;
-      a.append(kind==='direct'?textSpan('Direct purchase (Payhip) ↗','Direktköp (Payhip) ↗'):textSpan('Buy on Cults ↗','Köp på Cults ↗'));
+      a.append(kind==='direct'?(checkout?textSpan('BUY NOW · Payhip ↗','KÖP NU · Payhip ↗'):textSpan('Buy on Payhip ↗','Köp på Payhip ↗')):textSpan('Buy on Cults ↗','Köp på Cults ↗'));
       return a;
     };
     const priceText=(value,locale)=>new Intl.NumberFormat(locale,{minimumFractionDigits:value.amount%1?2:0,maximumFractionDigits:2}).format(value.amount)+' '+value.currency;
@@ -39,8 +40,8 @@
       const el=textSpan(priceText(price,'en')+' before tax',priceText(price,'sv')+' före moms');el.className='fine';el.style.fontWeight='700';return el;
     };
     const offer=(entry,kind)=>{
-      const group=document.createElement('div');group.style.cssText='display:flex;flex-direction:column;align-items:flex-start;gap:3px;max-width:100%';
-      const link=cta(entry[kind==='direct'?'payhip':'cults'],kind);group.append(link,priceLabel(entry[kind==='direct'?'payhipPrice':'cultsPrice']));return group;
+      const group=document.createElement('div');group.style.cssText='display:flex;flex-direction:column;align-items:stretch;gap:3px;min-width:0;max-width:100%';
+      const link=cta(kind==='direct'?(entry.checkout||entry.payhip):entry.cults,kind,Boolean(entry.checkout));group.append(link,priceLabel(entry[kind==='direct'?'payhipPrice':'cultsPrice']));return group;
     };
     if(q('#device-search')){
       qa('.device-card[data-search]').forEach(card=>{
@@ -55,28 +56,52 @@
       return;
     }
     const key=modelRoute(location.pathname);if(!key)return;
-    const links=qa('main a[href]').map(a=>({a,url:exactCults(a.href)})).filter(x=>x.url);
+    const links=qa('main a[href], main [data-product] a[data-shop]').map(a=>({a,url:exactCults(a.href),xl3Product:a.closest('[data-product]')?.dataset.product})).filter(x=>x.url||x.xl3Product);
     // Require confirmed route AND an existing exact Cults checkout on the page; no invented product.
-    const matched=entries.filter(e=>e.routes.includes(key)&&links.some(l=>l.url===e.cults));
+    const matched=entries.filter(e=>e.routes.includes(key)&&links.some(l=>l.url===e.cults||(key==='novation-launch-control-xl-3'&&e.xl3Product&&e.xl3Product===l.xl3Product)));
     if(!matched.length)return;
     const title=q('.page-title')||q('main h1');if(!title)return;
-    const section=document.createElement('section');section.className='panel';section.dataset.directBuyPanel='true';section.style.cssText='padding:16px;margin:0 0 18px';
-    const heading=document.createElement('span');heading.className='eyebrow';heading.append(textSpan('DIGITAL DOWNLOAD · CHOOSE YOUR STORE','DIGITAL NEDLADDNING · VÄLJ BUTIK'));section.append(heading);
-    const note=document.createElement('p');note.className='fine';note.style.margin='4px 0 10px';note.append(textSpan('Same digital kit, two purchase options. Prices are shown in each store’s currency before tax; applicable tax is added at checkout. Fit notes and kit scope below still apply.','Samma digitala kit, två köpalternativ. Priser visas i respektive butiks valuta före moms; tillämplig moms läggs till i kassan. Passformsinfo och kitets innehåll nedan gäller fortfarande.'));section.append(note);
-    for(const entry of matched){
-      const row=document.createElement('div');row.className='actions';row.style.margin='5px 0';
-      {const label=document.createElement('strong');label.textContent=entry.label;label.style.flexBasis='100%';row.append(label);}
-      row.append(offer(entry,'direct'),offer(entry,'cults'));section.append(row);
+    const section=document.createElement('section');section.className='panel';section.dataset.directBuyPanel='true';section.style.cssText='padding:12px;margin:0 0 16px;max-width:100%;overflow:hidden';
+    document.documentElement.classList.add('direct-buy-ready');
+    const pageStyle=document.createElement('style');pageStyle.textContent=`
+      .direct-buy-ready .page-title{padding-bottom:10px}
+      .direct-buy-ready [data-direct-buy-image]{display:block;width:100%;max-height:440px;object-fit:contain;background:#d9dad6;border-radius:8px}
+      .direct-buy-ready [data-direct-buy-panel] .actions{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:8px;align-items:start;max-width:560px}
+      .direct-buy-ready [data-direct-buy-panel] .btn{width:100%;min-height:44px;font-size:14px;line-height:1.15;padding:8px 10px;overflow-wrap:anywhere}
+      @media(max-width:540px){
+        .direct-buy-ready .page-title{padding-bottom:7px;gap:8px;align-items:start}
+        .direct-buy-ready .page-title h1{font-size:clamp(25px,7vw,35px);margin:4px 0}
+        .direct-buy-ready .page-title .lead{font-size:13px;line-height:1.25}
+        .direct-buy-ready .page-title .tag{font-size:9px;padding:4px 6px;margin-top:3px;max-width:100px;white-space:normal}
+        .direct-buy-ready [data-direct-buy-panel]{padding:7px!important}
+        .direct-buy-ready [data-direct-buy-image]{max-height:230px}
+        .direct-buy-ready [data-direct-buy-panel] .btn{font-size:12px;padding:8px 5px}
+      }
+    `;document.head.append(pageStyle);
+    const hero=config.heroes?.[key];
+    if(hero&&hero.src==='assets/paid-hero/'+key+'.webp'&&Number.isInteger(hero.width)&&Number.isInteger(hero.height)&&hero.width>0&&hero.height>0){
+      const img=document.createElement('img');img.dataset.directBuyImage='true';img.src=assets(hero.src+'?v=hero2');img.alt=tx('3D preview of the machine with the applicable replacement kit','3D-vy av maskinen med aktuellt reservdelskit');img.dataset.labelEn='3D preview of the machine with the applicable replacement kit';img.dataset.labelSv='3D-vy av maskinen med aktuellt reservdelskit';img.width=hero.width;img.height=hero.height;img.loading='eager';img.decoding='async';img.style.marginBottom='7px';section.append(img);
     }
+    const topEntries=key==='novation-launch-control-xl-3'?matched.filter(e=>e.xl3Product==='COMPLETE'):matched;
+    for(const entry of topEntries){
+      const row=document.createElement('div');row.className='actions';row.style.margin='0 0 5px';row.append(offer(entry,'direct'),offer(entry,'cults'));section.append(row);
+      const label=document.createElement('strong');label.textContent=entry.label;label.style.cssText='display:block;font-size:13px;margin:0 0 5px';section.append(label);
+    }
+    const note=document.createElement('p');note.className='fine';note.style.margin='0';
+    note.append(key==='novation-launch-control-xl-3'?textSpan('3D preview · digital rotary STL only; faders separate. Measure first; #3 is the physically tested reference. Tax at checkout. Other kits below.','3D-vy · endast digitala ratt-STL; faderhattar separat. Mät först; #3 är fysiskt testad referens. Moms i kassan. Övriga kit nedan.'):textSpan('3D preview · digital STL only. Measure first; physical fit not tested. Exact kit scope below. Tax at checkout.','3D-vy · endast digital STL. Mät först; fysisk passform ej testad. Exakt kitinnehåll nedan. Moms i kassan.'));section.append(note);
     title.after(section);
-    for(const {a,url} of links){
-      const entry=matched.find(e=>e.cults===url);
+    for(const {a,url,xl3Product} of links){
+      const entry=matched.find(e=>e.cults===url||(key==='novation-launch-control-xl-3'&&xl3Product===e.xl3Product));
       if(!entry)continue;
       // Preserve existing purchase controls, pricing and original href; add sibling CTA only where valid.
       const parent=a.parentElement;
-      if(!parent||!a.classList.contains('btn')||qa('[data-direct-buy="direct"]',parent).some(x=>x.href===entry.payhip))continue;
+      if(!parent||!a.classList.contains('btn')||qa('[data-direct-buy="direct"]',parent).some(x=>x.href===(entry.checkout||entry.payhip)))continue;
       const direct=offer(entry,'direct');if(a.classList.contains('small'))q('a',direct).classList.add('small');
       a.before(direct);
+      if(key==='novation-launch-control-xl-3'&&xl3Product){
+        const sync=()=>{const good=a.getAttribute('aria-disabled')!=='true'&&exactCults(a.href)===entry.cults;const affected=[q('a',direct)];if(xl3Product==='COMPLETE')affected.push(...qa('a[data-direct-buy]',section));for(const target of affected){if(good){target.href=target.dataset.directBuy==='direct'?(entry.checkout||entry.payhip):entry.cults;target.removeAttribute('aria-disabled');}else{target.removeAttribute('href');target.setAttribute('aria-disabled','true');}}};
+        sync();new MutationObserver(sync).observe(a,{attributes:true,attributeFilter:['href','aria-disabled']});
+      }
     }
   }
   void renderDirectBuy();
