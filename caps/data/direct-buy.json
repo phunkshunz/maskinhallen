@@ -469,6 +469,215 @@
         "currency": "SEK"
       },
       "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=FVUpI&qty%5BFVUpI%5D=1"
+    },
+    {
+      "routes": [
+        "doepfer-a-110-standard-vco"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/doepfer-a-110-standard-vco-phknz-skar-4-position-t18-replacement-knob-caps-stl",
+      "payhip": "https://payhip.com/b/ilIWE",
+      "label": "Doepfer A-110 Standard VCO · four rotary positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=ilIWE&qty%5BilIWE%5D=1"
+    },
+    {
+      "routes": [
+        "doepfer-a-138p"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/doepfer-a-138p-knob-gauge-set",
+      "payhip": "https://payhip.com/b/rMdk0",
+      "label": "Doepfer A-138p · 8 AUX/PAN positions only",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=rMdk0&qty%5BrMdk0%5D=1"
+    },
+    {
+      "routes": [
+        "doepfer-a-140-1-vintage"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/doepfer-a-140-1-vintage-edition-phknz-4-position-replacement-knob-cap-toolkit",
+      "payhip": "https://payhip.com/b/9sLZJ",
+      "label": "Doepfer A-140-1 Vintage Edition · four ADSR positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=9sLZJ&qty%5B9sLZJ%5D=1"
+    },
+    {
+      "routes": [
+        "mutable-instruments-clouds-original-18hp"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/mutable-instruments-clouds-original-18hp-6-rotary-knob-cap-replacement-kit-p",
+      "payhip": "https://payhip.com/b/gs7eG",
+      "label": "Mutable Instruments Clouds original 18HP · six rotary positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=gs7eG&qty%5Bgs7eG%5D=1"
+    },
+    {
+      "routes": [
+        "alesis-midiverb-iv"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/alesis-midiverb-iv-31-mm-value-encoder-knob-cap-replacement-alternatives-phk",
+      "payhip": "https://payhip.com/b/Gy1HS",
+      "label": "Alesis MidiVerb IV · VALUE encoder cap only",
+      "payhipPrice": {
+        "amount": 3.47,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 39,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=Gy1HS&qty%5BGy1HS%5D=1"
+    },
+    {
+      "routes": [
+        "dbx-160x-160xt"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/dbx-160x-160xt-compressor-phknz-12mm-rim-collet-knob-top-caps-measure-firs",
+      "payhip": "https://payhip.com/b/AXFoj",
+      "label": "dbx 160X / 160XT · 3 collet top inserts only",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=AXFoj&qty%5BAXFoj%5D=1"
+    },
+    {
+      "routes": [
+        "alesis-3630-original"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/alesis-3630-compressor-14-rotary-knob-cap-replacement-kit-phknz-caps-measur",
+      "payhip": "https://payhip.com/b/Cfny9",
+      "label": "Alesis 3630 original · 14 rotary positions",
+      "payhipPrice": {
+        "amount": 7.92,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 89,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=Cfny9&qty%5BCfny9%5D=1"
+    },
+    {
+      "routes": [
+        "lexicon-alex",
+        "lexicon-reflex",
+        "lexicon-vortex"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/lexicon-alex-reflex-vortex-550-09570-rotary-knob-cap-replacement-kit-phk",
+      "payhip": "https://payhip.com/b/13WYB",
+      "label": "Lexicon ALEX / REFLEX / VORTEX · shared rotary cap kit",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=13WYB&qty%5B13WYB%5D=1"
+    },
+    {
+      "routes": [
+        "boss-ds-1-ds-1a"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/boss-ds-1-ds-1a-distortion-phknz-3-position-t18-replacement-knob-caps-stl-me",
+      "payhip": "https://payhip.com/b/IL94S",
+      "label": "BOSS DS-1 / DS-1A · three rotary positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=IL94S&qty%5BIL94S%5D=1"
+    },
+    {
+      "routes": [
+        "ibanez-ts9-reissue"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/ibanez-ts9-tube-screamer-reissue-3-rotary-knob-cap-replacement-kit-phknz-stl",
+      "payhip": "https://payhip.com/b/D0ZuN",
+      "label": "Ibanez TS9 Reissue · three rotary positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=D0ZuN&qty%5BD0ZuN%5D=1"
+    },
+    {
+      "routes": [
+        "marantz-2220b",
+        "marantz-2325"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/marantz-2220b-2325-balance-slider-cap-phknz-hi-fi-replacement-stl-measure",
+      "payhip": "https://payhip.com/b/oJlTV",
+      "label": "Marantz 2220B / 2325 · BALANCE slider cap only",
+      "payhipPrice": {
+        "amount": 2.58,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 29,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=oJlTV&qty%5BoJlTV%5D=1"
+    },
+    {
+      "routes": [
+        "marantz-2220b",
+        "marantz-2325",
+        "marantz-4270"
+      ],
+      "cults": "https://cults3d.com/en/3d-model/gadget/marantz-2220b-2325-4270-phknz-caps-281815403-single-rotary-knob-replacemen",
+      "payhip": "https://payhip.com/b/LP9AG",
+      "label": "Marantz 2220B / 2325 / 4270 · five rotary positions",
+      "payhipPrice": {
+        "amount": 5.25,
+        "currency": "EUR"
+      },
+      "cultsPrice": {
+        "amount": 59,
+        "currency": "SEK"
+      },
+      "checkout": "https://payhip.com/buy?s=1&cart_links%5B%5D=LP9AG&qty%5BLP9AG%5D=1"
     }
   ],
   "heroes": {
@@ -595,6 +804,96 @@
       "width": 1120,
       "height": 505,
       "kind": "schematic-panel"
+    },
+    "doepfer-a-110-standard-vco": {
+      "src": "assets/paid-hero/doepfer-a-110-standard-vco.webp",
+      "width": 1158,
+      "height": 869
+    },
+    "doepfer-a-138p": {
+      "src": "assets/paid-hero/doepfer-a-138p.webp",
+      "width": 1116,
+      "height": 816,
+      "kind": "standalone",
+      "noteEn": "Actual standalone 3D cap profiles; no complete mixer view. AUX/PAN only, LEVEL/GAIN excluded. Digital STL. Measure first; physical fit not tested. Tax at checkout.",
+      "noteSv": "Verkliga fristående 3D-hattprofiler; ingen komplett mixervy. Endast AUX/PAN, LEVEL/GAIN ingår inte. Digital STL. Mät först; fysisk passform ej testad. Moms i kassan."
+    },
+    "doepfer-a-140-1-vintage": {
+      "src": "assets/paid-hero/doepfer-a-140-1-vintage.webp",
+      "width": 1024,
+      "height": 760
+    },
+    "mutable-instruments-clouds-original-18hp": {
+      "src": "assets/paid-hero/mutable-instruments-clouds-original-18hp.webp",
+      "width": 960,
+      "height": 869
+    },
+    "alesis-midiverb-iv": {
+      "src": "assets/paid-hero/alesis-midiverb-iv.webp",
+      "width": 1410,
+      "height": 495,
+      "kind": "control-panel",
+      "noteEn": "3D control-panel preview · VALUE cap only. Digital STL. Measure first; physical fit not tested. Tax at checkout.",
+      "noteSv": "3D-vy av kontrollpanelen · endast VALUE-ratt. Digital STL. Mät först; fysisk passform ej testad. Moms i kassan."
+    },
+    "dbx-160x-160xt": {
+      "src": "assets/paid-hero/dbx-160x-160xt.webp",
+      "width": 1410,
+      "height": 430,
+      "kind": "control-panel",
+      "noteEn": "3D control-panel preview · only the coloured top inserts for existing 12 mm collet rims. Black collet bodies excluded. Digital STL; measure first, fit not tested. Tax at checkout.",
+      "noteSv": "3D-vy av kontrollpanelen · endast färgade toppinsatser för befintliga 12 mm-hylsor. Svarta hylsor ingår inte. Digital STL; mät först, passform ej testad. Moms i kassan."
+    },
+    "alesis-3630-original": {
+      "src": "assets/paid-hero/alesis-3630-original.webp",
+      "width": 1410,
+      "height": 630
+    },
+    "lexicon-alex": {
+      "src": "assets/paid-hero/lexicon-alex.webp",
+      "width": 1410,
+      "height": 640
+    },
+    "lexicon-reflex": {
+      "src": "assets/paid-hero/lexicon-reflex.webp",
+      "width": 1410,
+      "height": 640
+    },
+    "lexicon-vortex": {
+      "src": "assets/paid-hero/lexicon-vortex.webp",
+      "width": 1410,
+      "height": 640
+    },
+    "boss-ds-1-ds-1a": {
+      "src": "assets/paid-hero/boss-ds-1-ds-1a.webp",
+      "width": 1020,
+      "height": 869
+    },
+    "ibanez-ts9-reissue": {
+      "src": "assets/paid-hero/ibanez-ts9-reissue.webp",
+      "width": 1020,
+      "height": 869
+    },
+    "marantz-2220b": {
+      "src": "assets/paid-hero/marantz-2220b.webp",
+      "width": 1395,
+      "height": 740,
+      "primaryCults": "https://cults3d.com/en/3d-model/gadget/marantz-2220b-2325-4270-phknz-caps-281815403-single-rotary-knob-replacemen",
+      "noteEn": "3D view of the rotary cap kit; separate BALANCE slider kit also available below. Digital STL only. Measure first; physical fit not tested. Tax at checkout.",
+      "noteSv": "3D-vy av rattkitet; separat BALANCE-sliderkit finns längre ned. Endast digital STL. Mät först; fysisk passform ej testad. Moms i kassan."
+    },
+    "marantz-2325": {
+      "src": "assets/paid-hero/marantz-2325.webp",
+      "width": 1395,
+      "height": 740,
+      "primaryCults": "https://cults3d.com/en/3d-model/gadget/marantz-2220b-2325-4270-phknz-caps-281815403-single-rotary-knob-replacemen",
+      "noteEn": "3D view of the rotary cap kit; separate BALANCE slider kit also available below. Digital STL only. Measure first; physical fit not tested. Tax at checkout.",
+      "noteSv": "3D-vy av rattkitet; separat BALANCE-sliderkit finns längre ned. Endast digital STL. Mät först; fysisk passform ej testad. Moms i kassan."
+    },
+    "marantz-4270": {
+      "src": "assets/paid-hero/marantz-4270.webp",
+      "width": 1395,
+      "height": 740
     }
   }
 }
