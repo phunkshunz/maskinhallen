@@ -1,0 +1,21 @@
+KOLV 1.14.0 — PRESSURE
+Phunkshunz Audio | Maskinhallen
+
+1. Close your DAW. Extract the ZIP and use its installer, or copy the plug-in into your DAW's standard format folder. Choose one supported format for your system (VST3, CLAP or macOS AU).
+2. Open KOLV on an instrument/MIDI track. Unlock the full edition with your existing KOLV or eligible Maskinhallen bundle key.
+3. Choose a PRESSURE kit or a recipe from a PRESSURE recipe folder. The original factory recipes remain available.
+4. Start your host transport. Change the sound palette separately from the rhythm, and use the sound/recipe controls to develop your own groove.
+
+Four different original Pressure palettes:
+BLACK FOUNDRY — dark industrial density and defined metallic texture.
+LOW FURNACE — deep rolling pressure and a smoother low end.
+HARD PRESS — focused punch and a tighter percussive character.
+SUB TUNNEL — dark sustained low-end pressure.
+
+The 132 existing recipe sequences have explicit Pressure sound-profile counterparts. Existing legacy kits, original recipe IDs and saved project recall are preserved; they have not been replaced by 132 new patterns. The structured Pressure random pool is designed for restrained techno grooves. Legacy advanced options remain available.
+
+Seven stereo output buses are available in compatible hosts. Mac builds are ad-hoc signed, not notarized. Do not disable your operating system's protection globally. If you have trouble loading a plug-in, send the OS, host, format, version and exact error to Phunkshunz Audio.
+
+All new Pressure samples are independently authored original material, not lifted commercial sample packs or artist tracks. Sound profiles share selected existing original roles.
+
+Support: https://phunkshunzaudio.se/ — include your exact DAW and plug-in format.

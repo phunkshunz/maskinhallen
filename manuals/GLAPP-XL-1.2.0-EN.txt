@@ -1,0 +1,15 @@
+GLAPP FREE 3.8.0 / GLAPP XL 1.2.0 — PRESSURE
+Phunkshunz Audio | Maskinhallen
+
+1. Close your DAW. Extract the ZIP and use its installer, or copy the plug-in into your DAW's usual format folder. Choose VST3, CLAP or macOS AU as supported by your host.
+2. Open GLAPP as an instrument on a MIDI track. The FREE edition needs no commercial key; XL uses your existing GLAPP XL or eligible Maskinhallen bundle key.
+3. Choose a folder PRESSURE / BLACK FOUNDRY, LOW FURNACE, HARD PRESS or SUB TUNNEL, then choose a recipe.
+4. Start your host transport. Work with the DRUM lanes and the built-in preview palette, or route NOTE/CHORD lanes to other instruments in your DAW. The new structured Pressure randomizes drum material while retaining frozen lanes and avoiding unwanted pitched patterns.
+
+The four original Pressure palettes introduce deeper, darker drum sounds with native rumble and calibrated percussion. The existing factory recipes have corresponding Pressure sound-profile selections (FREE 614, XL 710). These are sound-profile counterparts, not thousands of newly authored rhythmic sequences. Legacy patterns and saved projects remain selectable and retain their original settings.
+
+GLAPP XL supports separate MIDI routing and up to 16 individual stereo preview-sound outputs plus the main stereo output in compatible hosts. Some DAWs require additional outputs to be enabled. Existing license and host configuration remain necessary. Mac builds are ad-hoc signed, not notarized. Do not disable your OS's global protection.
+
+Feedback: include your OS, DAW, format, version and exact error.
+
+Support: https://phunkshunzaudio.se/ — include your exact DAW and plug-in format.
